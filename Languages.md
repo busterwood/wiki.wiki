@@ -5,8 +5,8 @@ Since .NET 1.0 CTP 2 I have developed software in C#.  Why?  I was working a in 
 I embraced generics with .NET 2.0 but didn't fully appreciate the [reification](http://en.wikipedia.org/wiki/Reification_(computer_science)) implementation until I starting using Java again which has implemented generics by [type erasure](http://en.wikipedia.org/wiki/Type_erasure).
 
 I have written more lines of C# than any other language.  My favourite features include:
-+ [iterators](https://msdn.microsoft.com/en-us/library/dscyy5s0.aspx), i.e. the `yield` keyword.  This allows you to generate a sequence of data without having to have all the data in memory.
-+ [extension methods](https://msdn.microsoft.com/en-GB/library/bb383977.aspx) that allow you to write methods that appear to extend a type.  This allows you keep classes small and focused and add layers functionality via extension methods.  Another benifit is you can define extension methods on interfaces, which of course is why they were introduced, for LINQ
++ [iterators](https://msdn.microsoft.com/en-us/library/dscyy5s0.aspx), i.e. the `yield` keyword.  This allows you to generate a sequence of data without having to have all the data in memory.  I have used this feature to yield a sequence of tokens when implementing a parser.
++ [extension methods](https://msdn.microsoft.com/en-GB/library/bb383977.aspx) that allow you to write methods that appear to extend a type.  This allows you keep classes small and focused and add layers functionality via extension methods.  Another benifit is you can define extension methods on interfaces, which of course is why they were introduced, for LINQ...
 + [LINQ](https://msdn.microsoft.com/en-us/library/bb397676.aspx) brings higher order functions to the party, although I tend to use the LINQ extension methods rather than the query syntax.
 
 ## F&#35;
