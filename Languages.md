@@ -1,4 +1,4 @@
-## C\#
+## C&#35;
 
 Since .NET 1.0 CTP 2 I have developed software in C#.  Why?  I was working a in Microsoft oriented job developing user interfaces in VB6 so the .NET framework was the natural way to go.
 
