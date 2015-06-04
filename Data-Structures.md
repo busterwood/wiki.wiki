@@ -1,3 +1,16 @@
+## Arrays
+
+Arrays are the best friend of today's CPU architectures. Modern CPU favour arrays for too reasons:
++ arrays are cache-friendly as they are sequential in memory
++ sequential array access is optimised by the CPUs pre-fetch units
+
+I rarely use arrays directly as I tend to use ArrayLists in Java, Lists in .NET and Slices in Go. 
+The JVM is well optimised for ArrayLists as it optimises them into direct array access. 
+
+## AA-Trees
+
+Most people think of red-black trees when looking for a balanced binary tree, but the implementation is particularly complex. Yes, Java and the .NET framework ship with red-black tree implementations, but if you want to implement your own trees then AA-trees are simple to implement and have comparable performance. 
+
 ## Adaptive Radix Tree
 
 An [Adaptive Radix Tree](http://www-db.in.tum.de/~leis/papers/ART.pdf) is a cache friendly tree structure for modern CPUs.  It has `O(k log n)` lookup time, where k is the size of the key.
