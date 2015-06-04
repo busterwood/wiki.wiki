@@ -13,10 +13,12 @@ I have written more lines of C# than any other language.  My favourite features 
 
 I love [F#](http://fsharp.org/).  It has opened my eyes to functional programming and the benifits of [persistent data structures](http://en.wikipedia.org/wiki/Persistent_data_structure).
 
+The F# syntax means you can write very compact code which is extremely testable. 
+
 ## Java
 
 I wrote my first commercial Java code around the same time as I started using C#, but I have got back into it again in the last couple of years. Recently I have developed in Java 1.6, 1.7 and 1.8.  Mostly I just have to forget a lot of nice C# features and embrace the complexity of the "java ecosystem".
 
 ## Go
 
-I love [Go](http://golang.org/), I love the [pragmatism](http://golang.org/doc/effective_go.html), I love the tool chain, I love the fast compilation to static binaries, I love the easy of cross compilation.
+I love [Go](http://golang.org/), I love the [pragmatism](http://golang.org/doc/effective_go.html), I love the tool chain, I love the fast compilation to static binaries, I love the easy of cross compilation, I have a windows build server that very easily cross compiles to Linux x64. 
