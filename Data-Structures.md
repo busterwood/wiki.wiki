@@ -25,3 +25,8 @@ An [Adaptive Radix Tree](http://www-db.in.tum.de/~leis/papers/ART.pdf) is a cach
 
 A [bloom filter](http://en.wikipedia.org/wiki/Bloom_filter) is often used to prevent unnecessary access to slow services, for instance disk access or remote services. [Bloom filters](http://en.wikipedia.org/wiki/Bloom_filter) are also interesting in that it does not directly contain the source items, just the hash codes of the items, so that it can be used to detect sensitive information without needing to have that information in memory.
 
+## Hash tables
+
+[Hash tables](http://en.wikipedia.org/wiki/Hash_table) are typically used as associative arrays (key -> value) and have good performance when looking up items by a key, but are useless if you need to enumerate the items in order. There are [many ways to hash data](http://burtleburtle.net/bob/hash/doobs.html), and its good to know more than one way as both [bloom filters](http://en.wikipedia.org/wiki/Bloom_filter) and [cuckoo hash tables](http://en.wikipedia.org/wiki/Cuckoo_hashing) use multiple hash functions.  
+
+[Hash tables](http://en.wikipedia.org/wiki/Hash_table) can have problems when nearing capacity and many implementations need to rebuild a larger table at some point leading to a latency "spike".
