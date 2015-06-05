@@ -4,12 +4,12 @@ Arrays are the best friend of today's CPU architectures. Modern CPU favour array
 + arrays are cache-friendly as they are sequential in memory
 + sequential array access is optimised by the CPUs pre-fetch units
 
-I rarely use arrays directly as I tend to use ArrayLists in Java, Lists in .NET and Slices in Go. 
-The JVM is well optimised for ArrayLists as it optimises them into direct array access. 
+I rarely use arrays directly as I tend to use [ArrayLists in Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html), [Lists in .NET](https://msdn.microsoft.com/en-us/library/6sh2ey19(v=vs.110).aspx) and [Slices in Go](http://blog.golang.org/go-slices-usage-and-internals). 
+The JVM is well optimised for ArrayLists as it JITs them into direct array access. 
 
 ## AA-Trees
 
-Most people think of red-black trees when looking for a balanced binary tree, but the implementation is particularly complex. Yes, Java and the .NET framework ship with red-black tree implementations, but if you want to implement your own trees then AA-trees are simple to implement and have comparable performance. 
+Most people think of [red-black trees](http://en.wikipedia.org/wiki/Red%E2%80%93black_tree) when looking for a balanced binary tree, but the implementation is particularly complex. Yes, [Java](https://docs.oracle.com/javase/7/docs/api/java/util/TreeMap.html) and the [.NET framework ship with red-black tree implementations](https://msdn.microsoft.com/en-us/library/f7fta44c%28v=vs.110%29.aspx), but if you want to implement your own trees then [AA-trees](http://en.wikipedia.org/wiki/AA_tree) are simple to implement and have comparable performance. 
 
 ## Adaptive Radix Tree
 
