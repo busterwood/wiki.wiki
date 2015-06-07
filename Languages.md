@@ -15,6 +15,14 @@ I love [F#](http://fsharp.org/).  It has opened my eyes to functional programmin
 
 The F# syntax means you can write very compact code which is extremely testable. 
 
+I love:
+
++ [option types](https://msdn.microsoft.com/en-us/library/dd233245.aspx) which are a natural fit to many situations
++ [match expressions](https://msdn.microsoft.com/en-us/library/dd233242.aspx) which is a bit like a superhero version of a switch statement
++ [asynchronous workflows](https://msdn.microsoft.com/en-us/library/dd233250.aspx) which allow asynchronous code to be written as like sequential code
+
+It seems the C#?team also like F# as they keep introducting features into C# that come from F#. 
+
 ## Java
 
 I wrote my first commercial Java code around the same time as I started using C#, but I have got back into it again in the last couple of years. Recently I have developed in Java 1.6, 1.7 and 1.8.  Mostly I just have to forget a lot of nice C# features and embrace the complexity of the "java ecosystem".
