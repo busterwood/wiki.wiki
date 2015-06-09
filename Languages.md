@@ -6,7 +6,7 @@ I embraced generics with .NET 2.0 but didn't fully appreciate the [reification](
 
 I have written more lines of C# than any other language.  My favourite features include:
 + [iterators](https://msdn.microsoft.com/en-us/library/dscyy5s0.aspx), i.e. the `yield` keyword.  This allows you to generate a sequence of data without having to have all the data in memory.  I have used this feature to yield a sequence of tokens when implementing a parser.
-+ [extension methods](https://msdn.microsoft.com/en-GB/library/bb383977.aspx) that allow you to write methods that appear to extend a type.  This allows you keep classes small and focused and add layers functionality via extension methods.  Another benifit is you can define extension methods on interfaces, which of course is why they were introduced, for LINQ...
++ [extension methods](https://msdn.microsoft.com/en-GB/library/bb383977.aspx) that allow you to write methods that appear to extend a type.  This allows you keep classes small and focused and add layers functionality via extension methods.  Another benefit is you can define extension methods on interfaces, which of course is why they were introduced, for LINQ...
 + [LINQ](https://msdn.microsoft.com/en-us/library/bb397676.aspx) brings higher order functions to the party, although I tend to use the LINQ extension methods rather than the query syntax.
 
 ## F&#35;
@@ -21,7 +21,7 @@ I love:
 + [match expressions](https://msdn.microsoft.com/en-us/library/dd233242.aspx) which is a bit like a superhero version of a switch statement
 + [asynchronous workflows](https://msdn.microsoft.com/en-us/library/dd233250.aspx) which allow asynchronous code to be written as like sequential code
 
-It seems the C#?team also like F# as they keep introducting features into C# that come from F#. 
+It seems the C# team also like F#, as they keep introducting features into C# that come from F#!
 
 ## Java
 
