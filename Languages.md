@@ -9,6 +9,8 @@ I have written more lines of C# than any other language.  My favourite features 
 + [extension methods](https://msdn.microsoft.com/en-GB/library/bb383977.aspx) that allow you to write methods that appear to extend a type.  This allows you keep classes small and focused and add layers functionality via extension methods.  Another benefit is you can define extension methods on interfaces, which of course is why they were introduced, for LINQ...
 + [LINQ](https://msdn.microsoft.com/en-us/library/bb397676.aspx) brings higher order functions to the party, although I tend to use the LINQ extension methods rather than the query syntax.
 
+Although its more of a [[.NET framework]] feature, [expression trees](https://msdn.microsoft.com/en-us/library/bb397951.aspx) are interesting for a generating dynamic methods at runtime.  I have used them to generate methods for an Excel-like language.
+
 ## F&#35;
 
 I love [F#](http://fsharp.org/).  It has opened my eyes to functional programming and the benefits of [persistent data structures](http://en.wikipedia.org/wiki/Persistent_data_structure).
