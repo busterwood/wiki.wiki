@@ -40,9 +40,10 @@ So what makes [Go](http://golang.org/) special?
 + simple yet familiar C-like language
 + module system allowing good design
 + object-oriented features without the complexity of allowing method overrides
++ [implicitly implemented interfaces](http://golang.org/doc/effective_go.html#interfaces) are a great idea, maybe my favourite [Go](http://golang.org/) feature :simile:
 + garbage collector built in, with concurrent design as of August 2015
-+ lightweight threads and safe concurrency with go routines and channels
-+ great designed feature rich standard library
++ lightweight threads and safe concurrency with [go routines and channels](http://golang.org/doc/effective_go.html#concurrency)
++ great designed feature rich [standard library](http://golang.org/pkg/)
 + fast compiler that produces static binaries, no runtime environment or JIT needed
 + simple cross compilation, my windows PC can easily build for Linux, Solaris, OS X, BSD, x86, x64, ARM, with Android and iOS being added
 + build I tools for testing, test coverage, benchmarking and profiling
