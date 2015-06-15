@@ -23,5 +23,16 @@ Most messaging systems go beyond the `pub-sub` pattern and offer a `queue` patte
 ## Tibco EMS
 
 [Tibco EMS](https://docs.tibco.com/pub/ems/8.2.1/doc/html/index.htm) is a commercial implementation of the JMS interface.  Why would you use EMS over RV? RV is aimed at high message rate applications, think stock market price updates, where as EMS is aimed at lower message rates, higher delivery guarantees, and more controls.
-I think the idea of message brokers appeals to larger organisations who tend to favour things which can be *centrally controlled*, and the brokers are often managed by a separate team.
+I think the idea of message brokers appeals to larger organisations who tend to favor things which can be *centrally controlled*, and the brokers are often managed by a separate team.
 
+If I had to name a feature of EMS that RV does not have it would be *transactional messaging*, where committing a message and database changes happen in a single distributed transaction.  You probably don't need this level of guarantee and it really kills performance.
+
+## 0mq (ZeroMQ)
+
+If you are looking for a fresh take on messaging then I recommend [0MQ](http://zeromq.org/).  Its a very nicely designed cross platform library that is sort of sockets-on-steroids.  It supports [many protocols](http://zeromq.org/docs:features), including IPC and TCP.
+
+The [0MQ Guide](http://zguide.zeromq.org/page:all) is a great read, highly recommended.
+
+## Windows PGM
+
+Its a little known fact that Windows had [Pragmatic Genernal Multicast](https://en.wikipedia.org/wiki/Pragmatic_General_Multicast) built-in.  To enable it you must install [MSMQ](https://msdn.microsoft.com/en-us/library/ms711472(v=vs.85).aspx) and then use can use it via the [WinSock API](https://msdn.microsoft.com/en-us/library/windows/desktop/ms740125(v=vs.85).aspx).  I have written a .NET messaging library based on Windows PGM which I will get round to publishing on my GitHub page (at some point).
