@@ -15,10 +15,11 @@ Most messaging systems go beyond the `pub-sub` pattern and offer a `queue` patte
 * All messages are routed through a locally installed [RV Daemon](https://docs.tibco.com/pub/rendezvous/8.4.3/doc/html/tib_rv_concepts/rv_concepts.6.041.htm#1066740)
 * Typically messages are [reliable](https://docs.tibco.com/pub/rendezvous/8.4.3/doc/html/tib_rv_concepts/rv_concepts.6.044.htm) but not *guaranteed*, meaning messages can be lost but generally aren't.
 * If [reliable delivery](https://docs.tibco.com/pub/rendezvous/8.4.3/doc/html/tib_rv_concepts/rv_concepts.6.044.htm) is not good enough then RV offers [certified delivery](https://docs.tibco.com/pub/rendezvous/8.4.3/doc/html/tib_rv_concepts/rv_concepts.6.097.htm) which comes with additional overhead and reduced performance.
-* RV also supports [distributed queues](https://docs.tibco.com/pub/rendezvous/8.4.3/doc/html/tib_rv_concepts/rv_concepts.6.116.htm) where a messages is guaranteed to be processed by only one receiver.
-* RV also offers [fault tolerance](https://docs.tibco.com/pub/rendezvous/8.4.3/doc/html/tib_rv_concepts/rv_concepts.6.126.htm) where a number of processes receive a message but only one process at-a-time is *active* and only the *active* process handles the message.
+* RV supports [distributed queues](https://docs.tibco.com/pub/rendezvous/8.4.3/doc/html/tib_rv_concepts/rv_concepts.6.116.htm) where a messages is guaranteed to be processed by only one receiver.
+* RV has [fault tolerance](https://docs.tibco.com/pub/rendezvous/8.4.3/doc/html/tib_rv_concepts/rv_concepts.6.126.htm) features where a number of processes receive a message but only one process at-a-time is *active* and only the *active* process handles the message.
 * RV has its own [self-describing message format](https://docs.tibco.com/pub/rendezvous/8.4.3/doc/html/tib_rv_concepts/rv_concepts.6.054.htm)
 * RV is typically used to send messages over a network, althoug it can be used to send messages [between threads or processes on the same machine](https://docs.tibco.com/pub/rendezvous/8.4.3/doc/html/tib_rv_concepts/rv_concepts.6.069.htm)
+* Caching of last known values is available via [rvcache](https://docs.tibco.com/pub/rendezvous/8.4.3/doc/html/tib_rv_administration/rv_adm.6.110.htm), for example you can cache and the client can get the last known price of a market.
 
 ## Tibco EMS
 
