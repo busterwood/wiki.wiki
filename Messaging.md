@@ -33,6 +33,12 @@ If you are looking for a fresh take on messaging then I recommend [0MQ](http://z
 
 The [0MQ Guide](http://zguide.zeromq.org/page:all) is a great read, highly recommended.
 
+## Microsoft Message Queue (MSMQ)
+
+[MSMQ](https://technet.microsoft.com/en-us/library/cc732184.aspx) is an optional component of Windows and has been around since Windows 2000.  Messaging queuing is the heart of [MSMQ](https://technet.microsoft.com/en-us/library/cc732184.aspx), guaranteed once-only delivery is the big thing.  If you look a little harder you see that publish-subscribe messaging is supported via sending to [multicast addresses](https://msdn.microsoft.com/en-us/library/ms703254(v=vs.85).aspx).
+
+[MSMQ](https://technet.microsoft.com/en-us/library/cc732184.aspx) also support sending messages to multiple destination via [distribution lists](https://msdn.microsoft.com/en-us/library/ms704262(v=vs.85).aspx) and [multi-element format names](https://msdn.microsoft.com/en-us/library/ms704008(v=vs.85).aspx).  These features are a bit like a limited format of publish-subscribe, but the the sender controls who messages are sent to.
+
 ## Windows PGM
 
 Its a little known fact that Windows had [Pragmatic Genernal Multicast](https://en.wikipedia.org/wiki/Pragmatic_General_Multicast) built-in.  To enable it you must install [MSMQ](https://msdn.microsoft.com/en-us/library/ms711472(v=vs.85).aspx) and then use can use it via the [WinSock API](https://msdn.microsoft.com/en-us/library/windows/desktop/ms740125(v=vs.85).aspx).  I have written a .NET messaging library based on Windows PGM which I will get round to publishing on my GitHub page (at some point).
