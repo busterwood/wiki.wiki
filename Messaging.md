@@ -46,4 +46,6 @@ Its a little known fact that Windows had [Pragmatic Genernal Multicast](https://
 
 ## STOMP
 
-[STOMP](https://stomp.github.io/) is a text-oriented protocol suitable for publishing message all the way to the browser.  Its a protocol specification, not a product, with support available for [many platforms and languages](https://stomp.github.io/implementations.html).
+[STOMP](https://stomp.github.io/) is a text-oriented protocol suitable for publishing message all the way to the web browser.  Its a protocol specification, not a product, with support available for [many platforms and languages](https://stomp.github.io/implementations.html). 
+
+Web browser support has generally relied on long-polling, but modern browsers also support [web sockets](https://en.wikipedia.org/wiki/WebSocket).
