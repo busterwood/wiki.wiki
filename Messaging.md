@@ -52,4 +52,4 @@ Web browser support has generally relied on long-polling, but modern browsers al
 
 ## ApacheNMS
 
-In [.NET Framework] land there is no equivalant to Java's JMS standard.  The good fellows at Apache Foundation have developed [ApacheNMS](http://activemq.apache.org/nms/) that provides an abstraction that supports ActiveMQ, MSMQ, EMS, STOMP, WCF and AMPQ.
+In [[.NET Framework]] land there is no equivalant to Java's JMS standard.  The good fellows at Apache Foundation have developed [ApacheNMS](http://activemq.apache.org/nms/) that provides an abstraction that supports ActiveMQ, MSMQ, EMS, STOMP, WCF and AMPQ.
