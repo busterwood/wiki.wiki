@@ -14,3 +14,7 @@ Google's [Protocol Buffers](https://developers.google.com/protocol-buffers/) are
 
 # SBE
 [Simple Binary Encoding](https://github.com/real-logic/simple-binary-encoding/wiki) is a super-fast binary encoding designed for low-latency messaging, e.g. High Frequency Trading.  Its available for Java and CPP, C#.  The messages are based on schema, but are not self describing.
+
+# Byte order
+
+Worried about reading and writing binary data?  What about the edian-ness of the machine your running on?  Can you handle it?  Its easy, just refer to Rob Pike's post [Byte Order Fallacy](http://commandcenter.blogspot.co.uk/2012/04/byte-order-fallacy.html).
