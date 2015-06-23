@@ -25,7 +25,7 @@ I love:
 + [match expressions](https://msdn.microsoft.com/en-us/library/dd233242.aspx) which is a bit like a superhero version of a switch statement
 + [asynchronous workflows](https://msdn.microsoft.com/en-us/library/dd233250.aspx) which allow asynchronous code to be written as like sequential code
 + [computation expressions](https://msdn.microsoft.com/en-us/library/dd233182.aspx) are a convenient way of builing [monads](https://en.wikipedia.org/wiki/Monad_(functional_programming)), and used to implement [asynchronous workflows](https://msdn.microsoft.com/en-us/library/dd233250.aspx).
-+ a more recent feature that's getting a lot of attention is [type providers](https://msdn.microsoft.com/en-us/library/hh156509.aspx) which allow you to code directly against live data sources, for example a CSV file or a HTTP service.
++ a more recent feature that's getting a lot of attention is [type providers](https://msdn.microsoft.com/en-us/library/hh156509.aspx) which allow you to code directly against live data sources, which is best explained by [seeing some examples](http://blogs.msdn.com/b/dsyme/archive/2013/01/30/twelve-type-providers-in-pictures.aspx).
 
 It seems the C# team also like F#, as they keep introducing features into C# that come from F#!
 
