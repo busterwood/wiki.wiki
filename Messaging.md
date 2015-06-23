@@ -43,3 +43,7 @@ The [0MQ Guide](http://zguide.zeromq.org/page:all) is a great read, highly recom
 ## Windows PGM
 
 Its a little known fact that Windows had [Pragmatic Genernal Multicast](https://en.wikipedia.org/wiki/Pragmatic_General_Multicast) built-in.  To enable it you must install [MSMQ](https://msdn.microsoft.com/en-us/library/ms711472(v=vs.85).aspx) and then use can use it via the [WinSock API](https://msdn.microsoft.com/en-us/library/windows/desktop/ms740125(v=vs.85).aspx).  I have written a .NET messaging library based on Windows PGM which I will get round to publishing on my GitHub page (at some point).
+
+## STOMP
+
+[STOMP](https://stomp.github.io/) is a text-oriented protocol suitable for publishing message all the way to the browser.  Its a protocol specification, not a product, with support available for [many platforms and languages](https://stomp.github.io/implementations.html).
