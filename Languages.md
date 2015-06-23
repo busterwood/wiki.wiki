@@ -24,6 +24,8 @@ I love:
 + [Discriminated unions](https://msdn.microsoft.com/en-us/library/dd233226.aspx) which are a natural fit to many situations
 + [match expressions](https://msdn.microsoft.com/en-us/library/dd233242.aspx) which is a bit like a superhero version of a switch statement
 + [asynchronous workflows](https://msdn.microsoft.com/en-us/library/dd233250.aspx) which allow asynchronous code to be written as like sequential code
++ [computation expressions](https://msdn.microsoft.com/en-us/library/dd233182.aspx) are a convenient way of builing [monads](https://en.wikipedia.org/wiki/Monad_(functional_programming)), and used to implement [asynchronous workflows](https://msdn.microsoft.com/en-us/library/dd233250.aspx).
++ a more recent feature that's getting a lot of attention is [type providers](https://msdn.microsoft.com/en-us/library/hh156509.aspx) which allow you to code directly against live data sources, for example a CSV file or a HTTP service.
 
 It seems the C# team also like F#, as they keep introducing features into C# that come from F#!
 
@@ -47,7 +49,7 @@ So what makes [Go](http://golang.org/) special?
 + great designed feature rich [standard library](http://golang.org/pkg/)
 + fast compiler that produces static binaries, no runtime environment or JIT needed
 + simple cross compilation, my windows PC can easily build for Linux, Solaris, OS X, BSD, x86, x64, ARM, with Android and iOS being added
-+ build I tools for testing, test coverage, benchmarking and profiling
++ build in tools for testing, test coverage, benchmarking and profiling
 
 Why use [Go](http://golang.org/)? Why use anything else?
 + C and C++ are slow to compile and you have to do manual memory management
