@@ -49,3 +49,7 @@ Its a little known fact that Windows had [Pragmatic Genernal Multicast](https://
 [STOMP](https://stomp.github.io/) is a text-oriented protocol suitable for publishing message all the way to the web browser.  Its a protocol specification, not a product, with support available for [many platforms and languages](https://stomp.github.io/implementations.html). 
 
 Web browser support has generally relied on long-polling, but modern browsers also support [web sockets](https://en.wikipedia.org/wiki/WebSocket).
+
+## ApacheNMS
+
+In [.NET Framework] land there is no equivalant to Java's JMS standard.  The good fellows at Apache Foundation have developed [ApacheNMS](http://activemq.apache.org/nms/) that provides an abstraction that supports ActiveMQ, MSMQ, EMS, STOMP, WCF and AMPQ.
