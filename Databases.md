@@ -6,7 +6,7 @@ I think the first commercial database I used was [Ingres](https://en.wikipedia.o
 
 The key advance of relational databases is the relational model, i.e. the abstraction _away from files into tables and rows_.
 
-### Limitations
+### Limitations?
 
 Whats wrong with relational databases, why did NoSQL gain mind share?  I think the database market had become a bit stale as the big database vendors, Oracle, Sybase and Microsoft.
 
