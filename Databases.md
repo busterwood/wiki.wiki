@@ -12,4 +12,4 @@ Whats wrong with relational databases, why did NoSQL gain mind share?  I think t
 
 What are the limitations of the relational model?  _There are none!_
 
-Some of the [NoSQL databases](https://en.wikipedia.org/wiki/NoSQL] databases were designed for massive scale problems, e.g. Google's [Big Table](https://en.wikipedia.org/wiki/BigTable), but most smaller problems don't need NoSQL, they _just need faster (or cheaper) relational databases_.
+Some of the [NoSQL databases](https://en.wikipedia.org/wiki/NoSQL) databases were designed for massive scale problems, e.g. Google's [Big Table](https://en.wikipedia.org/wiki/BigTable), but most smaller problems don't need NoSQL, they _just need faster (or cheaper) relational databases_.
