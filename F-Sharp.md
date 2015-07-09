@@ -1,4 +1,4 @@
-[F#](http://fsharp.org/) is a functional language that is a bit of a mixture of [ML](https://en.wikipedia.org/wiki/ML_(programming_language)) and [[C#C Sharp]].  It has opened my eyes to functional programming and the benefits of [persistent data structures](http://en.wikipedia.org/wiki/Persistent_data_structure).
+[F#](http://fsharp.org/) is a functional language that is a bit of a mixture of [ML](https://en.wikipedia.org/wiki/ML_(programming_language)) and [[C#|C Sharp]].  It has opened my eyes to functional programming and the benefits of [persistent data structures](http://en.wikipedia.org/wiki/Persistent_data_structure).
 
 The F# syntax means you can write very compact code which is extremely testable. 
 
