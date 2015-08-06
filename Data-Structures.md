@@ -7,6 +7,12 @@ Arrays are the best friend of today's CPU architectures. Modern CPU favour array
 I rarely use arrays directly as I tend to use [ArrayLists in Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html), [Lists in .NET](https://msdn.microsoft.com/en-us/library/6sh2ey19(v=vs.110).aspx) and [Slices in Go](http://blog.golang.org/go-slices-usage-and-internals). 
 The JVM is well optimised for ArrayLists as it JITs them into direct array access. 
 
+### Slices
+
+A Slice is a low-level wrapper over an array that was [introduced in Go](http://blog.golang.org/go-slices-usage-and-internals).  Slices are a great way of arrays and sub arrays of data.
+
+Joe Duffy, author of [Concurrent Programming on Windows](http://www.amazon.co.uk/Concurrent-Programming-Windows-Architecture-Development/dp/032143482X), has created a [Slice.NET](https://github.com/joeduffy/slice.net) for the .NET Framework.
+
 ## AA-Trees
 
 Most people think of [red-black trees](http://en.wikipedia.org/wiki/Red%E2%80%93black_tree) when looking for a balanced binary tree, but the implementation is particularly complex. Yes, [Java](https://docs.oracle.com/javase/7/docs/api/java/util/TreeMap.html) and the [.NET framework ship with red-black tree implementations](https://msdn.microsoft.com/en-us/library/f7fta44c%28v=vs.110%29.aspx), but if you want to implement your own trees then [AA-trees](http://en.wikipedia.org/wiki/AA_tree) are simple to implement and have comparable performance. 
