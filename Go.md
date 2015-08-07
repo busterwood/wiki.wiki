@@ -24,3 +24,10 @@ Why use [Go](http://golang.org/)? Why use anything else?
 Links:
 + [Go Home Page](http://golang.org/)
 + [Support via Google Groups](https://groups.google.com/forum/#!forum/golang-nuts)
+
+### How to set a version at compile time
+
+You can set a public module variable using the linker:
+```
+go install -ldflags "-X main.Version v1.2.3" my/program
+```
