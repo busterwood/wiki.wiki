@@ -62,6 +62,6 @@ In [[.NET Framework]] land there is no equivalant to Java's JMS standard.  The g
 
 [Apache Kafa](http://kafka.apache.org/) is a distributed, publish-subscribe messaging system implemented via a distributed commit log.  It has interesting properties in that is a pub-sub system but with the added concept of a partition and consumer groups.
 
-Each topic has one or more partitions, and a message is published to exactly one partition by the publisher. Partitions are also replicated in a cluster for fault tolerance
+Each topic has one or more partitions, and a message is published to exactly one partition by the publisher. Partitions are also replicated in a cluster for fault tolerance.
 
 Consumers consume messages via a consumer group, and each message published to a topic is delivered to one consumer instance within each subscribing consumer group.
