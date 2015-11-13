@@ -56,4 +56,4 @@ In [[.NET Framework]] land there is no equivalant to Java's JMS standard.  The g
 
 ## Areon
 
-[Aeron](https://github.com/real-logic/Aeron) is an open source project from [Martin Thompson](https://github.com/mjpt777) (LMAX, Disruptor) and [Todd Montgomery](https://github.com/tmontgomery) (29 West) which aimed at low latency (capital markets) applications.  [Aerons](https://github.com/real-logic/Aeron) has been designed with [mechanical-sympathy](http://mechanical-sympathy.blogspot.co.uk/), and as such have extremely high throughput.  [Aeron](https://github.com/real-logic/Aeron) supports Unicast, Multicast and IPC transports.
+[Aeron](https://github.com/real-logic/Aeron) is an open source project from [Martin Thompson](https://github.com/mjpt777) (LMAX, Disruptor) and [Todd Montgomery](https://github.com/tmontgomery) (29 West) which aimed at low latency (capital markets) applications.  [Aeron](https://github.com/real-logic/Aeron) has been designed with [mechanical-sympathy](http://mechanical-sympathy.blogspot.co.uk/), and as such have extremely high throughput.  [Aeron](https://github.com/real-logic/Aeron) supports Unicast, Multicast and IPC transports.
