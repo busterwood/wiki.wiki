@@ -57,3 +57,11 @@ In [[.NET Framework]] land there is no equivalant to Java's JMS standard.  The g
 ## Areon
 
 [Aeron](https://github.com/real-logic/Aeron) is an open source project from [Martin Thompson](https://github.com/mjpt777) (LMAX, Disruptor) and [Todd Montgomery](https://github.com/tmontgomery) (29 West) which aimed at low latency (capital markets) applications.  [Aeron](https://github.com/real-logic/Aeron) has been designed with [mechanical-sympathy](http://mechanical-sympathy.blogspot.co.uk/), and as such have extremely high throughput.  [Aeron](https://github.com/real-logic/Aeron) supports Unicast, Multicast and IPC transports.
+
+## Apache Kafta
+
+[Apache Kafa](http://kafka.apache.org/) is a distributed, publish-subscribe messaging system implemented via a distributed commit log.  It has interesting properties in that is a pub-sub system but with the added concept of a partition and consumer groups.
+
+Each topic has one or more partitions, and a message is published to exactly one partition by the publisher. Partitions are also replicated in a cluster for fault tolerance
+
+Consumers consume messages via a consumer group, and each message published to a topic is delivered to one consumer instance within each subscribing consumer group.
