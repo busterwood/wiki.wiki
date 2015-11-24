@@ -30,3 +30,9 @@ So often, after leaving a system alone for a while (e.g. overnight) the queries 
 # Why does my query go slow over time (weeks/months/years)?
 
 Another common problem is queries that were once fast slowing down over time.  A gradual decline in performance may indicate missing indexes, but sometimes there is big change "overnight".  A big change can arise due to the query optimizer choosing a different execution plan based on updated statistics.  Most databases have features that can guarantee the stability of an execution plan, but is not always the right answer as it stops the query optimizer making adjustments to query execution based on changes in volumes of data.  There is no "right" answer here, the correct answer depends on your system behavior over time.
+
+# Embedded databases
+
+[LMDB](http://symas.com/mdb/doc/index.html) is the embedded database created for the OpenLDAP project.  [.NET wrapper](https://github.com/CoreyKaylor/Lightning.NET) is available, but looks like it could do with some love around interop (classes vrs ref struct).
+
+Log Structured Merge Tree, for example [LevelDB](https://github.com/google/leveldb) are good for high insert volumes.
