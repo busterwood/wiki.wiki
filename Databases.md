@@ -35,4 +35,4 @@ Another common problem is queries that were once fast slowing down over time.  A
 
 [LMDB](http://symas.com/mdb/doc/index.html) is the embedded database created for the OpenLDAP project.  [.NET wrapper](https://github.com/CoreyKaylor/Lightning.NET) is available, but looks like it could do with some love around interop (classes vrs ref struct).
 
-Log Structured Merge Tree, for example [LevelDB](https://github.com/google/leveldb) are good for high insert volumes.
+Log Structured Merge Tree, for example [LevelDB](https://github.com/google/leveldb) from Google and [RocksDB](https://github.com/facebook/rocksdb) from Facebook are good for high insert volumes.
