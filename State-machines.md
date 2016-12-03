@@ -10,5 +10,7 @@ If you want to see a well thought out state machine design then I suggest lookin
 * [state inheritance](https://imatix-legacy.github.io/libero/lruser6.htm#TOC7)
 * [call-return semantics](https://imatix-legacy.github.io/libero/lruser5.htm#TOC6)
 
+Libero is a code generator and supports C, Java, and some other languages, but not any on the .NET platform.
+
 ## Stateless
 In the .NET world I have seen [Stateless](https://github.com/dotnet-state-machine/stateless) used (badly).
