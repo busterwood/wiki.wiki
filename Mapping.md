@@ -14,3 +14,4 @@ I'm not talking about serialisation, but subtle transformation with variations i
 * integers (or strings) are mapped to enums
 * all the above the other way round
 
+While some serialisation libraries try to have some features for transformation it does not seem to be treated as a separate concept. 
