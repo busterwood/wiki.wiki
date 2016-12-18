@@ -27,13 +27,12 @@ Configuration is like writing a long list of "a1 maps to b1, a2 maps to b2, ..."
 * Object of T to object of U
 * IDataRecord to object of T
 * IDataReader to sequence of T (common case of a single result)
-* IDataReader to sequence of T1, T2, ... for multiple result data queries
-* Object of T to IDataRecord
-* Sequence of T to IDataReader
+* IDataReader to sequence of T1, T2, ... for multiple result data readers
 * IXmlReader to object of T
 * IXmlReader to sequence of T
 * IJsonReader to object of T
 * IJsonReader to sequence of T
-
+* CSV reader to sequence of T
+* all the above the other way round
 Note: why is there no standard JSON Reader interface in .Net? 
 
