@@ -34,5 +34,6 @@ Configuration is like writing a long list of "a1 maps to b1, a2 maps to b2, ..."
 * IJsonReader to sequence of T
 * CSV reader to sequence of T
 * all the above the other way round
+
 Note: why is there no standard JSON Reader interface in .Net? 
 
