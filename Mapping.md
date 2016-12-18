@@ -15,3 +15,25 @@ I'm not talking about serialisation, but subtle transformation with variations i
 * all the above the other way round
 
 While some serialisation libraries try to have some features for transformation it does not seem to be treated as a separate concept. 
+
+## Configuration or convention
+
+In the .NET world configuration is popular, for example attributes on properties to control Entity Framework.
+I find configuration repetitive, as often transformations follow patterns.  
+Configuration is like writing a long list of "a1 maps to b1, a2 maps to b2, ...", where as convention allow you write a few rules like "map a to b like this..."
+
+## What transformations need to exist in .NET?
+
+Object of T to object of U
+IDataRecord to object of T
+IDataReader to sequence of T (common case of a single result)
+IDataReader to sequence of T1, T2, ... for multiple result data queries
+Object of T to IDataRecord
+Sequence of T to IDataReader
+IXmlReader to object of T
+IXmlReader to sequence of T
+IJsonReader to object of T
+IJsonReader to sequence of T
+
+Note: why is there no standard JSON Reader interface in .Net? 
+
