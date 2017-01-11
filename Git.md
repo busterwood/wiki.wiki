@@ -7,6 +7,8 @@ Release versions need to use annotated tags with `git tag -a ....`, only use non
 
 Push tags upstream using `git push --tags`
 
+To push commits and tags on one command use `git push --follow-tags`
+
 ### What version am I building
 Sometimes you want to know at build time the version of the source code you are building, e.g. so you can add the version to the executable.  Git describe is your friend here, it reports the last tag of the current branch with optional commits since the tag, e.g.
 ```
