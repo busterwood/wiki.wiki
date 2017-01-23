@@ -40,6 +40,10 @@ The [0MQ Guide](http://zguide.zeromq.org/page:all) is a great read, highly recom
 
 [MSMQ](https://technet.microsoft.com/en-us/library/cc732184.aspx) also support sending messages to multiple destination via [distribution lists](https://msdn.microsoft.com/en-us/library/ms704262(v=vs.85).aspx) and [multi-element format names](https://msdn.microsoft.com/en-us/library/ms704008(v=vs.85).aspx).  These features are a bit like a limited format of publish-subscribe, but the the sender controls who messages are sent to.
 
+MSMQ has a [number of registry parameters](https://technet.microsoft.com/en-us/library/cc940855.aspx) you can set to change its behaviour.
+
+[John Breakwell](https://blogs.msdn.microsoft.com/johnbreakwell/) was the foremost expert on MSMQ and answered most of the stack overflow questions about it, but he have now left Microsoft.
+
 ## Windows PGM
 
 Its a little known fact that Windows had [Pragmatic Genernal Multicast](https://en.wikipedia.org/wiki/Pragmatic_General_Multicast) built-in.  To enable it you must install [MSMQ](https://msdn.microsoft.com/en-us/library/ms711472(v=vs.85).aspx) and then use can use it via the [WinSock API](https://msdn.microsoft.com/en-us/library/windows/desktop/ms740125(v=vs.85).aspx).  I have written a .NET messaging library based on Windows PGM which I will get round to publishing on my GitHub page (at some point).
