@@ -2,7 +2,7 @@ Publish to a queue is normal pattern for MSMQ.
 
 Fan out messages to multiple (known) subscribers with [Distribution lists](https://msdn.microsoft.com/en-us/library/ms704262(v=vs.85).aspx) or [multi-element format names](https://msdn.microsoft.com/en-us/library/ms704008(v=vs.85).aspx).
 
-Distribute independent work by publishing to a queue and reading with competing consumers, remote consumption via [transactional remote receives](https://msdn.microsoft.com/en-us/library/ms700128(v=vs.85).aspx).
+Distribute independent work by publishing to a queue and reading with competing consumers. You can consume messages from remote queues via [transactional remote receives](https://msdn.microsoft.com/en-us/library/ms700128(v=vs.85).aspx) but this does get the DTC involved.
 
 Distribute work where work items have interdependencies by publishing on a queue and either:
 * reading with [cursors](https://msdn.microsoft.com/en-us/library/ms707023(v=vs.85).aspx) and filtering via a known message property.  Note: you have to be careful when [using cursors within transactions](https://msdn.microsoft.com/en-us/library/ms711365(v=vs.85).aspx);
