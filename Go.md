@@ -9,7 +9,7 @@ So what makes [Go](http://golang.org/) special?
 + module system allowing good design
 + object-oriented features without the complexity of allowing method overrides
 + [implicitly implemented interfaces](http://golang.org/doc/effective_go.html#interfaces) are a great idea, maybe my favourite [Go](http://golang.org/) feature
-+ built-in low pause time garbage collector, as low as 50µs in typical cases
++ built-in concurrent garbage collector with typical "stop-the-world" pause time of 50µs
 + great designed feature rich [standard library](http://golang.org/pkg/), including HTTP client and server 
 + fast compiler that produces static binaries, no runtime environment or JIT needed
 + simple cross compilation, my windows PC can easily build for Linux, Solaris, OS X, BSD, x86, x64, ARM, with Android and iOS being added
