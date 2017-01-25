@@ -1,6 +1,4 @@
-# MSMQ
-
-Publish to a queue is the default.
+Publish to a queue is normal pattern for MSMQ.
 
 Fan out messages to multiple (known) subscribers with [Distribution lists](https://msdn.microsoft.com/en-us/library/ms704262(v=vs.85).aspx) or [multi-element format names](https://msdn.microsoft.com/en-us/library/ms704008(v=vs.85).aspx).
 
