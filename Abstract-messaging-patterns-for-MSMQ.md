@@ -11,6 +11,8 @@ Distribute work where work items have interdependencies by publishing on a queue
 * having a distribution process reading and copying messages to separate queue;
 * having a distribution process reading and moving messages to sub-queues.
 
+Filters and distribution processes are best to use the known message properties, e.g. [AppSpecific](https://msdn.microsoft.com/en-us/library/ms707108(v=vs.85).aspx), [Extension](https://msdn.microsoft.com/en-us/library/ms703177(v=vs.85).aspx), or [Label](https://msdn.microsoft.com/en-us/library/ms703250(v=vs.85).aspx).
+
 Distribute messages that can be lost, e.g. current market price, with:
 * publishing transient messages on queues;
 * publishing multicast messages via PGM.
