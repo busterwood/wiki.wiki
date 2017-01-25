@@ -7,9 +7,9 @@ Fan out messages to multiple (known) subscribers with Distribution lists or mult
 Distribute independent work by publishing to a queue and reading with competing consumers, remote consumption via [transactional remote receives](https://msdn.microsoft.com/en-us/library/ms700128(v=vs.85).aspx).
 
 Distribute work where work items have interdependencies by publishing on a queue and either:
-* reading with cursors and filtering via a known message property;
+* reading with [cursors](https://msdn.microsoft.com/en-us/library/system.messaging.cursor(v=vs.110).aspx) and filtering via a known message property;
 * having a distribution process reading and copying messages to separate queue;
-* having a distribution process reading and moving messages to sub-queues.
+* having a distribution process reading and moving messages to [sub-queues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx).
 
 Filters and distribution processes are best to use the known message properties, e.g. [AppSpecific](https://msdn.microsoft.com/en-us/library/ms707108(v=vs.85).aspx), [Extension](https://msdn.microsoft.com/en-us/library/ms703177(v=vs.85).aspx), or [Label](https://msdn.microsoft.com/en-us/library/ms703250(v=vs.85).aspx).
 
