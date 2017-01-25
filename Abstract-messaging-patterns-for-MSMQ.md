@@ -11,7 +11,7 @@ Distribute work where work items have interdependencies by publishing on a queue
 * having a distribution process reading and copying messages to separate queue;
 * having a distribution process reading and moving messages to [sub-queues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx), which is more efficient that copying messages between queues.
 
-Filters and distribution processes are best to use the known message properties, e.g. [AppSpecific](https://msdn.microsoft.com/en-us/library/ms707108(v=vs.85).aspx), [Extension](https://msdn.microsoft.com/en-us/library/ms703177(v=vs.85).aspx), or [Label](https://msdn.microsoft.com/en-us/library/ms703250(v=vs.85).aspx).
+Filters and distribution processes are best to use the known message properties, e.g. [AppSpecific](https://msdn.microsoft.com/en-us/library/ms707108(v=vs.85).aspx), [Extension](https://msdn.microsoft.com/en-us/library/ms703177(v=vs.85).aspx), or [Label](https://msdn.microsoft.com/en-us/library/ms703250(v=vs.85).aspx) to avoid having to read and deserialize the message body.
 
 Distribute messages that can be lost, e.g. current market price, with:
 * publishing [transient "express" messages](https://msdn.microsoft.com/en-us/library/ms704130(v=vs.85).aspx#Anchor_0) on queues;
