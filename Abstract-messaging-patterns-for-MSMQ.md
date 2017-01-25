@@ -9,7 +9,7 @@ Distribute independent work by publishing to a queue and reading with competing 
 Distribute work where work items have interdependencies by publishing on a queue and either:
 * reading with [cursors](https://msdn.microsoft.com/en-us/library/system.messaging.cursor(v=vs.110).aspx) and filtering via a known message property;
 * having a distribution process reading and copying messages to separate queue;
-* having a distribution process reading and moving messages to [sub-queues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx).
+* having a distribution process reading and moving messages to [sub-queues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx), which is more efficient that copying messages between queues.
 
 Filters and distribution processes are best to use the known message properties, e.g. [AppSpecific](https://msdn.microsoft.com/en-us/library/ms707108(v=vs.85).aspx), [Extension](https://msdn.microsoft.com/en-us/library/ms703177(v=vs.85).aspx), or [Label](https://msdn.microsoft.com/en-us/library/ms703250(v=vs.85).aspx).
 
