@@ -14,5 +14,5 @@ Distribute work where work items have interdependencies by publishing on a queue
 Filters and distribution processes are best to use the known message properties, e.g. [AppSpecific](https://msdn.microsoft.com/en-us/library/ms707108(v=vs.85).aspx), [Extension](https://msdn.microsoft.com/en-us/library/ms703177(v=vs.85).aspx), or [Label](https://msdn.microsoft.com/en-us/library/ms703250(v=vs.85).aspx).
 
 Distribute messages that can be lost, e.g. current market price, with:
-* publishing transient messages on queues;
-* publishing multicast messages via PGM.
+* publishing [transient "express" messages](https://msdn.microsoft.com/en-us/library/ms704130(v=vs.85).aspx#Anchor_0) on queues;
+* publishing [multicast messages via PGM](https://msdn.microsoft.com/en-us/library/ms703254(v=vs.85).aspx).
