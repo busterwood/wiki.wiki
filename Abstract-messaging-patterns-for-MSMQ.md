@@ -2,7 +2,7 @@
 
 Publish to a queue is the default.
 
-Fan out messages to multiple (known) subscribers with Distribution lists or multi-element format names.
+Fan out messages to multiple (known) subscribers with [Distribution lists](https://msdn.microsoft.com/en-us/library/ms704262(v=vs.85).aspx) or [multi-element format names](https://msdn.microsoft.com/en-us/library/ms704008(v=vs.85).aspx).
 
 Distribute independent work by publishing to a queue and reading with competing consumers, remote consumption via [transactional remote receives](https://msdn.microsoft.com/en-us/library/ms700128(v=vs.85).aspx).
 
