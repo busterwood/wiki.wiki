@@ -4,7 +4,7 @@ Publish to a queue is the default.
 
 Fan out messages to multiple (known) subscribers with Distribution lists or multi-element format names.
 
-Distribute independent work by publishing to a queue and reading with competing consumers, remote consumption via transactional remote receives.
+Distribute independent work by publishing to a queue and reading with competing consumers, remote consumption via [transactional remote receives](https://msdn.microsoft.com/en-us/library/ms700128(v=vs.85).aspx).
 
 Distribute work where work items have interdependencies by publishing on a queue and either:
 * reading with cursors and filtering via a known message property;
