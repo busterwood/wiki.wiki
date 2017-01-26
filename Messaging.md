@@ -38,7 +38,7 @@ The [0MQ Guide](http://zguide.zeromq.org/page:all) is a great read, highly recom
 
 [MSMQ](https://technet.microsoft.com/en-us/library/cc732184.aspx) is an optional component of Windows and has been around since Windows 2000.  Messaging queuing is the heart of [MSMQ](https://technet.microsoft.com/en-us/library/cc732184.aspx), guaranteed once-only delivery is the big thing.  If you look a little harder you see that publish-subscribe messaging is supported via sending to [multicast addresses](https://msdn.microsoft.com/en-us/library/ms703254(v=vs.85).aspx), [distribution lists](https://msdn.microsoft.com/en-us/library/ms704262(v=vs.85).aspx) or [multi-element format names](https://msdn.microsoft.com/en-us/library/ms704008(v=vs.85).aspx).  These features are a bit like a limited format of publish-subscribe, but the the sender controls who messages are sent to.
 
-See my wiki page on [Messaging patterns for MSMQ].
+See my wiki page on [[Messaging patterns for MSMQ]].
 
 MSMQ has a [number of registry parameters](https://technet.microsoft.com/en-us/library/cc940855.aspx) you can set to change its behaviour.
 
