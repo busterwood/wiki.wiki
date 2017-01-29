@@ -1,1 +1,0 @@
-This is my collection of interesting things related to software development.
