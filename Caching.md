@@ -18,10 +18,6 @@ Out of process, e.g. [memcached](https://memcached.org/), [Redis](https://redis.
 
 Most systems use a form of eviction based on "least recently used" (LRU).
 
-## Existing libraries
-
-* [caffeine](https://github.com/ben-manes/caffeine) is a Java cache from some of the developers of Google Guava cache.
-* [System.Runtime.Caching](https://msdn.microsoft.com/en-us/library/system.runtime.caching(v=vs.110).aspx) is built in to .NET but it introduces a quite a large overhead per cached item
 
 ## Generational caching
 
