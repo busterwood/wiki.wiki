@@ -36,6 +36,6 @@ Not quite the bottom of the list, but the OS must be fast to start and shutdown,
 
 # How the Heck?
 
-Reliability of the OS can be achieved using the [Minix3](http://www.minix3.org/) design of a micro-kernel with all drives running in user-mode and having a special service which monitors the system processes and restarts any which stop responding.  If you remember the micro-kernel debate, it appears that hybrid kernels won, but I think the speed advantage they gave is no longer worth the reliability trade-off.  The [L3 and L4 micro-kernel family](http://www.l4ka.org/) has shown the overhead of micro-kernel communication can be lowered to around 4%, which is less than the typically 10% overhead of OS virtualization.
+Reliability of the OS can be achieved using the [Minix3](http://www.minix3.org/) design of a micro-kernel with all hardware drivers running in user-mode and having a special service which monitors the system processes and restarts any which stop responding.  If you remember the micro-kernel debate, it appears that hybrid kernels won, but I think the speed advantage they gave is no longer worth the reliability trade-off.  The [L3 and L4 micro-kernel family](http://www.l4ka.org/) has shown the overhead of micro-kernel communication can be lowered to around 4%, which is less than the typical 10% overhead of OS virtualization.
 
 
