@@ -42,8 +42,12 @@
 > There's two kinds of people in the world, those that do work and those that make work for others to do.  Kepp away from the makeworkers and you'll do alright
 
 # Do we _really_ want to solve it?
+* Do unto others as others have done unto you
+* In spite of appearances, people seldom know what they want until you give them what they ask for
 
+> We never have enough time to do it right, but we always have enough time to do it over
+
+> We never have enough time to consider whether we want it, but we always have enought tie to regret it
 
 ### Source
-
-[Are Your Lights On?](http://amzn.eu/1FL7tJI) By Donald C Gause and Gerald M Weinberg
+From the remarkable book [Are Your Lights On?](http://amzn.eu/1FL7tJI) By Donald C Gause and Gerald M Weinberg, 1982
