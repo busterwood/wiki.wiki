@@ -8,10 +8,10 @@
 
 * Phantom problems are perception problems, but
 * Phantom problems are real problems
-* Done bother to try to solve problems for people who don't have a sense of humor
+* Don't bother to try to solve problems for people who don't have a sense of humor
 
 # What is _the_ problem?
-* Don't take their solution method as for a problem definition, i.e. thing of your own solution
+* Don't take their solution method as for a problem definition, i.e. think of your own solution
 * If you solve their problem too readily, they'll never believe you've solved their real problem
 * Don't take their solution method as for a problem definition - _especially if it's your own solution method_
 * You can never be sure you have the correct definition, even _after_ the problem is solved
@@ -47,7 +47,7 @@
 
 > We never have enough time to do it right, but we always have enough time to do it over
 
-> We never have enough time to consider whether we want it, but we always have enought tie to regret it
+> We never have enough time to consider whether we want it, but we always have enough time to regret it
 
 ### Source
 From the remarkable book [Are Your Lights On?](http://amzn.eu/1FL7tJI) By Donald C Gause and Gerald M Weinberg, 1982
