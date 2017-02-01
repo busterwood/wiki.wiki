@@ -16,3 +16,7 @@ C:\> git describe
 v0.3.6-3-gd010c1e
 ```
 Which says `3` commits after `v0.3.6`, with SHA1 `gd010c1e`
+
+## Remembering merge conflict resolution
+
+Git supports remembering how you previously resolved merge conflicts via the [rerere](https://git-scm.com/blog/2010/03/08/rerere.html) setting and command.
