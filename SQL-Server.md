@@ -16,6 +16,7 @@ Why has the game changed?
 * Memory-optimized tables can be used as [faster temp tables and table variables](https://blogs.msdn.microsoft.com/sqlserverstorageengine/2016/03/21/improving-temp-table-and-table-variable-performance-using-memory-optimization/)
 * Native compilation of stored procedures speeds up stored procedure execution
 * Automatic population of audit tables using [System versioned tables](https://msdn.microsoft.com/en-us/library/dn935015.aspx)
+* SQL Server now has a [JSON data type](https://msdn.microsoft.com/en-gb/library/dn921897.aspx) as well as the XML data type
 
 ### Restrictions
 
