@@ -2,7 +2,7 @@ I've been using SQL Server for many years now, I think I first used version 6.5 
 
 # Under-used features
 
-* Automatic auditing using [System versioned tables](https://msdn.microsoft.com/en-us/library/dn935015.aspx)
+* Automatic population of audit tables using [System versioned tables](https://msdn.microsoft.com/en-us/library/dn935015.aspx)
 * the [snapshot isolation level](https://msdn.microsoft.com/en-us/library/tcbchxcb(v=vs.110).aspx) eliminates read locks and generally allows for more concurrency and less dead locks using [Multiversion concurrency control](https://en.wikipedia.org/wiki/Multiversion_concurrency_control)
 * The [READ_COMMITTED_SNAPSHOT](https://msdn.microsoft.com/en-us/library/tcbchxcb(v=vs.110).aspx) option which enables MVCC as the default isolation level
 
