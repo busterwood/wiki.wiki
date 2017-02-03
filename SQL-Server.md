@@ -5,6 +5,9 @@ I've been using SQL Server for many years now, I think I first used version 6.5 
 * Automatic population of audit tables using [System versioned tables](https://msdn.microsoft.com/en-us/library/dn935015.aspx)
 * the [snapshot isolation level](https://msdn.microsoft.com/en-us/library/tcbchxcb(v=vs.110).aspx) eliminates read locks and generally allows for more concurrency and less dead locks using [Multiversion concurrency control](https://en.wikipedia.org/wiki/Multiversion_concurrency_control)
 * The [READ_COMMITTED_SNAPSHOT](https://msdn.microsoft.com/en-us/library/tcbchxcb(v=vs.110).aspx) option which enables MVCC as the default isolation level
+* the [OPTIMIZE FOR query hint](https://msdn.microsoft.com/en-us/library/ms181714.aspx) is useful for optimizing stored procs that have range conditions (e.g. date range) or LIKE conditions
+* Forcing a stored proc to generate a optimial query plan for it queries using the [WITH RECOMPILE](https://msdn.microsoft.com/en-us/library/ms187926.aspx) option is useful when the proc queries ranges or like conditions
+
 
 # SQL Server 2016
 
