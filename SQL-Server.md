@@ -19,4 +19,6 @@ Why has the game changed?
 The [following restrictions](https://msdn.microsoft.com/en-us/library/mt786797.aspx) apply:
 * No database SNAPSHOTs are allowed of a database which uses Memory-optimized tables
 * Memory-optimized tables are not allowed to contain columns with the [RowVersion](https://msdn.microsoft.com/en-us/library/ms182776.aspx) type
-
+* No MERGE statements in native stored procedures
+* No joins in UPDATE or DELETE statements in native stored procedures
+* No CASE statements in native stored procedures, although there is a [work-around](https://msdn.microsoft.com/en-us/library/dn629453.aspx)
