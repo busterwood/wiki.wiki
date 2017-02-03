@@ -2,7 +2,6 @@ I've been using SQL Server for many years now, I think I first used version 6.5 
 
 # Under-used features
 
-* Automatic population of audit tables using [System versioned tables](https://msdn.microsoft.com/en-us/library/dn935015.aspx)
 * the [snapshot isolation level](https://msdn.microsoft.com/en-us/library/tcbchxcb(v=vs.110).aspx) eliminates read locks and generally allows for more concurrency and less dead locks using [Multiversion concurrency control](https://en.wikipedia.org/wiki/Multiversion_concurrency_control)
 * The [READ_COMMITTED_SNAPSHOT](https://msdn.microsoft.com/en-us/library/tcbchxcb(v=vs.110).aspx) option which enables MVCC as the default isolation level
 * the [OPTIMIZE FOR query hint](https://msdn.microsoft.com/en-us/library/ms181714.aspx) is useful for optimizing stored procs that have range conditions (e.g. date range) or LIKE conditions
@@ -16,6 +15,7 @@ Why has the game changed?
 * [Memory-optimized tables](https://msdn.microsoft.com/library/dn133186.aspx) with full durability and ACID properties give around 30 times performance improvement compared to traditional tables
 * Memory-optimized tables can be used as [faster temp tables and table variables](https://blogs.msdn.microsoft.com/sqlserverstorageengine/2016/03/21/improving-temp-table-and-table-variable-performance-using-memory-optimization/)
 * Native compilation of stored procedures speeds up stored procedure execution
+* Automatic population of audit tables using [System versioned tables](https://msdn.microsoft.com/en-us/library/dn935015.aspx)
 
 ### Restrictions
 
