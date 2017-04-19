@@ -14,3 +14,12 @@ Filters and distribution processes are best to use the known message properties,
 Distribute messages that can be lost, e.g. current market price, with:
 * publishing [transient "express" messages](https://msdn.microsoft.com/en-us/library/ms704130(v=vs.85).aspx#Anchor_0) on queues;
 * publishing [multicast messages via PGM](https://msdn.microsoft.com/en-us/library/ms703254(v=vs.85).aspx).
+
+## Workgroup mode
+
+To be able to Peek or Receive a remote queue that has been installed in Workgroup mode you will need to:
+
+1. Add a registry DWORD setting of `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\MSMQ\Parameters\Security\NewRemoteReadServerAllowNoneSecurityClient` and set it's value to 1
+2. Add security permission for the `ANONYMOUS USER` account to Peek / Receive from the queue
+
+See [Secured Remote Read](https://technet.microsoft.com/en-us/library/cc771268(v=ws.10).aspx#Anchor_2) on MSDN
