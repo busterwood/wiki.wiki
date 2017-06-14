@@ -42,7 +42,7 @@ See my wiki page on [[Messaging patterns for MSMQ]].
 
 MSMQ has a [number of registry parameters](https://technet.microsoft.com/en-us/library/cc940855.aspx) you can set to change its behaviour.
 
-[John Breakwell](https://blogs.msdn.microsoft.com/johnbreakwell/) was the foremost expert on MSMQ and answered most of the stack overflow questions about it, but he have now left Microsoft.
+[John Breakwell](https://blogs.msdn.microsoft.com/johnbreakwell/) was the foremost expert on MSMQ and answered most of the stack overflow questions about it, but he has now left Microsoft.
 
 ## Windows PGM
 
@@ -72,4 +72,4 @@ Consumers consume messages via a consumer group, and each message published to a
 
 # Others
 
-See [http://queues.io/] for a good overview of other messaging systems.
+See (queues.io)[http://queues.io/] for a good overview of other messaging systems.
