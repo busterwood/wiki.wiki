@@ -1,0 +1,7 @@
+I run visual studio with the following extension, which does *not* include ReSharper:
+* [DuplicateSelection](https://marketplace.visualstudio.com/items?itemName=ctlajoie.DuplicateSelection)
+* [MixEdit](http://www.codinglabs.net/MixEdit.aspx) for Sublime Text like editing
+* [Ref12](https://marketplace.visualstudio.com/items?itemName=SchabseSLaks.Ref12) to take you to the reference source
+* [Viasfora](http://viasfora.com/) for nice editor colours
+* [VSColorOutput](http://mike-ward.net/vscoloroutput/) for highlighting errors and warnings in the Output window
+* [Roslynator](https://github.com/JosefPihrt/Roslynator) which has lots of refactorings and analyzers
