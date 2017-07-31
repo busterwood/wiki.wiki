@@ -29,3 +29,5 @@ I had an idea that if most caching is like manual memory management in that each
 
 This could be extended with multiple generation, e.g. Gen0, Gen1 and Gen2.
 My hope is that generational caching will have a lower memory overhead when compared to the existing caching libraries.
+
+See [https://github.com/busterwood/Caching] for implementation.
