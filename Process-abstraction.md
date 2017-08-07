@@ -1,4 +1,4 @@
-What is the _real_ signature of the `Main` method in C#?
+What is the signature of the `Main` method in C#?
 ```csharp
 static int Main(string[] args)
 ```
