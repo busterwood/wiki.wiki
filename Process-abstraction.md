@@ -22,9 +22,11 @@ But what about environment variables?  Environment variables exist to pass deplo
 static int Main(Stream stdIn, Stream stdOut, Stream stdErr, IReadOnlyDictionary<string, string> environment, string[] args)
 ```
 So every process already has:
-* Input from **StdIn**
-* Output to **StdIn**
-* Log to **StdErr**
+* Input from *StdIn*
+* Output to *StdIn*
+* Log to *StdErr*
 * Configuration from *environment variables*
 * zero or more *arguments*
 * an integer *return value* where zero is success and non-zero indicates and error
+
+So does your program require more than this?
