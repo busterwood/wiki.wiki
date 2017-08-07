@@ -19,7 +19,11 @@ static int Main(Stream stdIn, Stream stdOut, Stream stdErr, string[] args)
 
 But what about environment variables?  Environment variables exist to pass deployment specific information to the proces so maybe the true signature of `main` should be:
 ```csharp
-static int Main(Stream stdIn, Stream stdOut, Stream stdErr, IReadOnlyDictionary<string, string> environment, string[] args)
+static int Main(
+    Stream stdIn, Stream stdOut, Stream stdErr, 
+    IReadOnlyDictionary<string, string> environment, 
+    string[] args
+)
 ```
 So every process already has:
 * Input from *StdIn*
