@@ -33,4 +33,6 @@ So every process already has:
 * zero or more *arguments*
 * an integer *return value* where zero is success and non-zero indicates and error
 
-So does your program require more than this?
+So does your program require more than this?  
+Does it require a separate configuration system?
+Does it require a logging library?
