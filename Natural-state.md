@@ -1,0 +1,4 @@
+The natural state of a large software system is to be coded with *different* patterns and ideas, let me explain.
+
+Any non-trivial software system will be built by as a number of components, with each component built by one or more individuals, leading to differences straight away.
+Over time ideas of best practice change, so new ideas are added, typically to some subset of components.  New components may also be added with different ideas of what is best practice at that time.
