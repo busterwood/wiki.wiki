@@ -27,3 +27,7 @@ The [following restrictions](https://msdn.microsoft.com/en-us/library/mt786797.a
 * No MERGE statements in native stored procedures
 * No joins in UPDATE or DELETE statements in native stored procedures
 * No CASE statements in native stored procedures, although there is a [work-around](https://msdn.microsoft.com/en-us/library/dn629453.aspx)
+
+# Tips
+
+* Script to list [foreign key constraints without a supporting index](https://gist.github.com/busterwood/c8593112bba4f8ec21e6a32cad171332)
