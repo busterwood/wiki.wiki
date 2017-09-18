@@ -10,7 +10,7 @@ I've been using SQL Server for many years now, I think I first used version 6.5 
 
 # SQL Server 2016
 
-SQL Server 2016 is a _game-changer_ in that it causes you to think again appropriate applications of SQL Server.
+SQL Server 2016 is a _game-changer_ in that it causes you to think again about appropriate applications of SQL Server.
 Why has the game changed?
 * [Memory-optimized tables](https://msdn.microsoft.com/library/dn133186.aspx) with full durability and ACID properties give around 30 times performance improvement compared to traditional tables
 * Memory-optimized tables can be used as [faster temp tables and table variables](https://blogs.msdn.microsoft.com/sqlserverstorageengine/2016/03/21/improving-temp-table-and-table-variable-performance-using-memory-optimization/)
