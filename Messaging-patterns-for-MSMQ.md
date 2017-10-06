@@ -29,7 +29,7 @@ Use a routing process that moves messages onto different [subqueues](https://msd
 
 ### Filter messages
 * use a cursor to peek messages and only handle those matching the filter
-* have a routing process that moves messages onto [subqueues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx) and receivers just read from subqueues
+* have a routing process that moves messages onto [subqueues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx) and receivers only read from the subqueues
 
 Example: receive messages where message label starts with "XYZ"
 
