@@ -19,5 +19,11 @@ Send to multicast group (non-transactional only, must be on same subnet).
 
 Example: a transient market price message
 
+### filtered subscriptions
+* use a cursor to peek messages and only handle those matching the filter
+* have a routing process that moves queue item onto [subqueues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx)
+
+Example: receive messages where message label starts with "XYZ"
+
 ### Keep a log of messages sent
 Turn on queue journaling
