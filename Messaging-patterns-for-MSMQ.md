@@ -39,4 +39,4 @@ Example: receive messages where message label starts with "XYZ"
 * Use [express messages](https://msdn.microsoft.com/en-us/library/ms704130(v=vs.85).aspx) for RPC type messages where then sender may retry, or give up after some time.  Also consider setting [message timers](https://msdn.microsoft.com/en-us/library/ms705726(v=vs.85).aspx) to expire (timeout) messages 
 
 ### Keep a log of messages sent
-Turn on queue journaling
+Turn on [message journaling](https://msdn.microsoft.com/en-us/library/ms702011(v=vs.85).aspx)
