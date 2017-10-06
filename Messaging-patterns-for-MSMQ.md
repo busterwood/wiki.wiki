@@ -26,9 +26,11 @@ Example: a transient market price message
 
 ### Filtered subscriptions
 * use a cursor to peek messages and only handle those matching the filter
-* have a routing process that moves queue item onto [subqueues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx)
+* have a routing process that moves messages onto [subqueues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx) and recievers just read from subqueues
 
 Example: receive messages where message label starts with "XYZ"
+
+Example: handle messages for a client in order, but allow different clients to proceed concurrently
 
 ## Message Types
 
