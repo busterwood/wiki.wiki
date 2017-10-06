@@ -20,7 +20,7 @@ Example: N producers of work and M workers
 Example: change of configuration sent to multiple services
 
 ### Broadcast to unknown number of recipients
-Send to multicast group (non-transactional only, must be on same subnet).
+Send to [multicast group](https://msdn.microsoft.com/en-us/library/ms703254(v=vs.85).aspx) (non-transactional only, must be on same subnet).
 
 Example: a transient market price message
 
