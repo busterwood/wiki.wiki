@@ -30,7 +30,7 @@ Example: a transient market price message
 
 Example: receive messages where message label starts with "XYZ"
 
-Example: handle messages for a client in order, but allow different clients to proceed concurrently
+Example: serially handle messages for certain client, but allow different clients to proceed concurrently
 
 ## Message Types
 
