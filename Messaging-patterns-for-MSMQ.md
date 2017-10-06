@@ -3,6 +3,11 @@ Send to one queue with one receiver
 
 Example: handle over of work to next step in a pipeline
 
+### Remote procedure call
+Send a request message to queue, the receiver processes the message and then sends a message back to the [response queue](https://msdn.microsoft.com/en-us/library/ms705701(v=vs.85).aspx) specified on the request message.
+
+Example: request a calculation, get the result
+
 ### Load balancing (and fault tolerance of stateless services)
 Send to one queue with a number of receivers 
 
