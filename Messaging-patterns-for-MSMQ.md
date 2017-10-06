@@ -24,9 +24,12 @@ Send to [multicast group](https://msdn.microsoft.com/en-us/library/ms703254(v=vs
 
 Example: a transient market price message
 
-### Filtered subscriptions
+### Serially handles messages for one client (or order) but process different clients concurrently
+Use a routing process that moves messages onto different [subqueues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx) for each client.  Have different receivers for each [subqueue](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx).
+
+### Filter messages
 * use a cursor to peek messages and only handle those matching the filter
-* have a routing process that moves messages onto [subqueues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx) and recievers just read from subqueues
+* have a routing process that moves messages onto [subqueues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx) and receivers just read from subqueues
 
 Example: receive messages where message label starts with "XYZ"
 
