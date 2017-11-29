@@ -13,7 +13,7 @@ Google's [Protocol Buffers](https://developers.google.com/protocol-buffers/) are
 [MessagePack](http://msgpack.org/) is like a binary version of JSON.  Its more compact and self describing.
 
 # SBE
-[Simple Binary Encoding](https://github.com/real-logic/simple-binary-encoding/wiki) is a super-fast binary encoding designed for low-latency messaging, e.g. High Frequency Trading.  Its available for Java and CPP, C#.  The messages are based on schema, but are not self describing.
+[Simple Binary Encoding](https://github.com/real-logic/simple-binary-encoding/wiki) binary encoding is designed for low-latency messaging, e.g. High Frequency Trading.  Its available for Java and CPP, C#.  The messages are based on schema, but are not self describing.
 
 # Byte order
 
