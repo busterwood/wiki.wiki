@@ -33,7 +33,7 @@ See [MsmqPatterns.SubQueueFilterRouter](https://github.com/busterwood/MsmqPatter
 
 ### Filter messages
 * use a cursor to peek messages and only handle those matching the filter (* although you need to be careful with cursors and transactions that rollback)
-* have a routing process that moves messages onto [subqueues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx) and receivers only read from the subqueues
+* have a routing process that moves messages onto [subqueues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx) (or different queues) and receivers only read from the subqueues (or queues)
 
 > Receive messages where message label starts with "XYZ"
 
