@@ -40,7 +40,7 @@ The [0MQ Guide](http://zguide.zeromq.org/page:all) is a great read, highly recom
 
 See my wiki page on [[Messaging patterns for MSMQ]].
 
-MSMQ has a [number of registry parameters](https://technet.microsoft.com/en-us/library/cc940855.aspx) you can set to change its behaviour, for example is multicast sending is slow adjust `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\MSQM\Parameters\MulticastRateKbitsPerS`.
+MSMQ has a [number of registry parameters](https://technet.microsoft.com/en-us/library/cc940855.aspx) you can set to change its behaviour, for example is multicast sending is slow adjust `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\MSQM\Parameters\MulticastRateKbitsPerSec` to somthing bigger than 560, which is the default.
 
 To view logs about MSMQ activity you need to [enable logging in the event viewer](https://technet.microsoft.com/en-us/library/cc730882%28v=ws.11%29.aspx) as it is disabled by default.
 
