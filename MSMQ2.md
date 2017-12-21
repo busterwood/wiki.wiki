@@ -17,3 +17,12 @@ MSMQ has a [number of registry parameters](https://blogs.msdn.microsoft.com/john
 To view logs about MSMQ activity you need to [enable logging in the event viewer](https://technet.microsoft.com/en-us/library/cc730882%28v=ws.11%29.aspx) as it is disabled by default.
 
 [John Breakwell](https://blogs.msdn.microsoft.com/johnbreakwell/) was the foremost expert on MSMQ and answered most of the stack overflow questions about it, but he has now left Microsoft.
+
+## Workgroup mode
+
+To be able to Peek or Receive a remote queue that has been installed in Workgroup mode you will need to:
+
+1. Add a registry DWORD setting of `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\MSMQ\Parameters\Security\NewRemoteReadServerAllowNoneSecurityClient` and set it's value to 1
+2. Add security permission for the `ANONYMOUS USER` account to Peek / Receive from the queue
+
+See [Secured Remote Read](https://technet.microsoft.com/en-us/library/cc771268(v=ws.10).aspx#Anchor_2) on MSDN
