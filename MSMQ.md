@@ -3,8 +3,7 @@
 1. when you send to a local (private) queue the message is delivered to the queue synchronously 
 2. when you send to a remote queue (public or private) the message is put on a temporary outgoing queue and delivered to the destination queue *asynchronously*
 
-Message delivery to remote queues can only confirmed by the use of an [administration queue](https://technet.microsoft.com/en-us/library/cc733063(v=ws.10).aspx).  If you don't use an [administration queue]
-(https://technet.microsoft.com/en-us/library/cc733063(v=ws.10).aspx) then **messages can appear to get lost!**
+Message delivery to remote queues can only confirmed by the use of an [administration queue](https://technet.microsoft.com/en-us/library/cc733063(v=ws.10).aspx).  If you don't use an [administration queue](https://technet.microsoft.com/en-us/library/cc733063(v=ws.10).aspx) then **messages can appear to get lost!**
 MSMQ supports sending and receiving messages in a transaction, although acknowledgement messages sent to [administration queue](https://technet.microsoft.com/en-us/library/cc733063(v=ws.10).aspx) are **only delivered after the transaction has been committed!**
 
 MSMQ supports sending and receiving messages via [multicast](https://msdn.microsoft.com/en-us/library/ms703254(v=vs.85).aspx). By default, multicast sending is limited to just 560Kb per second, you will need to  adjust `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\MSQM\Parameters\MulticastRateKbitsPerSec` to something bigger to get decent sending throughput.
