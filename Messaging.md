@@ -36,15 +36,7 @@ The [0MQ Guide](http://zguide.zeromq.org/page:all) is a great read, highly recom
 
 ## Microsoft Message Queue (MSMQ)
 
-[MSMQ](https://technet.microsoft.com/en-us/library/cc732184.aspx) is an optional component of Windows and has been around since Windows 2000.  Messaging queuing is the heart of [MSMQ](https://technet.microsoft.com/en-us/library/cc732184.aspx), guaranteed once-only delivery is the big thing.  If you look a little harder you see that publish-subscribe messaging is supported via sending to [multicast addresses](https://msdn.microsoft.com/en-us/library/ms703254(v=vs.85).aspx), [distribution lists](https://msdn.microsoft.com/en-us/library/ms704262(v=vs.85).aspx) or [multi-element format names](https://msdn.microsoft.com/en-us/library/ms704008(v=vs.85).aspx).  These features are a bit like a limited format of publish-subscribe, but the the sender controls who messages are sent to.
-
-See my wiki page on [[Messaging patterns for MSMQ]].
-
-MSMQ has a [number of registry parameters](https://blogs.msdn.microsoft.com/johnbreakwell/2007/02/14/tracking-down-msmq-registry-documentation/) you can set to change its behaviour, for example is multicast sending is slow adjust `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\MSQM\Parameters\MulticastRateKbitsPerSec` to something bigger than 560, which is the default.
-
-To view logs about MSMQ activity you need to [enable logging in the event viewer](https://technet.microsoft.com/en-us/library/cc730882%28v=ws.11%29.aspx) as it is disabled by default.
-
-[John Breakwell](https://blogs.msdn.microsoft.com/johnbreakwell/) was the foremost expert on MSMQ and answered most of the stack overflow questions about it, but he has now left Microsoft.
+See [[MSMQ]] and [[Messaging patterns for MSMQ]] pages.
 
 ## Windows PGM
 
