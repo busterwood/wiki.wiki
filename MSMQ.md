@@ -12,7 +12,10 @@ Messages can also be sent to multiple destination queues via [distribution lists
 
 Also see my wiki page on [[Messaging patterns for MSMQ]].
 
-MSMQ has a [number of registry parameters](https://blogs.msdn.microsoft.com/johnbreakwell/2007/02/14/tracking-down-msmq-registry-documentation/) you can set to change its behaviour, for example is 
+MSMQ has a [number of registry parameters](https://blogs.msdn.microsoft.com/johnbreakwell/2007/02/14/tracking-down-msmq-registry-documentation/) you can set to change its behaviour, for example:
+* `IgnoreOSNameValidation` (DWORD) to support sending to queues via DNS alias
+* `IgnoreOSNameValidationForReceive` (DWORD) to support receiving from queues via DNS alias
+
 To view logs about MSMQ activity you need to [enable logging in the event viewer](https://technet.microsoft.com/en-us/library/cc730882%28v=ws.11%29.aspx) as it is disabled by default.
 
 [John Breakwell](https://blogs.msdn.microsoft.com/johnbreakwell/) was the foremost expert on MSMQ and answered most of the stack overflow questions about it, but he has now left Microsoft.
