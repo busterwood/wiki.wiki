@@ -1,4 +1,4 @@
-Communicating Sequential Processes (CSP) is a way of modelling the interaction between concurrent processes or threads.
+[Communicating Sequential Processes](https://en.wikipedia.org/wiki/Communicating_sequential_processes) (CSP) is a way of modelling the interaction between concurrent processes or threads.
 
 ## Modern examples
 
