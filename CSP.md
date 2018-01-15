@@ -8,4 +8,4 @@ Communicating Sequential Processes (CSP) is a way of modelling the interaction b
 
 ## Messaging
 
-Some messaging systems support CSP semantics, for example, in MSMQ you can send a message and wait for the destination process to receive the message by waiting for acknowledgement via an administration queue.
+Some messaging systems support CSP semantics, for example, in [[MSMQ]] you can send a message and wait for the destination process to receive the message by waiting for acknowledgement via an administration queue.
