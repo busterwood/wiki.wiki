@@ -2,9 +2,9 @@ Communicating Sequential Processes (CSP) is a way of modelling the interaction b
 
 ## Modern examples
 
-Go's channels support CSP semantics for communicating and synchronising between Go-routines.
+[Go's channels](https://golang.org/doc/effective_go.html#channels) support CSP semantics for communicating and synchronising between Go-routines.
 
-BusterWood.Channels supports CSP semantics for communicating and synchronising between (logical async/await) threads.
+[BusterWood.Channels](https://github.com/busterwood/Goodies/blob/master/Goodies/Channels/README.md) supports CSP semantics for communicating and synchronising between (logical async/await) threads.
 
 ## Messaging
 
