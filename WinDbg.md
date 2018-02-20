@@ -8,3 +8,7 @@ Load the SOS debugger:
 
 Managed library for analysing processes or dump files:
 https://github.com/Microsoft/clrmd
+
+# Debug Diagnostics
+
+Can be used for tracking memory leaks https://blogs.msdn.microsoft.com/tess/2010/01/14/debugging-native-memory-leaks-with-debug-diag-1-1/
