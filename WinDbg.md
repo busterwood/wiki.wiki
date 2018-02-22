@@ -1,6 +1,10 @@
 Load the SOS debugger:
 
-`.loadby sos clr`
+* `.loadby sos clr` to load sos
+* `!eeheap -gc` to see the generational memory
+* `!dumpheap -stat` to a summary of numbers of objects allocated
+* `!finalizequeue` to see the objects on the finalization queue
+* `!eestack -ee` to see all the threads with managed stacks
 
 [Investigating issues with unmanaged memory](http://kate-butenko.blogspot.co.uk/2012/07/investigating-issues-with-unmanaged.html)
 
@@ -9,6 +13,3 @@ Load the SOS debugger:
 Managed library for analysing processes or dump files:
 https://github.com/Microsoft/clrmd
 
-# Debug Diagnostics
-
-Can be used for tracking memory leaks https://blogs.msdn.microsoft.com/tess/2010/01/14/debugging-native-memory-leaks-with-debug-diag-1-1/
