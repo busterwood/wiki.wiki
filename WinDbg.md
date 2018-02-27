@@ -14,3 +14,7 @@ Load the SOS debugger:
 Managed library for analysing processes or dump files:
 https://github.com/Microsoft/clrmd
 
+# perfview
+
+https://github.com/Microsoft/perfview
+
