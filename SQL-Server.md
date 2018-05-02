@@ -33,7 +33,7 @@ The [following restrictions](https://msdn.microsoft.com/en-us/library/mt786797.a
 # Issues
 
 The `MERGE` statement has several issues to be wary about:
-* When merging _from_ a temp table or table variable make sure that the source has a primary key __otherwise concurrent `MERGE` statements can deadlock__ due to reading source rows in random order and taking out a page lock. See [merge statement deadlocking itself](https://dba.stackexchange.com/questions/23467/merge-statement-deadlocking-itself)
+* When merging _from_ a temp table or table variable make sure that the source has a __primary key__ _otherwise concurrent `MERGE` statements can deadlock_ due to reading source rows in random order and taking out a page lock. See [merge statement deadlocking itself](https://dba.stackexchange.com/questions/23467/merge-statement-deadlocking-itself)
 * Use `WITH (HOLDLOCK)` hint to avoid race conditions on insert leading to _primary key violation_ errors. See [Race condition with merge](http://weblogs.sqlteam.com/dang/archive/2009/01/31/UPSERT-Race-Condition-With-MERGE.aspx)
 
 # Tips
