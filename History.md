@@ -18,6 +18,8 @@ More work on [ALGOL](https://en.wikipedia.org/wiki/ALGOL) by Dijkstra, Tony Hoar
 
 [Burroughs B5000 mainframe](https://en.wikipedia.org/wiki/Burroughs_large_systems#B5000) (1961) hardware and software together, including a stack-based virtual machine - like JVM and CLR!
 
+[Sketchpad](https://en.wikipedia.org/wiki/Sketchpad) (1963) invents computer graphics, CAD, object-oriented programming, geometric constraints.
+
 [META-II](https://en.wikipedia.org/wiki/META_II) compiler-compiler (1964) is language and compiler that produces other compliers via a simple assembly language.
 
 [TREE-META](https://en.wikipedia.org/wiki/TREE-META) compiler-compiler (1968) is language and compiler with two phases: parse and generate.
