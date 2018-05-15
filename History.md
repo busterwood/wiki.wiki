@@ -5,7 +5,7 @@ Register machines, i.e. explicit store and load from a number of registers.
 
 Fortran developed at IBM (1953-57), with `IF` statements, `DO`loops and I/O, subroutines and access to `COMMON` global variables.  First *optimizing compiler*.
 
-[ALGOL](https://en.wikipedia.org/wiki/ALGOL) (1958) first language with `begin...end` blocks, nested functions, BNF.  Worked on By Backus, Naur and others.
+[ALGOL](https://en.wikipedia.org/wiki/ALGOL) (1958) first language with `begin...end` blocks, nested functions, BNF.  Worked on by Backus, Naur and others.
 
 [LISP](https://en.wikipedia.org/wiki/Lisp_(programming_language)) (1958) by John McCarthy includes tree data structures, automatic storage management, dynamic typing, conditionals, higher-order functions, recursion, the self-hosting compiler and the read–eval–print loop.
 
