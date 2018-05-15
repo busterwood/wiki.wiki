@@ -1,11 +1,16 @@
 ### 1950s
 Assembly language (first created 1947), labels, branch to labels, **goto programming**.
+
 Register machines, i.e. explicit store and load from a number of registers.
-Fortran developed at IBM (1953-57).
 
-####1960s
+Fortran developed at IBM (1953-57), with `IF` statements, `DO`loops and I/O, subroutines and access to `COMMON` global variables.
 
+### 1960s
+COBOL with I/O interface for records.
 
+[Burroughs B5000 mainframe](https://en.wikipedia.org/wiki/Burroughs_large_systems#B5000) (1961) hardware and software together, including a stack-based virtual machine - like JVM and CLR!
+
+[META-II](https://en.wikipedia.org/wiki/META_II) compiler-compiler (1964) is language and compiler that produces other compliers via a simple assembly language.
 
 ### 1970s
 
