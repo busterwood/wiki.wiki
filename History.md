@@ -7,12 +7,14 @@ Fortran developed at IBM (1953-57), with `IF` statements, `DO`loops and I/O, sub
 
 [ALGOL](https://en.wikipedia.org/wiki/ALGOL) (1958) first language with `begin...end` blocks, nested functions, BNF.  Worked on by Backus, Naur and others.
 
-[LISP](https://en.wikipedia.org/wiki/Lisp_(programming_language)) (1958) by John McCarthy includes tree data structures, automatic storage management, dynamic typing, conditionals, higher-order functions, recursion, the self-hosting compiler and the read–eval–print loop.
+[LISP](https://en.wikipedia.org/wiki/Lisp_(programming_language)) (1958) by John McCarthy includes tree data structures, automatic storage management, dynamic typing, conditionals, higher-order functions, recursion, the self-hosting compiler, the read–eval–print loop, code is data, macros for language extension.
 
 ## 1960s
 COBOL (1960) with I/O interface for records.
 
 More work on [ALGOL](https://en.wikipedia.org/wiki/ALGOL) by Dijkstra, Tony Hoare, John McCarthy, Alan Perlis and Niklaus Wirth.
+
+[APL](https://en.wikipedia.org/wiki/APL_(programming_language)) multi-dimensional array programming, chains of monadic or dyadic functions, and operators acting on arrays.
 
 [Burroughs B5000 mainframe](https://en.wikipedia.org/wiki/Burroughs_large_systems#B5000) (1961) hardware and software together, including a stack-based virtual machine - like JVM and CLR!
 
