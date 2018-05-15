@@ -1,4 +1,4 @@
-### 1950s
+## 1950s
 Assembly language (first created 1947), labels, branch to labels, **goto programming**.
 
 Register machines, i.e. explicit store and load from a number of registers.
@@ -9,7 +9,7 @@ Fortran developed at IBM (1953-57), with `IF` statements, `DO`loops and I/O, sub
 
 [LISP](https://en.wikipedia.org/wiki/Lisp_(programming_language)) (1958) by John McCarthy includes tree data structures, automatic storage management, dynamic typing, conditionals, higher-order functions, recursion, the self-hosting compiler and the read–eval–print loop.
 
-### 1960s
+## 1960s
 COBOL (1960) with I/O interface for records.
 
 More work on [ALGOL](https://en.wikipedia.org/wiki/ALGOL) by Dijkstra, Tony Hoare, John McCarthy, Alan Perlis and Niklaus Wirth.
@@ -21,7 +21,6 @@ More work on [ALGOL](https://en.wikipedia.org/wiki/ALGOL) by Dijkstra, Tony Hoar
 [TREE-META](https://en.wikipedia.org/wiki/TREE-META) compiler-compiler (1968) is language and compiler with two phases: parse and generate.
 
 
-
-### 1970s
+## 1970s
 
 Indirect addressing (1971), i.e. goto a computed address
