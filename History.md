@@ -5,10 +5,10 @@ Register machines, i.e. explicit store and load from a number of registers.
 
 Fortran developed at IBM (1953-57), with `IF` statements, `DO`loops and I/O, subroutines and access to `COMMON` global variables.  First *optimizing compiler*.
 
-[ALGOL](https://en.wikipedia.org/wiki/ALGOL) 
+[ALGOL](https://en.wikipedia.org/wiki/ALGOL) (1958) first language with `begin...end` blocks, nested functions, BNF.  Worked on By Backus, Naur, Dijkstra, Tony Hoare, John McCarthy, Alan Perlis
 
 ### 1960s
-COBOL with I/O interface for records.
+COBOL (1960) with I/O interface for records.
 
 [Burroughs B5000 mainframe](https://en.wikipedia.org/wiki/Burroughs_large_systems#B5000) (1961) hardware and software together, including a stack-based virtual machine - like JVM and CLR!
 
