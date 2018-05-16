@@ -39,6 +39,8 @@ Compiler-compilers such as [META-II](https://en.wikipedia.org/wiki/META_II) (196
 
 [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)) (1970) notable for teaching structured programming, ported to APPLE II, Turbo Pascal (1980s) on IBM PC.
 
+[On the criteria to be used in decomposing systems into modules](http://repository.cmu.edu/cgi/viewcontent.cgi?article=2979&context=compsci) (1971) by Parnas is the classic paper on dividing systems into modules.  Also see [The Morning Paper blog](https://blog.acolyer.org/2016/09/05/on-the-criteria-to-be-used-in-decomposing-systems-into-modules/)
+
 Indirect addressing (1971), i.e. goto a computed address.
 
 [Smalltalk](https://en.wikipedia.org/wiki/Smalltalk) (1972) by Alan Kay, Dan Ingalls and Adele Goldberg.  Object-oriented (message passing), reflection, dynamically typed, modifiable while running, patterns including MVC, GUI, windowing system, mouse input.
