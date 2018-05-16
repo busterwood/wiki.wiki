@@ -15,7 +15,7 @@ Fortran developed at IBM (1953-57), with `IF` statements, `DO` loops, `GO TO` st
 ## 1960s
 COBOL (1960) with English-like syntax, sequential and indexed I/O for hierarical records.
 
-[Burroughs B5000 mainframe](https://en.wikipedia.org/wiki/Burroughs_large_systems#B5000) (1961) hardware and software together, including a stack-based virtual machine - like JVM and CLR!
+[Burroughs B5000 mainframe](https://en.wikipedia.org/wiki/Burroughs_large_systems#B5000) (1961) hardware and software together, including a stack-based virtual machine (a bit like the JVM and CLR).
 
 [Sketchpad](https://en.wikipedia.org/wiki/Sketchpad) (1963) invents computer graphics, CAD, geometric constraints and the roots of object-oriented systems.
 
