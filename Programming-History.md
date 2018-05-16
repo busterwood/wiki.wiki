@@ -23,6 +23,8 @@ Register machines, i.e. explicit store and load from a number of registers.
 
 Compiler-compilers such as [META-II](https://en.wikipedia.org/wiki/META_II) (1964) and [TREE-META](https://en.wikipedia.org/wiki/TREE-META) (1968) make it possible to create new languages easily, i.e. [domain-specific languages](https://en.wikipedia.org/wiki/Domain-specific_language).
 
+[Solution of a problem in concurrent programming control](http://www.di.ens.fr/~pouzet/cours/systeme/bib/dijkstra.pdf) (1965) by Dijkstra introduces *critical sections* for mutual exclusion.
+
 [ALGOL W](https://en.wikipedia.org/wiki/ALGOL_W) (1966) by Tony Hoare and Niklaus Wirth extends ALGO with discriminated union record reference type and the `IS` statement to test the record type of a reference. Also adds call-by-value and concurrency.
 
 [APL](https://en.wikipedia.org/wiki/APL_(programming_language)) (1966) multi-dimensional array programming, chains of monadic  functions, dyadic functions and operators acting on arrays.
@@ -50,6 +52,8 @@ Indirect addressing (1971), i.e. goto a computed address.
 [C](https://en.wikipedia.org/wiki/C_(programming_language)) (1972) by Dennis Ritchie didn't really add anything new, but was efficient enough to replace assembly language in the creation of operating systems.
 
 [ML](https://en.wikipedia.org/wiki/ML_(programming_language)) (1973) by Robin Milner is a strongly typed functional programming language with inferred types (Hindley-Milner type inference), pattern matching, garbage collection and exception handling.
+
+[Monitors](https://en.wikipedia.org/wiki/Monitor_(synchronization)) (1973/74) by Per Brinch Hansen and Tony Hoare combine locks and queues so threads can wait for some condition.
 
 [SQL](https://en.wikipedia.org/wiki/SQL) (1974) by Donald D. Chamberlin and Raymond F. Boyce is a domain-specific language for relational database systems based on Codd's relational data model.
 
