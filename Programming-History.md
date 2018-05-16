@@ -46,7 +46,7 @@ Indirect addressing (1971), i.e. goto a computed address.
 
 ## 1990s
 
-[Unit test framework](https://shebanator.com/2007/08/21/a-brief-history-of-test-frameworks/), first introduced in Taligent (1991) but popularized by JUnit (1998).
+[Unit test framework](https://shebanator.com/2007/08/21/a-brief-history-of-test-frameworks/), first introduced in Taligent and SUnit (1991) but popularized by JUnit (1998).
 
 ## 2000s
 
