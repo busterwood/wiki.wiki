@@ -33,4 +33,4 @@ Indirect addressing (1971), i.e. goto a computed address.
 
 [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)) (1970) notable for teaching structured programming, ported to APPLE II, Turbo Pascal (1980s) on IBM PC.
 
-[CLU](https://en.wikipedia.org/wiki/CLU_%28programming_language%29) (1975) by Liskov, had abstract data types, classes (clusters), paramterized types (generics!), iterators and exceptions.  The exception mechanism was low cost - only twice that of a normal code.
+[CLU](https://en.wikipedia.org/wiki/CLU_%28programming_language%29) (1975) by Liskov, had abstract data types, classes (clusters), paramterized types (generics!), iterators, exception, multiple assignment and multiple return values.  The exception mechanism was low cost - only twice that of a normal code.
