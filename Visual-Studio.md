@@ -1,4 +1,4 @@
-I run visual studio with the following extension, which does *not* include ReSharper:
+I run visual studio with the following extensions, *not* ReSharper:
 * [DuplicateSelection](https://marketplace.visualstudio.com/items?itemName=ctlajoie.DuplicateSelection)
 * [Select Next Occurance](https://github.com/2mas/SelectNextOccurrence) for Sublime Text like editing
 * [Ref12](https://marketplace.visualstudio.com/items?itemName=SchabseSLaks.Ref12) to take you to the reference source
