@@ -29,9 +29,9 @@ Compiler-compilers such as [META-II](https://en.wikipedia.org/wiki/META_II) (196
 
 [Go to considered harmful](https://homepages.cwi.nl/~storm/teaching/reader/Dijkstra68.pdf) 1968 by Dijkstra, where he suggests programs with `go to` statements are less understandable by humans, so should be avoided.
 
-## 1970s
+[Relation model of data](https://en.wikipedia.org/wiki/Relational_model) (1969) by is Codd published, based on [relational algebra](https://en.wikipedia.org/wiki/Relational_algebra).
 
-[Relation model of data](https://en.wikipedia.org/wiki/Relational_model) by is Codd published, based on [relational algebra](https://en.wikipedia.org/wiki/Relational_algebra).
+## 1970s
 
 [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)) (1970) notable for teaching structured programming, ported to APPLE II, Turbo Pascal (1980s) on IBM PC.
 
