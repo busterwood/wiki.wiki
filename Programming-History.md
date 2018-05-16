@@ -31,16 +31,19 @@ Compiler-compilers such as [META-II](https://en.wikipedia.org/wiki/META_II) (196
 
 ## 1970s
 
-Indirect addressing (1971), i.e. goto a computed address.
-
 [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)) (1970) notable for teaching structured programming, ported to APPLE II, Turbo Pascal (1980s) on IBM PC.
 
+Indirect addressing (1971), i.e. goto a computed address.
+
 [Smalltalk](https://en.wikipedia.org/wiki/Smalltalk) (1972) by Alan Kay, Dan Ingalls and Adele Goldberg.  Object-oriented (message passing), reflection, dynamically typed, modifiable while running, patterns including MVC, GUI, windowing system, mouse input.
+
+[Prolog](https://en.wikipedia.org/wiki/Prolog) (1972) by Alain Colmerauer with Philippe Roussel. A declarative logic programming language, you state facts and rules and the engine deduces the answer.
 
 [Structured programming with go to statements](https://homepages.cwi.nl/~storm/teaching/reader/Knuth74.pdf) (1974) by Knuth which argues elimination of `go to` statements is not desirable when it make the code *less understandable*, i.e. appropriate use of `go to` is good, inappropriate use is bad!
 
 [CLU](https://en.wikipedia.org/wiki/CLU_%28programming_language%29) (1975) by Liskov, had abstract data types, classes (clusters), paramterized types with contraints (generic types with `where` clause!), iterators (`foreach` loops over collections), exceptions, multiple assignment and multiple return values.  The exception mechanism was low cost - only twice that of a normal code.
 
+[Datalog](https://en.wikipedia.org/wiki/Datalog) (1977) for deductive databases, subset of Prolog.
 ## 1980s
 [Design by contract](https://en.wikipedia.org/wiki/Design_by_contract) (1986) by Bertrand Meyer introduces pre-conditions, post-conditions and invariants to checking implementation correctness.
 
