@@ -40,5 +40,6 @@ Indirect addressing (1971), i.e. goto a computed address.
 [CLU](https://en.wikipedia.org/wiki/CLU_%28programming_language%29) (1975) by Liskov, had abstract data types, classes (clusters), paramterized types with contraints (generic types with `where` clause!), iterators (`foreach` loops over collectoins), exception, multiple assignment and multiple return values.  The exception mechanism was low cost - only twice that of a normal code.
 
 ## 1980s
+[Design by contract](https://en.wikipedia.org/wiki/Design_by_contract) (1986) by Bertrand Meyer introduces pre-conditions, post-conditions and invariants to checking implementation correctness.
 
 [Law of Demeter](https://homepages.cwi.nl/~storm/teaching/reader/LieberherrHolland89.pdf) (1989) for minimizing coupling in object-oriented programs.
