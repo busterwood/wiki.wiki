@@ -43,7 +43,7 @@ Indirect addressing (1971), i.e. goto a computed address.
 
 [Prolog](https://en.wikipedia.org/wiki/Prolog) (1972) by Alain Colmerauer with Philippe Roussel. A declarative logic programming language, you state facts and rules and the engine deduces the answer.
 
-[C](https://en.wikipedia.org/wiki/C_(programming_language)) (1972) by Dennis Ritchie didn't really add anything new, but it is still very popular as it was (and is) used to create Unix and other operating systems.
+[C](https://en.wikipedia.org/wiki/C_(programming_language)) (1972) by Dennis Ritchie didn't really add anything new, but was efficient enough to replace assembly language in the creation of operating systems.
 
 [ML](https://en.wikipedia.org/wiki/ML_(programming_language)) (1973) by Robin Milner is a strongly typed functional programming language with inferred types (Hindley-Milner type inference).
 
