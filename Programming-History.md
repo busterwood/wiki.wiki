@@ -31,6 +31,8 @@ Compiler-compilers such as [META-II](https://en.wikipedia.org/wiki/META_II) (196
 
 [Relation model of data](https://en.wikipedia.org/wiki/Relational_model) (1969) by is Codd published, based on [relational algebra](https://en.wikipedia.org/wiki/Relational_algebra).
 
+[Coupling and Cohesion](https://en.wikipedia.org/wiki/Coupling_(computer_programming)) (late 1960s) by Larry Constantine measures software design quality.
+
 ## 1970s
 
 [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)) (1970) notable for teaching structured programming, ported to APPLE II, Turbo Pascal (1980s) on IBM PC.
