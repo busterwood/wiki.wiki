@@ -53,7 +53,7 @@ Indirect addressing (1971), i.e. goto a computed address.
 
 [ML](https://en.wikipedia.org/wiki/ML_(programming_language)) (1973) by Robin Milner is a strongly typed functional programming language with inferred types (Hindley-Milner type inference), pattern matching, garbage collection and exception handling.
 
-[Monitors](https://en.wikipedia.org/wiki/Monitor_(synchronization)) (1973/74) by Per Brinch Hansen and Tony Hoare combine locks and queues so threads can wait for some condition.  These are the Java and .NET Monitor class with pulse, pulse all and wait operations.
+[Monitors](https://en.wikipedia.org/wiki/Monitor_(synchronization)) (1973/74) by Per Brinch Hansen and Tony Hoare combine locks and queues so threads can wait for some condition.  Java and .NET have a Monitor class with pulse, pulse all and wait operations.
 
 [SQL](https://en.wikipedia.org/wiki/SQL) (1974) by Donald D. Chamberlin and Raymond F. Boyce is a domain-specific language for relational database systems based on Codd's relational data model.
 
