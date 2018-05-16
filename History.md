@@ -35,4 +35,10 @@ Indirect addressing (1971), i.e. goto a computed address.
 
 [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)) (1970) notable for teaching structured programming, ported to APPLE II, Turbo Pascal (1980s) on IBM PC.
 
+[Structured programming with go to statements](https://homepages.cwi.nl/~storm/teaching/reader/Knuth74.pdf) (1974) by Knuth which argues elimination of `go to` statements is not desirable where is make the code *less understandable*, i.e. appropriate use of `go to` is good, inappropriate use is bad!
+
 [CLU](https://en.wikipedia.org/wiki/CLU_%28programming_language%29) (1975) by Liskov, had abstract data types, classes (clusters), paramterized types with contraints (generic types with `where` clause!), iterators (`foreach` loops over collectoins), exception, multiple assignment and multiple return values.  The exception mechanism was low cost - only twice that of a normal code.
+
+## 1980s
+
+[Law of Demeter](https://homepages.cwi.nl/~storm/teaching/reader/LieberherrHolland89.pdf) (1989) for minimizing coupling in object-oriented programs.
