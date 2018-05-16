@@ -5,22 +5,22 @@ Register machines, i.e. explicit store and load from a number of registers.
 
 Fortran developed at IBM (1953-57), with `IF` statements, `DO`loops and I/O, subroutines and access to `COMMON` global variables.  First *optimizing compiler*.
 
-[ALGOL](https://en.wikipedia.org/wiki/ALGOL) (1958) first language with `begin...end` blocks, nested functions, BNF.  Worked on by Backus, Naur and others. ALGOL also had "call-by-name" lazy evaluation of arguments.
+[ALGOL](https://en.wikipedia.org/wiki/ALGOL) (1958) first language with `begin...end` blocks, nested functions, BNF.  Worked on by Backus, Naur and later Dijkstra, John McCarthy and Alan Perlis. ALGOL also had "call-by-name" lazy evaluation of arguments.
 
 [LISP](https://en.wikipedia.org/wiki/Lisp_(programming_language)) (1958) by John McCarthy includes tree data structures, automatic storage management, dynamic typing, conditionals, higher-order functions, recursion, the self-hosting compiler, the read–eval–print loop, code is data, macros for language extension.
 
 ## 1960s
 COBOL (1960) with English-like syntax, sequential and indexed I/O for hierarical records.
 
-Implementations and extensions to [ALGOL](https://en.wikipedia.org/wiki/ALGOL) by Dijkstra, Tony Hoare, John McCarthy, Alan Perlis and Niklaus Wirth.
-
-[APL](https://en.wikipedia.org/wiki/APL_(programming_language)) multi-dimensional array programming, chains of monadic or dyadic functions, and operators acting on arrays.
-
 [Burroughs B5000 mainframe](https://en.wikipedia.org/wiki/Burroughs_large_systems#B5000) (1961) hardware and software together, including a stack-based virtual machine - like JVM and CLR!
 
 [Sketchpad](https://en.wikipedia.org/wiki/Sketchpad) (1963) invents computer graphics, CAD, object-oriented programming (classes and objects), geometric constraints.
 
 Compiler-compilers such as [META-II](https://en.wikipedia.org/wiki/META_II) (1964) and [TREE-META](https://en.wikipedia.org/wiki/TREE-META) make it possible to create new languages easily.
+
+[ALGOL W](https://en.wikipedia.org/wiki/ALGOL_W) (1966) by Tony Hoare and Niklaus Wirth extends ALGO with discriminated union record reference type and the `IS` statement to test a reference for type.
+
+[APL](https://en.wikipedia.org/wiki/APL_(programming_language)) (1966) multi-dimensional array programming, chains of monadic  functions, dyadic functions and operators acting on arrays.
 
 ## 1970s
 
