@@ -52,4 +52,6 @@ Indirect addressing (1971), i.e. goto a computed address.
 
 ## 2000s
 
-[OMeta](http://www.tinlizzie.org/ometa/) (2007) updates the ideas of compiler-compliers for modern languages.
+[Parsing expression grammars](https://en.wikipedia.org/wiki/Parsing_expression_grammar) or PEGs (2004) by Bryan Ford for parsing languages.
+
+[OMeta](http://www.tinlizzie.org/ometa/) (2007) updates the ideas of compiler-compliers for modern languages using PEGs with left-recursion.  Comes out of [Viewpoints Research](http://www.vpri.org/) headed by Alan Kay
