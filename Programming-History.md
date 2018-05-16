@@ -41,6 +41,8 @@ Indirect addressing (1971), i.e. goto a computed address.
 
 [ML](https://en.wikipedia.org/wiki/ML_(programming_language)) (1973) by Robin Milner.  Functional programming language with types and Hindley-Milner type inference.
 
+[SQL](https://en.wikipedia.org/wiki/SQL) (1974) by Donald D. Chamberlin and Raymond F. Boyce is a domain-specific language for relational database systems based on [relational algebra](https://en.wikipedia.org/wiki/Relational_algebra).
+
 [Structured programming with go to statements](https://homepages.cwi.nl/~storm/teaching/reader/Knuth74.pdf) (1974) by Knuth which argues elimination of `go to` statements is not desirable when it make the code *less understandable*, i.e. appropriate use of `go to` is good, inappropriate use is bad!
 
 [CLU](https://en.wikipedia.org/wiki/CLU_%28programming_language%29) (1975) by Liskov, had abstract data types, classes (clusters), paramterized types with contraints (generic types with `where` clause!), iterators (`foreach` loops over collections), exceptions, multiple assignment and multiple return values.  The exception mechanism was low cost - only twice that of a normal code.
