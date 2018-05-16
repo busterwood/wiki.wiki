@@ -39,7 +39,7 @@ Compiler-compilers such as [META-II](https://en.wikipedia.org/wiki/META_II) (196
 
 [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)) (1970) notable for teaching structured programming, ported to APPLE II, Turbo Pascal (1980s) on IBM PC.
 
-[On the criteria to be used in decomposing systems into modules](http://repository.cmu.edu/cgi/viewcontent.cgi?article=2979&context=compsci) (1971) by Parnas discusses the benifits of dividing systems into modules and introduces the idea of *information hiding*.  Also see [The Morning Paper blog](https://blog.acolyer.org/2016/09/05/on-the-criteria-to-be-used-in-decomposing-systems-into-modules/)
+[On the criteria to be used in decomposing systems into modules](http://repository.cmu.edu/cgi/viewcontent.cgi?article=2979&context=compsci) (1971) by Parnas discusses the benifits of dividing systems into modules and introduces the term *information hiding*.  Also see [The Morning Paper blog](https://blog.acolyer.org/2016/09/05/on-the-criteria-to-be-used-in-decomposing-systems-into-modules/)
 
 Indirect addressing (1971), i.e. goto a computed address.
 
