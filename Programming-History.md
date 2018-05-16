@@ -8,7 +8,7 @@ Register machines, i.e. explicit store and load from a number of registers.
 
 [Fortran](https://en.wikipedia.org/wiki/Fortran) developed at IBM (1953-57), with `IF` statements, `DO` loops, `GO TO` statements, I/O, subroutines and access to `COMMON` global variables.  First *optimizing compiler*.
 
-[ALGOL](https://en.wikipedia.org/wiki/ALGOL) (1958) first language with `begin...end` blocks, nested functions, BNF and "call-by-name" lazy evaluation of arguments.  Worked on by Backus, Naur and later Dijkstra, John McCarthy and Alan Perlis. 
+[ALGOL](https://en.wikipedia.org/wiki/ALGOL) (1958) first language with `begin...end` blocks, block-local variables, nested functions, BNF and "call-by-name" lazy evaluation of arguments.  Worked on by Backus, Naur and later Dijkstra, John McCarthy and Alan Perlis. 
 
 [LISP](https://en.wikipedia.org/wiki/Lisp_(programming_language)) (1958) by John McCarthy includes tree data structures, automatic storage management, dynamic typing, conditionals, higher-order functions, recursion, the self-hosting compiler, the read–eval–print loop, code is data, macros for language extension.
 
