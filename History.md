@@ -25,6 +25,8 @@ Compiler-compilers such as [META-II](https://en.wikipedia.org/wiki/META_II) (196
 
 [APL](https://en.wikipedia.org/wiki/APL_(programming_language)) (1966) multi-dimensional array programming, chains of monadic  functions, dyadic functions and operators acting on arrays.
 
+[Simula](https://en.wikipedia.org/wiki/Simula) (1967) introduces object, classes, inheritance, subclasses, virtual methods, corountines and had run-time garbage collection.
+
 ## 1970s
 
 Indirect addressing (1971), i.e. goto a computed address
