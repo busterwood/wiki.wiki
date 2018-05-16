@@ -35,7 +35,7 @@ Indirect addressing (1971), i.e. goto a computed address.
 
 [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)) (1970) notable for teaching structured programming, ported to APPLE II, Turbo Pascal (1980s) on IBM PC.
 
-[Smalltalk](https://en.wikipedia.org/wiki/Smalltalk) (1972) by Alan Kay, Dan Ingalls and Adele Goldberg.  Object-oriented (message passing), reflection, dynamically typed, modifiable while running, patterns including MVC, GUI, windowing system.
+[Smalltalk](https://en.wikipedia.org/wiki/Smalltalk) (1972) by Alan Kay, Dan Ingalls and Adele Goldberg.  Object-oriented (message passing), reflection, dynamically typed, modifiable while running, patterns including MVC, GUI, windowing system, mouse input.
 
 [Structured programming with go to statements](https://homepages.cwi.nl/~storm/teaching/reader/Knuth74.pdf) (1974) by Knuth which argues elimination of `go to` statements is not desirable when it make the code *less understandable*, i.e. appropriate use of `go to` is good, inappropriate use is bad!
 
