@@ -54,8 +54,10 @@ Indirect addressing (1971), i.e. goto a computed address.
 [CLU](https://en.wikipedia.org/wiki/CLU_%28programming_language%29) (1975) by Liskov, had abstract data types, classes (clusters), paramterized types with contraints (generic types with `where` clause!), iterators (`foreach` loops over collections), exceptions, multiple assignment and multiple return values.  The exception mechanism was low cost - only twice that of a normal code.
 
 [Datalog](https://en.wikipedia.org/wiki/Datalog) (1977) for deductive databases, subset of Prolog.
+
 ## 1980s
-[Design by contract](https://en.wikipedia.org/wiki/Design_by_contract) (1986) by Bertrand Meyer introduces pre-conditions, post-conditions and invariants to checking implementation correctness.
+
+[Eiffel](https://en.wikipedia.org/wiki/Eiffel_(programming_language)) (1986) by Bertrand Meyer introduces design by contract, i.e. pre-conditions, post-conditions and invariant checking.
 
 [Law of Demeter](https://homepages.cwi.nl/~storm/teaching/reader/LieberherrHolland89.pdf) (1989) for minimizing coupling in object-oriented programs.
 
