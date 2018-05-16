@@ -39,6 +39,8 @@ Indirect addressing (1971), i.e. goto a computed address.
 
 [Prolog](https://en.wikipedia.org/wiki/Prolog) (1972) by Alain Colmerauer with Philippe Roussel. A declarative logic programming language, you state facts and rules and the engine deduces the answer.
 
+[ML](https://en.wikipedia.org/wiki/ML_(programming_language)) (1973) by Robin Milner.  Functional programming language with types and Hindley-Milner type inferance.
+
 [Structured programming with go to statements](https://homepages.cwi.nl/~storm/teaching/reader/Knuth74.pdf) (1974) by Knuth which argues elimination of `go to` statements is not desirable when it make the code *less understandable*, i.e. appropriate use of `go to` is good, inappropriate use is bad!
 
 [CLU](https://en.wikipedia.org/wiki/CLU_%28programming_language%29) (1975) by Liskov, had abstract data types, classes (clusters), paramterized types with contraints (generic types with `where` clause!), iterators (`foreach` loops over collections), exceptions, multiple assignment and multiple return values.  The exception mechanism was low cost - only twice that of a normal code.
