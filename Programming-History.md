@@ -43,7 +43,7 @@ Indirect addressing (1971), i.e. goto a computed address.
 
 [ML](https://en.wikipedia.org/wiki/ML_(programming_language)) (1973) by Robin Milner.  Functional programming language with types and Hindley-Milner type inference.
 
-[SQL](https://en.wikipedia.org/wiki/SQL) (1974) by Donald D. Chamberlin and Raymond F. Boyce is a domain-specific language for relational database systems based on [relational algebra](https://en.wikipedia.org/wiki/Relational_algebra).
+[SQL](https://en.wikipedia.org/wiki/SQL) (1974) by Donald D. Chamberlin and Raymond F. Boyce is a domain-specific language for relational database systems based on Codd's relational data model.
 
 [Structured programming with go to statements](https://homepages.cwi.nl/~storm/teaching/reader/Knuth74.pdf) (1974) by Knuth which argues elimination of `go to` statements is not desirable when it make the code *less understandable*, i.e. appropriate use of `go to` is good, inappropriate use is bad!
 
