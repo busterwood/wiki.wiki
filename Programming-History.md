@@ -59,7 +59,11 @@ Indirect addressing (1971), i.e. goto a computed address.
 
 [Datalog](https://en.wikipedia.org/wiki/Datalog) (1977) for deductive databases, subset of Prolog.
 
+[Communicating sequential processes (CSP)](https://en.wikipedia.org/wiki/Communicating_sequential_processes) by Tony Hoare is a formal language for describing patterns of interaction in concurrent systems.
+
 ## 1980s
+
+[Occam](https://en.wikipedia.org/wiki/Occam_(programming_language)) (1983) by David May was the first language to support concurrency with CSP (channels).
 
 [Eiffel](https://en.wikipedia.org/wiki/Eiffel_(programming_language)) (1986) by Bertrand Meyer introduces design by contract, i.e. pre-conditions, post-conditions and invariant checking.
 
