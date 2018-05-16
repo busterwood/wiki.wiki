@@ -6,6 +6,8 @@ Register machines, i.e. explicit store and load from a number of registers.
 
 ## 1950s
 
+[Regular expressions](https://en.wikipedia.org/wiki/Regular_expression) (1951) by Stephen Cole Kleen. Made popular in the 1970s by Unix.
+
 [Fortran](https://en.wikipedia.org/wiki/Fortran) developed at IBM (1953-57), with `IF` statements, `DO` loops, `GO TO` statements, I/O, subroutines and access to `COMMON` global variables.  First *optimizing compiler*.
 
 [ALGOL](https://en.wikipedia.org/wiki/ALGOL) (1958) first language with `begin...end` blocks, block-local variables, nested functions, BNF and "call-by-name" lazy evaluation of arguments.  Worked on by Backus, Naur and later Dijkstra, John McCarthy and Alan Perlis. 
