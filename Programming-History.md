@@ -19,6 +19,8 @@ Register machines, i.e. explicit store and load from a number of registers.
 
 [Burroughs B5000 mainframe](https://en.wikipedia.org/wiki/Burroughs_large_systems#B5000) (1961) hardware and software designed together, including a stack-based virtual machine (a bit like the JVM and CLR).
 
+[Semaphore](https://en.wikipedia.org/wiki/Semaphore_(programming)) invented by Dijkstra for sharing concurrent resources.
+
 [Sketchpad](https://en.wikipedia.org/wiki/Sketchpad) (1963) invents computer graphics, CAD, geometric constraints and the roots of object-oriented systems.
 
 Compiler-compilers such as [META-II](https://en.wikipedia.org/wiki/META_II) (1964) and [TREE-META](https://en.wikipedia.org/wiki/TREE-META) (1968) make it possible to create new languages easily, i.e. [domain-specific languages](https://en.wikipedia.org/wiki/Domain-specific_language).
