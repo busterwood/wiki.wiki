@@ -3,7 +3,7 @@ Assembly language (first created 1947), labels, branch to labels, **goto program
 
 Register machines, i.e. explicit store and load from a number of registers.
 
-Fortran developed at IBM (1953-57), with `IF` statements, `DO`loops and I/O, subroutines and access to `COMMON` global variables.  First *optimizing compiler*.
+Fortran developed at IBM (1953-57), with `IF` statements, `DO` loops, `GO TO` statements, I/O, subroutines and access to `COMMON` global variables.  First *optimizing compiler*.
 
 [ALGOL](https://en.wikipedia.org/wiki/ALGOL) (1958) first language with `begin...end` blocks, nested functions, BNF.  Worked on by Backus, Naur and later Dijkstra, John McCarthy and Alan Perlis. ALGOL also had "call-by-name" lazy evaluation of arguments.
 
