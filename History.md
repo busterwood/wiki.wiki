@@ -27,10 +27,12 @@ Compiler-compilers such as [META-II](https://en.wikipedia.org/wiki/META_II) (196
 
 [Simula](https://en.wikipedia.org/wiki/Simula) (1967) by Ole-Johan Dahl and Kristen Nygaard, introduced objects, classes, inheritance, subclasses, virtual methods, corountines and had run-time garbage collection.
 
+[Go to considered harmful](https://homepages.cwi.nl/~storm/teaching/reader/Dijkstra68.pdf) 1968 by Dijkstra, where he suggests programs with `go to` statements are less understandable by humans, so should be avoided.
+
 ## 1970s
 
 Indirect addressing (1971), i.e. goto a computed address.
 
 [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)) (1970) notable for teaching structured programming, ported to APPLE II, Turbo Pascal (1980s) on IBM PC.
 
-[CLU](https://en.wikipedia.org/wiki/CLU_%28programming_language%29) (1975) by Liskov, had abstract data types, classes (clusters), paramterized types with contraints (generic types with `where` clause!), iterators, exception, multiple assignment and multiple return values.  The exception mechanism was low cost - only twice that of a normal code.
+[CLU](https://en.wikipedia.org/wiki/CLU_%28programming_language%29) (1975) by Liskov, had abstract data types, classes (clusters), paramterized types with contraints (generic types with `where` clause!), iterators (`foreach` loops over collectoins), exception, multiple assignment and multiple return values.  The exception mechanism was low cost - only twice that of a normal code.
