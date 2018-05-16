@@ -81,6 +81,8 @@ Indirect addressing (1971), i.e. goto a computed address.
 
 [Unit test framework](https://shebanator.com/2007/08/21/a-brief-history-of-test-frameworks/), first introduced in Taligent (1991) and SUnit (1994), but popularized by JUnit (1998).
 
+[Plan 9](https://en.wikipedia.org/wiki/Plan_9_from_Bell_Labs) (1992) by Rob Pike, Ken Thompson, Dave Presotto and Phil Winterbottom.  Distributed OS successor to UNIX including per process namespaces and distributed resource sharing and UTF-8.
+
 ## 2000s
 
 [Parsing expression grammars](https://en.wikipedia.org/wiki/Parsing_expression_grammar) or PEGs (2004) by Bryan Ford for parsing languages.
