@@ -18,7 +18,7 @@ COBOL (1960) with English-like syntax, sequential and indexed I/O for hierarical
 
 Compiler-compilers such as [META-II](https://en.wikipedia.org/wiki/META_II) (1964) and [TREE-META](https://en.wikipedia.org/wiki/TREE-META) make it possible to create new languages easily.
 
-[ALGOL W](https://en.wikipedia.org/wiki/ALGOL_W) (1966) by Tony Hoare and Niklaus Wirth extends ALGO with discriminated union record reference type and the `IS` statement to test a reference for type.
+[ALGOL W](https://en.wikipedia.org/wiki/ALGOL_W) (1966) by Tony Hoare and Niklaus Wirth extends ALGO with discriminated union record reference type and the `IS` statement to test the record type of a reference. Also adds call-by-value and concurrency.
 
 [APL](https://en.wikipedia.org/wiki/APL_(programming_language)) (1966) multi-dimensional array programming, chains of monadic  functions, dyadic functions and operators acting on arrays.
 
