@@ -53,7 +53,7 @@ Indirect addressing (1971), i.e. goto a computed address.
 
 ## 1990s
 
-[Haskell](https://en.wikipedia.org/wiki/Haskell_(programming_language)) (1990) introduced type classes.
+[Haskell](https://en.wikipedia.org/wiki/Haskell_(programming_language)) (1990) introduced [type classes](https://en.wikipedia.org/wiki/Type_class), sort of generic type interface constraints.
 
 [Unit test framework](https://shebanator.com/2007/08/21/a-brief-history-of-test-frameworks/), first introduced in Taligent (1991) and SUnit (1994), but popularized by JUnit (1998).
 
