@@ -19,7 +19,8 @@ Why has the game changed?
 * Native compilation of stored procedures speeds up stored procedure execution
 * Automatic population of audit tables using [System versioned tables](https://msdn.microsoft.com/en-us/library/dn935015.aspx)
 * SQL Server now has a [JSON data type](https://msdn.microsoft.com/en-gb/library/dn921897.aspx) as well as the XML data type
-* Automatically updated [columnstore indexes on memory optimized tables](https://blogs.msdn.microsoft.com/sqlserverstorageengine/2016/02/29/real-time-operational-analytics-simple-example-using-nonclustered-clustered-columnstore-index-ncci/) enabling real-time analytics
+* Automatically updated [column store indexes](https://blogs.msdn.microsoft.com/sqlserverstorageengine/2016/02/29/real-time-operational-analytics-simple-example-using-nonclustered-clustered-columnstore-index-ncci/) 
+* [Columnstore indexes on memory optimized tables](https://blogs.msdn.microsoft.com/sqlserverstorageengine/2016/02/29/real-time-operational-analytics-using-nonclustered-columnstore-index/) enabling real-time analytics
 
 ### Restrictions
 
