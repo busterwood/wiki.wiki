@@ -59,7 +59,7 @@ Indirect addressing (1971), i.e. goto a computed address.
 
 [Datalog](https://en.wikipedia.org/wiki/Datalog) (1977) for deductive databases, subset of Prolog.
 
-[Communicating sequential processes (CSP)](https://en.wikipedia.org/wiki/Communicating_sequential_processes) by Tony Hoare is a formal language for describing patterns of interaction in concurrent systems.
+[Communicating sequential processes (CSP)](https://en.wikipedia.org/wiki/Communicating_sequential_processes) (1978) by Tony Hoare is a formal language for describing patterns of interaction in concurrent systems.
 
 ## 1980s
 
