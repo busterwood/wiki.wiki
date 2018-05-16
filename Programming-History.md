@@ -31,6 +31,8 @@ Compiler-compilers such as [META-II](https://en.wikipedia.org/wiki/META_II) (196
 
 ## 1970s
 
+[Relation model of data](https://en.wikipedia.org/wiki/Relational_model) by Codd published, based on [relational algebra](https://en.wikipedia.org/wiki/Relational_algebra).
+
 [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)) (1970) notable for teaching structured programming, ported to APPLE II, Turbo Pascal (1980s) on IBM PC.
 
 Indirect addressing (1971), i.e. goto a computed address.
