@@ -29,7 +29,7 @@ Compiler-compilers such as [META-II](https://en.wikipedia.org/wiki/META_II) (196
 
 [Simula](https://en.wikipedia.org/wiki/Simula) (1967) by Ole-Johan Dahl and Kristen Nygaard, introduced objects, classes, inheritance, subclasses, virtual methods, corountines and had run-time garbage collection.
 
-[Go to considered harmful](https://homepages.cwi.nl/~storm/teaching/reader/Dijkstra68.pdf) (1968) by Dijkstra, where he suggests programs with `go to` statements are less understandable by humans, so should be avoided.
+[Go to considered harmful](https://homepages.cwi.nl/~storm/teaching/reader/Dijkstra68.pdf) (1968) by Dijkstra, where he suggests programs with `go to` statements are less understandable by humans, so should be avoided.  To give this context, typical COBOL programs used `go to` statements extensively.
 
 [Relation model of data](https://en.wikipedia.org/wiki/Relational_model) (1969) by is Codd published, based on [relational algebra](https://en.wikipedia.org/wiki/Relational_algebra).
 
