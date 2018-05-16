@@ -15,7 +15,7 @@ Register machines, i.e. explicit store and load from a number of registers.
 ## 1960s
 [COBOL](https://en.wikipedia.org/wiki/COBOL) (1960) with English-like syntax, sequential and indexed I/O for hierarical records.  Downside was lack of modules, all data was global, extensive use of `GO TO`.
 
-[Burroughs B5000 mainframe](https://en.wikipedia.org/wiki/Burroughs_large_systems#B5000) (1961) hardware and software together, including a stack-based virtual machine (a bit like the JVM and CLR).
+[Burroughs B5000 mainframe](https://en.wikipedia.org/wiki/Burroughs_large_systems#B5000) (1961) hardware and software designed together, including a stack-based virtual machine (a bit like the JVM and CLR).
 
 [Sketchpad](https://en.wikipedia.org/wiki/Sketchpad) (1963) invents computer graphics, CAD, geometric constraints and the roots of object-oriented systems.
 
