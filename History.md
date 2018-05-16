@@ -17,7 +17,7 @@ COBOL (1960) with English-like syntax, sequential and indexed I/O for hierarical
 
 [Burroughs B5000 mainframe](https://en.wikipedia.org/wiki/Burroughs_large_systems#B5000) (1961) hardware and software together, including a stack-based virtual machine - like JVM and CLR!
 
-[Sketchpad](https://en.wikipedia.org/wiki/Sketchpad) (1963) invents computer graphics, CAD, object-oriented programming (classes and objects), geometric constraints.
+[Sketchpad](https://en.wikipedia.org/wiki/Sketchpad) (1963) invents computer graphics, CAD, geometric constraints and the roots of object-oriented systems.
 
 Compiler-compilers such as [META-II](https://en.wikipedia.org/wiki/META_II) (1964) and [TREE-META](https://en.wikipedia.org/wiki/TREE-META) make it possible to create new languages easily.
 
