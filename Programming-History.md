@@ -68,6 +68,7 @@ Indirect addressing (1971), i.e. goto a computed address.
 [Communicating sequential processes (CSP)](https://en.wikipedia.org/wiki/Communicating_sequential_processes) (1978) by Tony Hoare is a formal language for describing patterns of interaction in concurrent systems.
 
 ## 1980s
+[4 generation language (4GL)](https://en.wikipedia.org/wiki/Fourth-generation_programming_language) (1981) created by James Martin refer to non-procedural, high-level specification languages.  Some are table driven, some are database centric, some are report generators, some CASE tools.  A type of DSL with higher level abstraction.
 
 [Occam](https://en.wikipedia.org/wiki/Occam_(programming_language)) (1983) by David May was the first language to support concurrency with CSP (channels).
 
