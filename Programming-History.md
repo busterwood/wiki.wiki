@@ -43,3 +43,9 @@ Indirect addressing (1971), i.e. goto a computed address.
 [Design by contract](https://en.wikipedia.org/wiki/Design_by_contract) (1986) by Bertrand Meyer introduces pre-conditions, post-conditions and invariants to checking implementation correctness.
 
 [Law of Demeter](https://homepages.cwi.nl/~storm/teaching/reader/LieberherrHolland89.pdf) (1989) for minimizing coupling in object-oriented programs.
+
+## 1990s
+
+## 2000s
+
+[OMeta](http://www.tinlizzie.org/ometa/) updates the ideas of compiler-compliers for modern languages.
