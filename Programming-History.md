@@ -49,7 +49,7 @@ Indirect addressing (1971), i.e. goto a computed address.
 
 [C](https://en.wikipedia.org/wiki/C_(programming_language)) (1972) by Dennis Ritchie didn't really add anything new, but was efficient enough to replace assembly language in the creation of operating systems.
 
-[ML](https://en.wikipedia.org/wiki/ML_(programming_language)) (1973) by Robin Milner is a strongly typed functional programming language with inferred types (Hindley-Milner type inference).
+[ML](https://en.wikipedia.org/wiki/ML_(programming_language)) (1973) by Robin Milner is a strongly typed functional programming language with inferred types (Hindley-Milner type inference), pattern matching, garbage collection and exception handling.
 
 [SQL](https://en.wikipedia.org/wiki/SQL) (1974) by Donald D. Chamberlin and Raymond F. Boyce is a domain-specific language for relational database systems based on Codd's relational data model.
 
