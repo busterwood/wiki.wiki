@@ -1,7 +1,10 @@
-## 1950s
-Assembly language (first created 1947), labels, branch to labels, **goto programming**.
+## 1940s
+
+Assembly language (1947), labels, branch to labels, **goto programming**.
 
 Register machines, i.e. explicit store and load from a number of registers.
+
+## 1950s
 
 Fortran developed at IBM (1953-57), with `IF` statements, `DO` loops, `GO TO` statements, I/O, subroutines and access to `COMMON` global variables.  First *optimizing compiler*.
 
