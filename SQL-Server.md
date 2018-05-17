@@ -2,6 +2,7 @@ I've been using SQL Server for many years now, I think I first used version 6.5 
 
 # Under-used features
 
+* Pass [table-valued parameters](https://docs.microsoft.com/en-us/dotnet/framework/data/adonet/sql/table-valued-parameters) to stored procedures to insert, update, or delete multiple rows in one go.
 * I hardly ever see [views](https://docs.microsoft.com/en-us/sql/t-sql/statements/create-view-transact-sql) used appropriately.  Views are SQL Servers implementation of derived relations in Relational Algebra.  Views should be used for encapsulating business logic. For example, consider a database that contains order, there should be views that correspond to new orders, in-progress orders and complete orders.  
 * Indexed views can be used to quickly query summarized data.  For example, in a database containing orders you can create an indexed view that stores the total quantity and the quantity filled so far.
 * the [snapshot isolation level](https://msdn.microsoft.com/en-us/library/tcbchxcb(v=vs.110).aspx) eliminates read locks and generally allows for more concurrency and less deadlocks using [Multiversion concurrency control](https://en.wikipedia.org/wiki/Multiversion_concurrency_control)
