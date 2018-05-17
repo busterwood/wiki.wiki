@@ -3,6 +3,8 @@ The header contains:
 * topic, in the form `subject/of/the/message`
 * delivery mode, Direct (fastest), non-persistent (in-memory queued), persistent (guaranteed as written to disk)
 * `reply-to` for request-reply messages
+* `expiration` time and `TimeToLive`
+* etc
 
 ## Message Patterns
 
