@@ -34,3 +34,7 @@ VPNs are separate domains (environments/namespaces) for messages.
 ### Subsriptions
 
 Queues can have one or more topic subscriptions, which is how messages get onto queues.
+
+## Caching
+
+[SolCache](https://docs.solace.com/SolCache/SolCache-Overview.htm) is a last-value cache for topics.  SolCache is a separate service which is deployed as a cluster (linux only).
