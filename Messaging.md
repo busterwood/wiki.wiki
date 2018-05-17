@@ -28,6 +28,10 @@ I think the idea of message brokers appeals to larger organisations who tend to 
 
 If I had to name a feature of EMS that RV does not have it would be *transactional messaging*, where committing a message and database changes happen in a single distributed transaction.  You probably don't need this level of guarantee and it really kills performance.
 
+## Solace messaging applicance
+
+[[Solace messaging]] is a low latency hardware appliance that supports Solace API, as well as JMS, AMQP, MQTT WebSockets and REST protocols.
+
 ## 0mq (ZeroMQ)
 
 If you are looking for a fresh take on messaging then I recommend [0MQ](http://zeromq.org/).  Its a very nicely designed cross platform library that is sort of sockets-on-steroids.  It supports [many protocols](http://zeromq.org/docs:features), including IPC and TCP.
