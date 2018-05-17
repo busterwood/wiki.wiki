@@ -4,7 +4,13 @@ The header contains:
 * delivery mode, Direct (fastest), non-persistent (in-memory queued), persistent (guaranteed as written to disk)
 * `reply-to` for request-reply messages
 * `expiration` time and `TimeToLive`
+* `Deliver-to-one` to force load-balancing behaviour when there are multiple topic subscribers
 * etc
+
+Messages can be `elided` (conflated) so that messages on a topic arrive at a maximum rate, iwth intermidiate messages being dropped.  This can be useful:
+* for slow consuming apps
+* for sending to humans
+* for limiting WAN distribution
 
 ## Message Patterns
 
