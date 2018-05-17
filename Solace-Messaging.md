@@ -7,7 +7,7 @@ The header contains:
 * `Deliver-to-one` to force load-balancing behaviour when there are multiple topic subscribers
 * etc
 
-Direct messages can be `elided` (conflated) so that messages on a topic arrive at a maximum rate, iwth intermidiate messages being dropped.  This can be useful:
+Direct messages can be `elided` (conflated) so that messages on a topic arrive at a maximum rate, with intermediate messages being dropped.  This can be useful:
 * for slow consuming apps
 * for sending to humans
 * for limiting WAN distribution
