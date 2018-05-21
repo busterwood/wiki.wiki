@@ -39,7 +39,7 @@
 * The source of the problem is most often within you
 * In the valley of the problem solvers, the problem creator is King (or president, or Dean)
 * Who sent this problem, what's he trying to do to me?
-> There's two kinds of people in the world, those that do work and those that make work for others to do.  Kepp away from the makeworkers and you'll do alright
+> There's two kinds of people in the world, those that do work and those that make work for others to do.  Keep away from the makeworkers and you'll do alright
 
 # Do we _really_ want to solve it?
 * Do unto others as others have done unto you
