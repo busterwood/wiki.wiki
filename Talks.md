@@ -4,4 +4,4 @@
 * [The language of a systems](https://www.youtube.com/watch?v=ROor6_NGIWU) about how our mental model of software archiecture is wrong.
 
 ## Alan Kay
-* [The Power of simplicity](https://www.youtube.com/watch?v=NdSD07U5uBs) about computing history, the power of the correct abstraction, e.g. a domain specific language, TODO
+* [The Power of simplicity](https://www.youtube.com/watch?v=NdSD07U5uBs) about computing history, the power of the correct abstraction, e.g. a domain specific language, people not liking radical change (new vrs news), TODO
