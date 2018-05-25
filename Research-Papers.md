@@ -4,3 +4,7 @@
 * accidental complexity, which is everything else that is not essential, e.g. patterns, libraries, tools
 
 They argue that it is our job to try to _minimize the accidental complexity_ and suggest that mutable state is the major source of bugs.  They go on to suggest that functional programming combined with relational algebra could be a better of minimizing accidental complexity.
+
+### Theory building
+
+[Theory Building](http://alistair.cockburn.us/ASD+book+extract%3A+%22Naur,+Ehn,+Musashi%22) by Peter Naur and Pelle Ehn 
