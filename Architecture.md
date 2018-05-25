@@ -1,0 +1,3 @@
+Essential complexity (business logic) must not depend on accidental complexity (e.g. implementation of services).  
+
+For example, in C#, the business logic belongs in it's own project (assembly) which also contains the _interfaces of services that is requires_, but implementation of interfaces must be done in separate projects (assemblies).  For example the business logic project may define a repository interface which is implemented in separate data access project.
