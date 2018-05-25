@@ -1,5 +1,5 @@
 ## Problem
-To state the obvious, you must know what the problem is before anything else.
+To state the obvious, you must know what the problem is before you can choose the appropriate architecture.
 
 ### Statistics
 It is important to know the volumes and latency requirements of your system, only then can you choose an appropriate solution.
