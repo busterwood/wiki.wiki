@@ -4,6 +4,8 @@
 
 For example, in C#, the business logic belongs in it's own project (assembly) which also contains the _interfaces of services that is requires_, but implementation of interfaces must be done in separate projects (assemblies).  For example the business logic project may define a repository interface which is implemented in separate data access project.  This is known as the [dependency inversion principle](https://en.wikipedia.org/wiki/Dependency_inversion_principle).
 
+**Keep it simple**.  Our job is to deliver the minimize the [essential complexity](https://github.com/busterwood/wiki/wiki/Research-Papers#out-of-the-tar-pit) (business logic) and __minimize everything else__.  Note: also see [[simple is not easy]] for the difference between simple and easy, they are __not__ the same.
+
 ## Statistics
 
 It is important to know the volumes and latency requirements of your system, only then can you choose an appropriate solution.
