@@ -27,6 +27,8 @@ Identify [aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) which w
 Where is the concurrency and how will it be handled?  Do you need locks in your code (really?), or can you get away with queues read by single threads?  Can you use [[CSP]] and [aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) to make each object single threaded?  How will you prevent race conditions? 
 If a database is being used then will concurrency be _ignored_, _optermistic_ (version checks) or _pesermistic_ (locks).
 
-How will the system be packaged?  One service?  Multiple services?  Multiple instances of service?  Do you need load balancing (scaling out) or hot standby (for fault tolerance)?  __Start simple__ with the minimum services, you can always break out additional services later.
+How will the system be packaged?  One service?  Multiple services?  Multiple instances of service?  Do you need load balancing (scaling out) or hot standby (for fault tolerance)?  __Start simple__ with the minimum services, you can always break out additional services later.  Don't forget to create __diagrams__ of your system: 
+* a context diagram that shows the users and other systems that interact with your system.
+* a system diagram that shows how the components interact
 
 Where is the system being hosted?  In house, cloud, hybrid cloud? What will happen in a disaster situation?
