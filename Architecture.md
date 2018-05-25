@@ -21,3 +21,9 @@ Be careful with assumptions about what is appopriate, do you really need to use 
 [Essential complexity](https://github.com/busterwood/wiki/wiki/Research-Papers#out-of-the-tar-pit) (business logic) must be separated from [accidental complexity](https://github.com/busterwood/wiki/wiki/Research-Papers#out-of-the-tar-pit) (e.g. implementation of services).  For example, in C#, the business logic belongs in it's own project (assembly) which also contains the _interfaces of services that is requires_, but implementation of interfaces must be done in separate projects (assemblies).  For example the business logic project may define a repository interface which is implemented in separate data access project.  This is known as the [dependency inversion principle](https://en.wikipedia.org/wiki/Dependency_inversion_principle).
 
 **Keep it simple**.  Our job is to deliver the minimize the [essential complexity](https://github.com/busterwood/wiki/wiki/Research-Papers#out-of-the-tar-pit) (business logic) and __minimize everything else__.  Note: also see [[simple is not easy]] for the difference between simple and easy, they are __not__ the same.
+
+Identify [aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) which will be treated as atomic units, e.g. and order and it's order lines are an [aggregate](https://martinfowler.com/bliki/DDD_Aggregate.html) object.
+
+Where is the concurrency and how will it be handled?  Do you need locks in your code (really?), or can you get away with queues read by single threads?  Can you use [[CSP]] and [aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) to make each object single threaded?  How will you prevent race conditions?
+
+If a database is being used then will concurrency be _ignored_, _optermistic_ (version checks) or _pesermistic_ (locks).
