@@ -24,6 +24,9 @@ Be careful with assumptions about what is appopriate, do you really need to use 
 
 Identify [aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) which will be treated as atomic units, e.g. and order and it's order lines are an [aggregate](https://martinfowler.com/bliki/DDD_Aggregate.html) object.
 
-Where is the concurrency and how will it be handled?  Do you need locks in your code (really?), or can you get away with queues read by single threads?  Can you use [[CSP]] and [aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) to make each object single threaded?  How will you prevent race conditions?
-
+Where is the concurrency and how will it be handled?  Do you need locks in your code (really?), or can you get away with queues read by single threads?  Can you use [[CSP]] and [aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) to make each object single threaded?  How will you prevent race conditions? 
 If a database is being used then will concurrency be _ignored_, _optermistic_ (version checks) or _pesermistic_ (locks).
+
+How will the system be packaged?  One service?  Multiple services?  Multiple instances of service?  Do you need load balancing (scaling out) or hot standby (for fault tolerance)?  __Start simple__ with the minimum services, you can always break out additional services later.
+
+Where is the system being hosted?  In house, cloud, hybrid cloud? What will happen in a disaster situation?
