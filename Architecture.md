@@ -13,3 +13,9 @@ For example, a systems that receives 100 orders per minute quite different from 
 Does latency matter?  Is one second response time okay or is 10ms required?  What is acceptable when peak volume is reached?
 
 Sometimes you cannot know exact numbers, but can you find out approximations?  Is it hundereds, thousands or millions?
+
+## Technology
+
+After you know the problem and statistics then you can think about appropriate technology choices. Is some technology mandated?  What is the budget? What tecnology is used already?
+
+Be careful with assumptions about what is appopriate, do you really need to use that fancy new technology? For example [[SQL Server]] 2016 includes memory-optermised tables that can handles _millions_ of inserts and updates per second and can produce real-time analytics via updatable columnstore indexes. 
