@@ -11,3 +11,5 @@ It is important to know the volumes and latency requirements of your system, onl
 For example, a systems that receives 100 orders per minute quite different from a system that receives 10,000 order _per second_.  What about volume spikes?  Is volume low on average but high at peak times? 
 
 Does latency matter?  Is one second response time okay or is 10ms required?  What is acceptable when peak volume is reached?
+
+Sometimes you cannot know exact numbers, but can you find out approximations?  Is it hundereds, thousands or millions?
