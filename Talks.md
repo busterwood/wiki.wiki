@@ -5,3 +5,6 @@
 
 ## Alan Kay
 * [The Power of simplicity](https://www.youtube.com/watch?v=NdSD07U5uBs) about computing history, the power of the correct abstraction, e.g. a domain specific language, people not liking radical change (new vrs news), TODO
+
+## Martin Thompson
+* [Functional Performance](https://www.infoq.com/presentations/functional-performance) about modern CPU design, [queuing theory](https://en.wikipedia.org/wiki/Queueing_theory), [universal scalability law](https://en.wikipedia.org/wiki/Neil_J._Gunther#Universal_Law_of_Computational_Scalability), and how to design software with high performance that scales to many cores.
