@@ -39,5 +39,16 @@ public sealed class FinderContract
 }
 ```
 
+Then we need to require contracts to be injected into the place they are used:
+```csharp
+    public class OrderController
+    {
+        readonly FinderContract _finder;
 
+        public OrderController(FinderContract finder) => _finder = finder ?? throw new ArgumentNullException();
+
+        .... use the _finder
+    }
+    
+```
 
