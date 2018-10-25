@@ -4,6 +4,9 @@ Microsoft Research released [Code Contracts for .NET](https://docs.microsoft.com
 
 I really liked the experiance of using Code Contracts in C# but the lack of VS2017 support and the slowness of the MSIL re-writer means they are unusable.
 
+To me, the big benifit of Code Contracts is 
+
+
 ## Contracts by delegation with dependency injection
 
 I occurred to me that contracts are most useful with interfaces and interfaces typically used with dependency injection, so there is a simple solution: _inject contracts instead of real dependencies_.
@@ -51,4 +54,10 @@ Then we need to require contracts to be injected into the place they are used:
     }
     
 ```
+
+### BusterWood.Goodies.Contracts
+
+The [Contracts class](https://github.com/busterwood/Goodies/blob/master/Goodies/Contracts/Contract.cs) of [BusterWood.Goodies](https://github.com/busterwood/Goodies) implements simple contract methods:
+* `Contract.Requires()` method checks a pre-condition
+* `Contract.Enqures()` method checks a post-condition in __DEBUG builds only, not RELEASE builds__.
 
