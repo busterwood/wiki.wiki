@@ -4,8 +4,7 @@ Microsoft Research released [Code Contracts for .NET](https://docs.microsoft.com
 
 I really liked the experiance of using Code Contracts in C# but the lack of VS2017 support and the slowness of the MSIL re-writer means they are unusable.
 
-To me, the big benifit of Code Contracts is 
-
+To me, the big benifits of Code Contracts are can be used to enforce how an interface _must_ behave.  they are right there in the code and checked at run-time.  They also eliminate the need for many unit tests.
 
 ## Contracts by delegation with dependency injection
 
