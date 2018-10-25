@@ -14,6 +14,8 @@ Sometimes you cannot know exact numbers, but can you find out approximations?  I
 
 After you know the problem and statistics then you can think about appropriate technology choices. Is some technology mandated?  What is the budget? What tecnology is used already?
 
+When evaluating vendor technology consider initial price, on-going support cost, customisation costs and profile of the vendor.  Do you really want to put all your faith in a small company with unknown longevity?
+
 Be careful with assumptions about what is appropriate, do you really need to use that fancy new technology? For example [[SQL Server]] 2016 includes memory-optermised tables that can handles _millions_ of inserts and updates per second and can produce real-time analytics via updatable columnstore indexes. 
 
 ## Design
