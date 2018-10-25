@@ -60,4 +60,4 @@ The [Contracts class](https://github.com/busterwood/Goodies/blob/master/Goodies/
 * `Contract.Requires()` method checks a pre-condition
 * `Contract.Enqures()` method checks a post-condition in __DEBUG builds only, not RELEASE builds__.
 
-Not checking post-conditions in RELEASE bulids is a common pattern going all the way back to Eiffel.
+Not checking post-conditions in RELEASE builds is a common pattern going all the way back to Eiffel.
