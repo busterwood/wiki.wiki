@@ -21,7 +21,15 @@ Teams need a mixture of people, with mixed ideas and mixed perspectives. It is g
 
 ## Ideas
 
-A managers role includes listening to and developing ideas.  Ideas are easy to dismiss and need time and care to develop.  Once ideas have been discussed with management and developed enough then they need debating with the team, keeping personally out and focusing on facts and objectives.
+A managers role includes listening to and developing ideas.  Ideas are easy to dismiss and need time and care to develop.  
+
+### debate
+
+Once ideas have been discussed with management and developed enough then they need to be debated with relevant people, not the whole team.  Keep personally out of debates and focus on facts and objectives.  It may be helpful to timebox meetings and take a break if things become heated.
+
+### decide
+
+Once you have debated and agreed to the facts then have another meeting to decide.  Then publish the decidion to the rest of the team.
 
 ## Performance reviews
 
