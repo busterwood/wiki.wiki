@@ -19,17 +19,9 @@ One to one time between managers and employees needs to happen several times a m
 
 Teams need a mixture of people, with mixed ideas and mixed perspectives. It is good to have some ambitious people along with others who want to stay doing what they are doing.
 
-## Ideas
+## Don't tell people what to do
 
-A managers role includes listening to and developing ideas.  Ideas are easy to dismiss and need time and care to develop.  
-
-### debate
-
-Once ideas have been discussed with management and developed enough then they need to be debated with relevant people, not the whole team.  Keep personally out of debates and focus on facts and objectives.  It may be helpful to timebox meetings and take a break if things become heated.
-
-### decide
-
-Once you have debated and agreed to the facts then have another meeting to decide.  Then publish the decision to the rest of the team.
+Telling smart people what to do does not work, it just pisses them off, so how does the team [[get stuff done|getting stuff done]]?
 
 ## Performance reviews
 
