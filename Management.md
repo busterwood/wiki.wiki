@@ -25,4 +25,10 @@ A managers role includes listening to and developing ideas.  Ideas are easy to d
 
 ## Performance reviews
 
-Annual performance goals and reviews are a fact of many organisations.  If feedback is being given continuously then these sessions should be short with no surprises.  It's good to review quaterly so what has happened is fresh in peoples minds.
+Annual performance goals and reviews are a fact of many organisations.  If feedback is being given continuously then these sessions should be short with no surprises.  It's good to review quarterly so what has happened is fresh in peoples minds.
+
+## Poor performance
+
+If someone is not performing well in their current role then it's could be for personal reasons, give them time and support to sort it out.
+
+Another reason for poor performance is it could be the wrong role for that person.  Try finding them a new role, within the team, in another team or elsewhere.  If you have trust between manager and employee then this conversation is possible.
