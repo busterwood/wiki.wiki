@@ -35,7 +35,7 @@ Once you have debated and agreed to the facts then have another meeting to decid
 
 Annual performance goals and reviews are a fact of many organisations.  If feedback is being given continuously then these sessions should be short with no surprises.  It's good to review quarterly so what has happened is fresh in peoples minds.
 
-## Poor performance
+### Poor performance
 
 If someone is not performing well in their current role then it's could be for personal reasons, give them time and support to sort it out.
 
