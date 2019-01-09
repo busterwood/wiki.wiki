@@ -13,10 +13,16 @@ Feedback is a two-way thing, managers need to invite feedback as well as giving 
 
 ## One-to-one
 
-One to one time between managers and employees needs to happen several times a month, weekly is possible.  This is the employee's time to talk, managers should be listening and offering help and solutions.
+One to one time between managers and employees needs to happen several times a month, weekly is possible.  This is the employee's time to talk, managers should be listening and offering help and solutions.  Complaining about other team members is not allowed, problems should be discussed directly with other team members without the manager.
 
-## team makeup
+## Team makeup
 
-Teams need a mixture of people, with mixed ideas and mixed perspectives. Some ambitious people, some happy just to do the job and go home.
+Teams need a mixture of people, with mixed ideas and mixed perspectives. It is good to have some ambitious people along with others who want to stay doing what they are doing.
 
-### 
+## Ideas
+
+A managers role includes listening to and developing ideas.  Ideas are easy to dismiss and need time and care to develop.  Once ideas have been discussed with management and developed enough then they need debating with the team, keeping personally out and focusing on facts and objectives.
+
+## Performance reviews
+
+Annual performance goals and reviews are a fact of many organisations.  If feedback is being given continuously then these sessions should be short with no surprises.  It's good to review quaterly so what has happened is fresh in peoples minds.
