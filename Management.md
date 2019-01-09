@@ -29,7 +29,7 @@ Once ideas have been discussed with management and developed enough then they ne
 
 ### decide
 
-Once you have debated and agreed to the facts then have another meeting to decide.  Then publish the decidion to the rest of the team.
+Once you have debated and agreed to the facts then have another meeting to decide.  Then publish the decision to the rest of the team.
 
 ## Performance reviews
 
