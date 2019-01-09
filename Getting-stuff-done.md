@@ -1,4 +1,4 @@
-As a [[manager|management]], telling smart people what to do does not work.  It might be what someone needs on there the first day, but after that, it is a "no-no".
+As a [[manager|management]], telling smart people "what to do" does not work.  It might be what someone needs on their  first day, but after that, it is a "no-no".
 
 So how do we get stuff done?
 
