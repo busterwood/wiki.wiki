@@ -1,6 +1,6 @@
 These are the rules of software development that work in many organisations:
 
-Must learn fashionable tech, not invent the wheel again.
+Must learn fashionable tech, not reinvent your own version of the wheel again.
 
 Must listen to what is being asked for and deliver that.
 
