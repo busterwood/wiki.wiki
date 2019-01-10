@@ -11,7 +11,7 @@ One way of framing guidance is:
 
 "When *this happened* you did xxx that lead to yyy".
 
-Guidance should be no more than 2-3 minutes.
+The guidance conversation should take no more than 2-3 minutes.
 
 "Praise in public, criticise in private" is a well-known mantra, but some introverts may prefer praise in private.
 
