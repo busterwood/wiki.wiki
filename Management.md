@@ -1,3 +1,8 @@
+Managers weeks might be a mixture of:
+* 2 days - planned work
+* 2 days - unplanned work (helping with issues that come up)
+* 1 day - people management
+
 ## Trust
 
 Management starts with trust, both getting and receiving trust.  How do we build trust?  By taking the time to get to know people, both personally and professionally. Managers need to lead the way, opening up about themselves and their struggles in life.
@@ -26,3 +31,9 @@ Telling smart people what to do does not work, it just pisses them off, so how d
 ## Performance reviews
 
 Annual [[performance reviews]] are a fact of many organisations.  If feedback is being given continuously then these sessions should be short with no surprises.  It's good to review quarterly so what has happened is fresh in peoples minds.
+
+## No bitching
+
+It's not a managers job to mediate between direct-reports.  Insist people talk directly with each other, without the manager.  If they really can't manage that then offer to have a three-way conversation.  Bitching to the boss is not allowed.
+
+
