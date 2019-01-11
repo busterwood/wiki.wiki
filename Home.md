@@ -1,9 +1,18 @@
 # Management
  * General [[management]]
  * [[Getting stuff done]]
+ * Getting and giving [[Guidance]]
  * [[Performance reviews]]
 
-## .NET
+# Philosophy of Software
+ * [[Deep modules]]
+ * [[Nature of complexity]]
+ * [[Natural state]]
+ * [[Problem solving]]
+ * [[Simple is not easy]]
+ * [[Theory Building]]
+
+# .NET
  * [[.NET Framework]]
  * [[.NET IoC Containers]]
  * [[.NET Tools]]
