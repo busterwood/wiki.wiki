@@ -1,7 +1,7 @@
 # Management
  * General [[management]]
  * [[Getting stuff done]]
- * Getting and giving [[Guidance]]
+ * Getting and giving [[guidance]]
  * [[Performance reviews]]
 
 # Philosophy of Software
