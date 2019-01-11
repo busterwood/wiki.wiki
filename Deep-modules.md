@@ -13,6 +13,8 @@ The public part of a module is called its interface. The interface includes:
  * method signatures
  * the parameters and return values of the methods
 
+A good interface *makes the common cases simple*.  Choose default parameters wisely, and don't require compositions of multiple abstractions to get a simple job done, e.g. Java IO buffering.
+
 ### Abstraction
 
 An abstraction is a simplified view of an entity which omits *unimportant* details.  A good abstraction hides detail, often hiding *implementation* detail.  
