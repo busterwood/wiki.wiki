@@ -12,6 +12,7 @@
  * [[Problem solving]]
  * [[Simple is not easy]]
  * [[Software Developer Rules]]
+ * [[Strategic verses tactial]]
  * [[Theory Building]]
 
 # .NET
