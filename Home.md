@@ -6,6 +6,7 @@
 
 # Philosophy of Software
  * [[Deep modules]]
+ * [[Essential and accidental complexity]]
  * [[Nature of complexity]]
  * [[Natural state]]
  * [[Problem solving]]
