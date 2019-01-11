@@ -10,6 +10,7 @@
  * [[Natural state]]
  * [[Problem solving]]
  * [[Simple is not easy]]
+ * [[Software Developer Rules]]
  * [[Theory Building]]
 
 # .NET
@@ -20,7 +21,6 @@
 
 # General
  * [[Algorithms]]
- * [[Software Developer Rules]]
  * [[Complex Event Processing]]
  * [[Concurrency]]
  * [[Data Structures]]
@@ -41,7 +41,6 @@
  * [[Monitoring]]
  * [[MSMQ]]
  * [[NuGet]]
- * [[Problem Solving]]
  * [[Sql Server]]
  * [[State machines]]
  * [[Testing]]
