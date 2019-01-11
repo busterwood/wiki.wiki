@@ -25,7 +25,7 @@ Telling smart people what to do does not work, it just pisses them off, so how d
 
 ## Performance reviews
 
-Annual performance goals and reviews are a fact of many organisations.  If feedback is being given continuously then these sessions should be short with no surprises.  It's good to review quarterly so what has happened is fresh in peoples minds.
+Annual [[performance reviews]] are a fact of many organisations.  If feedback is being given continuously then these sessions should be short with no surprises.  It's good to review quarterly so what has happened is fresh in peoples minds.
 
 ### Poor performance
 
