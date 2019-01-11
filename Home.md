@@ -1,15 +1,23 @@
+# Management
+ * General [[management]]
+ * [[Getting stuff done]]
+ * [[Performance reviews]]
+
+## .NET
  * [[.NET Framework]]
  * [[.NET IoC Containers]]
  * [[.NET Tools]]
- * [[Algorithms]]
- * [[Automated Testing]]
- * [[Binary Search]]
  * [[C Sharp]]
- * [[Caching]]
+
+# General
+ * [[Algorithms]]
+ * [[Software Developer Rules]]
  * [[Complex Event Processing]]
  * [[Concurrency]]
  * [[Data Structures]]
  * [[Databases]]
+ * [[Automated Testing]]
+ * [[Caching]]
  * [[Encoding Data]]
  * [[Excel]]
  * [[F Sharp]]
@@ -29,4 +37,3 @@
  * [[State machines]]
  * [[Testing]]
  * [[WebAssembly]]
-
