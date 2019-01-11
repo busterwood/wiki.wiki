@@ -18,6 +18,7 @@
  * [[.NET IoC Containers]]
  * [[.NET Tools]]
  * [[C Sharp]]
+ * [[F Sharp]]
 
 # General
  * [[Algorithms]]
@@ -29,7 +30,6 @@
  * [[Caching]]
  * [[Encoding Data]]
  * [[Excel]]
- * [[F Sharp]]
  * [[Git]]
  * [[Go]]
  * [[Programming History]]
