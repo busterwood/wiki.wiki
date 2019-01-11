@@ -1,4 +1,3 @@
-### Out of the tar pit
 [Out of the tar pit](http://curtclifton.net/papers/MoseleyMarks06a.pdf) by Moseley and Marks argues solutions are made up of:
 * essential complexity, i.e. the business logic, constraints
 * accidental complexity, which is everything else that is not essential, e.g. patterns, libraries, tools
