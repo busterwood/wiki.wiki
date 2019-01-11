@@ -1,7 +1,7 @@
 > Complexity is anything related to the structure of a software system that makes it hard to understand and modify the system.
 
 Also, see:
- * [[easy is not simple]] 
+ * [[simple is not easy]] 
  * [[essential and accidental complexity]]
 
 ### Symptoms of complexity
