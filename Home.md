@@ -5,8 +5,8 @@
  * [[Performance reviews]]
 
 # Philosophy of Software
- * [[Modules]]
  * [[Essential and accidental complexity]]
+ * [[Modules]]
  * [[Nature of complexity]]
  * [[Natural state]]
  * [[Problem solving]]
