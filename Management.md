@@ -13,6 +13,10 @@ Management starts with trust, both getting and receiving trust.  How do we build
 
 There can only be real trust when people *feel free* at work, the first step to this is relinquishing unilateral control.  The job of a manager is then to set the rules, standards and process to avoid *anarchy*, which is just as destructive dictatorial control.
 
+Respect peoples values.  Never try to convinse someone that your values are *right* and theirs are *wrong*!   Open yourself to peoples values and opinions, learn from there experiences.
+
+Respect peoples personal space, don't be overfamiliar, especially with the opposite sex, but offer a hug when appropriate :-)
+
 ## Feedback
 
 Much like agile development, management needs to a continuous process, not a big bang "once-a-year" thing.
@@ -25,6 +29,8 @@ Listening to people is a key management skill, talking a lot and interrupting is
 ## One-to-one
 
 One to one time between managers and employees needs to happen several times a month, weekly is possible.  This is the employee's time to talk, managers should be *listening* and offering help and solutions.  Complaining about other team members is not allowed, problems should be discussed directly with other team members without the manager.
+
+One-to-one sessions help to build *trust*.
 
 ## Team makeup
 
