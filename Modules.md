@@ -13,7 +13,7 @@ The public part of a module is called its interface. The interface includes:
  * method signatures
  * the parameters and return values of the methods
 
-A good interface *makes the common cases simple*.  Choose default parameters wisely, and don't require compositions of multiple abstractions to get a simple job done, e.g. Java IO buffering.
+A good interface *makes the common cases simple*.  Choose default parameters wisely, and don't require compositions of multiple abstractions to get a simple job done, e.g. Java IO buffering.  If an API for a commonly used feature forces you to know about other features that are rarely used this is *overexposure* as it is forcing extra cognitive load the user.
 
 ### Abstraction
 
@@ -36,3 +36,21 @@ Those 5 methods hide all the complexity of reading and writing to hard drives, r
 ### Shallow modules
 
 Shallow modules are those with little implementation relative to the size of the interface, i.e. they are not hiding much.
+
+## Information leakage
+
+Good modules hide information, bad modules leak information.  If the public interface *leaks* a structure that changes then all places that use the module must also change.
+
+Another form of leakage is when an implementation detail in known in two modules, e.g. reading a writing a file or message format.
+
+*Information hiding* can often be improved by combining smaller classes, e.g. one class to read *and* write files.
+
+## Temporal decomposition
+
+In *temporal decomposition* the structure of the code reflects the execution order, e.g. separate modules for reading, modifying and writing a file format.  If the same *knowledge* is used in multiple steps of the process then that knowledge ends up being split or repeated.  Keep *knowledge* together.
+
+## General purpose modules
+
+We all like the idea of general purpose modules but experience tells us it is hard to know how are modules will be used and it is expensive to try to make general purpose.
+
+The sweet spot for modules appears to be *somewhat general purpose*, where the implementation reflects the current needs but the interface does not.  Instead, make the interface general enough to support other uses, which often leads to *better information hiding*.
