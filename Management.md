@@ -3,9 +3,15 @@ Managers weeks might be a mixture of:
 * 2 days - unplanned work (helping with issues that come up)
 * 1 day - people management
 
+## Look after yourself
+
+As a manager, you need to be fit and healthy, with a good work/life balance. You need to care about yourself before caring for others.  Figure out what works for you and stick to it, don't drop exercise, meditation, or getting home to see the kids when things get tough.  Schedule time in your calendar to look after yourself. Be your best self at home and at work.
+
 ## Trust
 
-Management starts with trust, both getting and receiving trust.  How do we build trust?  By taking the time to get to know people, both personally and professionally. Managers need to lead the way, opening up about themselves and their struggles in life.
+Management starts with trust, both getting and receiving trust.  How do we build trust?  By taking the time to get to know people, both personally and professionally. Managers need to lead the way, opening up about themselves and their struggles in life.  
+
+There can only be real trust when people *feel free* at work, the first step to this is relinquishing unilateral control.  The job of a manager is then to set the rules, standards and process to avoid *anarchy*, which is just as destructive dictatorial control.
 
 ## Feedback
 
