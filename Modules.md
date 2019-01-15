@@ -54,3 +54,9 @@ In *temporal decomposition* the structure of the code reflects the execution ord
 We all like the idea of general purpose modules but experience tells us it is hard to know how are modules will be used and it is expensive to try to make general purpose.
 
 The sweet spot for modules appears to be *somewhat general purpose*, where the implementation reflects the current needs but the interface does not.  Instead, make the interface general enough to support other uses, which often leads to *better information hiding*.
+
+### Pull complexity downwards
+
+> It is more important for a module to have a simple interface than a simple implementation.
+
+As a developer, it is better to make it simple for the users of your module.  It is tempting to do the opposite, e.g. push complexity up by exposing many configuration options.
