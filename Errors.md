@@ -25,3 +25,6 @@ Don't force your method callers to retry when an operation can be expected to fa
 
 Some exceptions should not be handled at all, e.g. `OutOfMemoryException` or an exception indicating a corrupt data structure.  
 
+## Don't allow special-cases
+
+Special-cases cause your code to be littered with `if` statements.  It is better to redefine the special out-of-existence.
