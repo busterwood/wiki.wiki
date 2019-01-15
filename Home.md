@@ -5,6 +5,7 @@
  * [[Performance reviews]]
 
 # Philosophy of Software
+ * [[Comments]]
  * [[Design]]
  * [[Essential and accidental complexity]]
  * [[Errors]]
