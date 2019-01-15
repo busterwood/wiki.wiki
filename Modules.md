@@ -73,3 +73,8 @@ Given two pieces of functionality, should their implementations be combined or s
 
 A general-purpose module should not include any special-case code for one use-case.
 
+## Splitting methods
+
+> Each method should do one thing and do it completely
+
+When refactoring, avoid splitting a method so that the caller now calls 2 or more methods, split a large method so it calls a smaller sub-method.
