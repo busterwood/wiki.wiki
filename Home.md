@@ -6,6 +6,7 @@
 
 # Philosophy of Software
  * [[Essential and accidental complexity]]
+ * [[Errors]]
  * [[Layers]]
  * [[Modules]]
  * [[Nature of complexity]]
