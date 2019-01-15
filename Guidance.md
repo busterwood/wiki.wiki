@@ -18,7 +18,7 @@ The guidance conversation should take no more than 2-3 minutes.
 ## Receiving guidance
 
 Listen, don't defend, understand what they are saying and then acknowledge the other person's viewpoint and feelings.
-If you don't agree with the criticism then give your reasons and schedule a time to 
+If you don't agree with the criticism then give your reasons and schedule a time to follow up.
 
 ### Reward criticism
 
