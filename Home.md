@@ -6,6 +6,7 @@
 
 # Philosophy of Software
  * [[Comments]]
+ * [[Comment Driven Design]]
  * [[Design]]
  * [[Essential and accidental complexity]]
  * [[Errors]]
@@ -18,7 +19,6 @@
  * [[Software Developer Rules]]
  * [[Strategic verses tactial]]
  * [[Theory Building]]
- * [[What to do first]]
 
 # .NET
  * [[.NET Framework]]
