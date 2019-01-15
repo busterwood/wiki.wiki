@@ -60,3 +60,16 @@ The sweet spot for modules appears to be *somewhat general purpose*, where the i
 > It is more important for a module to have a simple interface than a simple implementation.
 
 As a developer, it is better to make it simple for the users of your module.  It is tempting to do the opposite, e.g. push complexity up by exposing many configuration options.
+
+## Separate or combine?
+
+Given two pieces of functionality, should their implementations be combined or separated?  When deciding, the goal is to reduce complexity of the system as a whole.
+
+* Bring together if the information is shared, e.g. knowledge of a serialisation format
+* Bring together if it will simplify the interface, e.g. no need for separate *BufferedStream* and *Stream* classes buffered is a good default
+* Bring together to eliminate duplication, e.g. refactor out repeated patterns
+
+## Separate general-purpose and special-purpose code
+
+A general-purpose module should not include any special-case code for one use-case.
+
