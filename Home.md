@@ -18,6 +18,7 @@
  * [[Software Developer Rules]]
  * [[Strategic verses tactial]]
  * [[Theory Building]]
+ * [[What to do first]]
 
 # .NET
  * [[.NET Framework]]
