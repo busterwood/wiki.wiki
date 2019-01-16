@@ -1,6 +1,6 @@
 # What is the Problem?
 
-* Who has a problem - many people will answer
+* Who has the problem - many people will answer
 * What is the essence of your problem - ask each person
 
 # What's your problem?
