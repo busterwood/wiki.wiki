@@ -8,6 +8,12 @@ If your main focus is to get something working, e.g. a feature or bug fix, then 
 
 If your goal more long term then you can choose to focus on good design and consider alternatives based on their merits.  *Strategic programming* is about investing good system design. Proactive design is upfront, a reactive design is known as *technical debt*.
 
+> If you are not making the design better, you are probably making it worse.
+
 ### How much to invest
 
 10-20% of total development time.
+
+### Comments
+
+Keep the [[comments]] near the code, making it easy to update them.
