@@ -15,6 +15,3 @@ Iterate over these steps:
 4. implementation methods
 
 Comments are a design tool and help to clarify the designers thinking.
-
-
-Comments are 
