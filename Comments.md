@@ -40,3 +40,6 @@ Document:
 * sections of any longer methods
 * what happens on each iteration of a *loop*
 * *why* a piece of code exists
+
+## Comment or commit log message?
+Comments belong in the *code*, **not** the commit log.
