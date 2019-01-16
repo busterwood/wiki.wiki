@@ -15,6 +15,7 @@
  * [[Modules]]
  * [[Nature of complexity]]
  * [[Natural state]]
+ * [[Obvious]]
  * [[Problem solving]]
  * [[Simple is not easy]]
  * [[Software Developer Rules]]
