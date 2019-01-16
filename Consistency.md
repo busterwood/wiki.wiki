@@ -3,7 +3,7 @@ Consistency means in the reader can learn a pattern once and then perceive how a
 Consistent:
 * Names
 * Coding style - preferably enforced by a tool
-* Design patterns - 
+* Design patterns - use of the same patterns will help
 * Invariants - reduces special cases
 
 ### Document
