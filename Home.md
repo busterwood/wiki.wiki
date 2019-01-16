@@ -7,6 +7,7 @@
 # Philosophy of Software
  * [[Comments]]
  * [[Comment Driven Design]]
+ * [[Consistency]]
  * [[Design]]
  * [[Essential and accidental complexity]]
  * [[Errors]]
