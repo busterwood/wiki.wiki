@@ -18,7 +18,7 @@ Good comments describe things that aren't obvious from the code.  Don't repeat t
 
 Low-level comments add precision about the detail of thing, typically of class fields.
 
-High-level comments omit details and allow the reader to understand the overall intent and structure of the code.
+High-level comments omit details and allow the reader to understand the overall intent and structure of the code.  Higher-level comments are also easier to maintain as they are less likely to change.
 
 ### Interface comments
 
@@ -41,5 +41,9 @@ Document:
 * what happens on each iteration of a *loop*
 * *why* a piece of code exists
 
-## Comment or commit log message?
+## Where to keep comments
+
 Comments belong in the *code*, **not** the commit log.
+
+If external documentation exists then reference that, don't repeat documentation in comments.
+
