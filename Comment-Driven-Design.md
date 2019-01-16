@@ -4,7 +4,7 @@ Comment First Design is an alternative technique that aims to capture *what is i
 
 ### Delayed commments
 
-Delayed in writing commments often means no comments are written at all.  If you do have the discipline to go back a few days later then the comments won't be much good
+Delayed in writing comments often means no comments are written at all.  If you do have the discipline to go back a few days later then the comments won't be much good
 
 ### Write comments first
 
