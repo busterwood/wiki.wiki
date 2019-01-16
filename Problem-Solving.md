@@ -8,7 +8,8 @@
 
 * Phantom problems are perception problems, but
 * Phantom problems are real problems
-* Don't bother to try to solve problems for people who don't have a sense of humor
+
+Don't bother to try to solve problems for people who don't have a sense of humor, it's not worth the effort.
 
 # What is _the_ problem?
 * Don't take their solution method as for a problem definition, i.e. think of your own solution
