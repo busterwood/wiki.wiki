@@ -1,4 +1,13 @@
+
 ## Estimating Size
+
+There are two main size estimates used, *story points* and *ideal days*.
+
+Prefer *story points* as:
+ * they are pure size measure
+ * they do not decay with age
+ * they are faster to estimate
+ * my ideal days are not your ideal days
 
 ### Story points
 
@@ -13,4 +22,17 @@ Estimating in *ideal man days* is an alternative to story points.  The estimated
 ### Re-estimatation
 
 It only makes sense to re-estimate stories when the *relative size* of a story changes, e.g. a story turns out to be larger than other stories with the same estimate.
+
+## Planning techniques
+
+Planning poker seems to work, group estimates have been shown to be more accurate then estimates by a single person.
+Estimate *features*, not tasks, as features are the thing that makes sense to the end user.
+
+## Big features 
+
+If a feature is too big to fit in a delivery iteration then try to think of how to deliver it as a set of features, don't be tempted to split it into tasks.  For example, try to think of the simplest form of that feature you could deliver, then build one or more extra features on top of that to achieve the original feature.
+
+## Velocity
+
+The *velocity* of the team is the number of story points (or ideal days) delivered in an iteration.  Tracking velocity allows estimates to be self-correcting, e.g. if the team think it can deliver 20 stories points per iteration, but they could only manage 10, then the project will take twice as long.
 
