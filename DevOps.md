@@ -9,7 +9,8 @@
 * Source tools, e.g. Git, code review tools, style checking tools, merge tools
 * Build tools, e.g. [TeamCity](https://www.jetbrains.com/teamcity/), Jenkins, [Puppet Pipelines](https://puppet.com/products/puppet-pipelines), [AppVeyor](https://www.appveyor.com/)
 * Test tools, e.g. unit tests, acceptance tests, integration tests, performance tests
-* Packaging tools, e.g. Sonatype Nexus, Docker & Hub, NuGet & Server
+* Packaging tools, e.g. Docker, NuGet
+* Package management tools, e.g. Sonatype Nexus, Docker Hub, NuGet Server
 * Deployment, e.g. Octopus Deploy, [Puppet Pipelines](https://puppet.com/products/puppet-pipelines)
 * Release tools, e.g. ServiceNow, Puppet Enterprise
 * Configuration tools, e.g. Chef, Puppet, Ansible
