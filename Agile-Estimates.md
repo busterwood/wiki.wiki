@@ -24,14 +24,19 @@ Estimating in *ideal man days* is an alternative to story points.  The estimated
 
 It only makes sense to re-estimate stories when the *relative size* of a story changes, e.g. a story turns out to be larger than other stories with the same estimate.
 
-### Big features 
-
-If a feature is too big to fit in a delivery iteration then try to think of how to deliver it as a set of features, don't be tempted to split it into tasks.  For example, try to think of the simplest form of that feature you could deliver, then build one or more extra features on top of that to achieve the original feature.
-
 ## Planning techniques
 
 Planning poker seems to work, group estimates have been shown to be more accurate then estimates by a single person.
 Estimate *features*, not tasks, as features are the thing that makes sense to the end user.
+
+### Big features 
+
+If a feature is too big to fit in a delivery iteration then try to think of how to deliver it as a set of features, don't be tempted to split it into tasks.  For example, try to think of the simplest form of that feature you could deliver, then build one or more extra features on top of that to achieve the original feature.
+
+Try splitting on:
+* data, e.g. just handle a subset of data.
+* operation, e.g. separate create, read, update, delete.
+* non-functional, e.g. getting working first, have a separate story for performance
 
 ## Velocity
 
