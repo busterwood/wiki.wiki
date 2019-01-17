@@ -4,8 +4,9 @@
 There are two main size estimates used, *story points* and *ideal days*.
 
 Prefer *story points* as:
- * they are pure size measure
- * they do not decay with age
+ * they are pure size measure, so there is less temptation to use them for bad
+ * they help to bring together people with different roles to agree on a single number
+ * they do not decay, relative size is still valid if the team gets faster or slower
  * they are faster to estimate
  * my ideal days are not your ideal days
 
@@ -36,3 +37,10 @@ If a feature is too big to fit in a delivery iteration then try to think of how 
 
 The *velocity* of the team is the number of story points (or ideal days) delivered in an iteration.  Tracking velocity allows estimates to be self-correcting, e.g. if the team think it can deliver 20 stories points per iteration, but they could only manage 10, then the project will take twice as long.
 
+## Prioritisation
+
+Which stories to develop first?  Need to take into account a number of things:
+1. Perceived financial benefit, maybe not an actual figure, maybe a relative 1-3 $$$ rating
+2. Estimated cost
+3. Knowledge gained
+4. Risk reduced
