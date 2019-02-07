@@ -10,5 +10,10 @@ Services must:
 
 Be careful about allowing cascading calls as time quickly adds up when one service calls another which calls another, etc.  Have at most **one** additional service call, and consider *inverting service dependencies* to feed data to a service rather than one service calling multiple other services.
 
+### Dumb pipes
 
+Keep communications simple, put smarts into the services.
 
+### State machines?
+
+Some people are talking about using state machines to retry services calls, which also then allows for rolling back failed operations, i.e. a compoensating transaction.
