@@ -16,4 +16,4 @@ Keep communications simple, put smarts into the services.
 
 ### State machines?
 
-Some people are talking about using state machines to retry services calls, which also then allows for rolling back failed operations, i.e. a compoensating transaction.
+Some people are talking about using state machines to retry services calls, which also then allows for rolling back failed operations, i.e. a compensating transaction.
