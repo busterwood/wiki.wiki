@@ -20,7 +20,7 @@ You can use [multi-stage builds](https://docs.docker.com/develop/develop-images/
 ## Containers
 
 Containers are running *images*.  You can:
-* start a new container using `docker container run [--name name] [-it] image:tag [command]`
+* start a new container using `docker container run [--name name] [-it|-d] image:tag [command]`
 * stop a container with `docker container stop container-name`
 * list containers with `docker container ls [-a]`
 * run a command in an existing container with `docker container exec [-it] container-name command`
@@ -28,7 +28,9 @@ Containers are running *images*.  You can:
 
 ### Restart policies
 
-Containers can have a restart policy set on them, currently there are three policies:
+Containers can have a restart policy set on them, currently, there are three policies:
 * `always` - restarted whenever stopped, including when the docker daemon restarts.
 * `unless-stopped` - restarted whenever stopped, but **not** auto-started when docker restarts.
-* `on-failed`- restars if the container exits with a non-zero exit code.  Also auto-started when docker restarts.
+* `on-failed`- restarts if the container exits with a non-zero exit code.  Also auto-started when docker restarts.
+
+The restart policy can be set when the container starts with `docker container run [--name name] --restart [always|unless-stopped|on-failed] [-it|-d] image:tag [command]`
