@@ -33,4 +33,4 @@ Containers can have a restart policy set on them, currently, there are three pol
 * `unless-stopped` - restarted whenever stopped, but **not** auto-started when docker restarts.
 * `on-failed`- restarts if the container exits with a non-zero exit code.  Also auto-started when docker restarts.
 
-The restart policy can be set when the container starts with `docker container run [--name name] --restart [always|unless-stopped|on-failed] [-it|-d] image:tag [command]`
+The restart policy can be set when the container starts with `docker container run ... --restart [always|unless-stopped|on-failed] ...`
