@@ -1,4 +1,4 @@
-Docker Compose is a way of describing an application made of multiple containers.  It started as a tool called `fig` but was purchased by Docker Inc and renamed to be `docker-compose`.  
+[Docker Compose](https://docs.docker.com/compose/overview/) is a way of describing an application made of multiple containers.  It started as a tool called `fig` but was purchased by Docker Inc and renamed to be `docker-compose`.  
 
 ## Compose files
 
