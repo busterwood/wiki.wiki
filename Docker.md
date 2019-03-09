@@ -1,4 +1,4 @@
-Docker is a lightweight VM system, originally for Linux, now supported natively in Window 10/Server 2016.
+[Docker](https://www.docker.com/) is a lightweight VM system, originally for Linux, now supported natively in Window 10/Server 2016.
 
 Docker for Windows allows you to run *either* Linux container or Windows native containers, but not both at the same time.  You can setup the [Windows Sub-system for Linux with Docker support](https://nickjanetakis.com/blog/setting-up-docker-for-windows-and-wsl-to-work-flawlessly) so you can use docker from Ubuntu, for example. 
 
@@ -34,3 +34,13 @@ Containers can have a restart policy set on them, currently, there are three pol
 * `on-failed`- restarts if the container exits with a non-zero exit code.  Also auto-started when docker restarts.
 
 The restart policy can be set when the container starts with `docker container run ... --restart [always|unless-stopped|on-failed] ...`
+
+## Dockerfile 
+
+A `Dockerfile` contains the [commands](https://docs.docker.com/engine/reference/builder/) to create an *image*.  Each line of the `Dockerfile` is run separately, from top to bottom.  The following are the common commands:
+* `FROM` starts this image from a base image, e.g. `FROM alpine:latest` or `FROM windows/nanoserver`.
+* `RUN` runs an executable that must exist inside the image, e.g. `RUN apk add nodejs nodejs-npm`
+* `LABEL` adds as a label to the image, e.g. `LABEL maintainer=chris.j.austin@gmail.com`
+* `COPY` copies files inside the image, e.g. `COPY . /src`
+* `WORKDIR` changes the current directory, e.g. `WORKDIR /src`
+* `EXPOSE` documents that the application has an open port, e.g. `EXPOSE 8080`
