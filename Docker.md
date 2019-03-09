@@ -13,9 +13,16 @@ Images are files containing stopped VMs.  Internally, each image has one or more
 
 ### Dockerfile
 
-Images are built using a `Dockerfile` which is part of your source code (add to git).
-Commands in the `Dockerfile` add *layers* to the *image*.  
-You can use [multi-stage builds](https://docs.docker.com/develop/develop-images/multistage-build/) to keep image sizes small, i.e. avoid storing build-time tools and files in the final run-time image.
+Images are built using a `Dockerfile` which is part of your source code (add to git).  Commands in the `Dockerfile` add *layers* to the *image*.  Each line of the `Dockerfile` is run separately, from top to bottom.  The following are the common commands:
+* `FROM` starts this image from a base image, e.g. `FROM alpine:latest` or `FROM windows/nanoserver`.
+* `RUN` runs an executable that must exist inside the image, e.g. `RUN apk add nodejs nodejs-npm`
+* `LABEL` adds as a label to the image, e.g. `LABEL maintainer=chris.j.austin@gmail.com`
+* `COPY` copies files inside the image, e.g. `COPY . /src`
+* `WORKDIR` changes the current directory, e.g. `WORKDIR /src`
+* `EXPOSE` documents that the application has an open port, e.g. `EXPOSE 8080`
+* There are other commands, see [reference documentation](https://docs.docker.com/engine/reference/builder/)
+
+[Multi-stage builds](https://docs.docker.com/develop/develop-images/multistage-build/) can be used to reduce image sizes small by avoid storing build-time tools and files in the final run-time image.
 
 ## Containers
 
@@ -37,10 +44,3 @@ The restart policy can be set when the container starts with `docker container r
 
 ## Dockerfile 
 
-A `Dockerfile` contains the [commands](https://docs.docker.com/engine/reference/builder/) to create an *image*.  Each line of the `Dockerfile` is run separately, from top to bottom.  The following are the common commands:
-* `FROM` starts this image from a base image, e.g. `FROM alpine:latest` or `FROM windows/nanoserver`.
-* `RUN` runs an executable that must exist inside the image, e.g. `RUN apk add nodejs nodejs-npm`
-* `LABEL` adds as a label to the image, e.g. `LABEL maintainer=chris.j.austin@gmail.com`
-* `COPY` copies files inside the image, e.g. `COPY . /src`
-* `WORKDIR` changes the current directory, e.g. `WORKDIR /src`
-* `EXPOSE` documents that the application has an open port, e.g. `EXPOSE 8080`
