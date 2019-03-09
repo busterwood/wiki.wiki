@@ -46,8 +46,3 @@ The restart policy can be set when the container starts with `docker container r
 
 Volumes are file systems that can be shared between containers or between the container and the host OS.
 By default, volumes are shared between containers deployed to the same host.  To share volumes between hosts you need to map the volume to a network share, e.g. an NFS share.
-
-## Docker Compose
-
-Docker Compose is a way of describing an application made of multiple containers.  It started as a tool called `fig` but was purchased by Docker Inc and renamed to be `docker-compose`.  Compose files are YAML files that define the entire application and the default name is `docker-compose.yaml`.
-
