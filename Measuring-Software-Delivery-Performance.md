@@ -7,5 +7,5 @@ A software organisation can be objectively measured by the following metrics.
 2. **Deployment Frequency** (more frequent is better) - how many releases per day/week/month/year.  Proxy for batch size, where smaller batches reduce cycle time, risk and provide shorter feedback cycles.
 
 ## Stability measures
-3. Mean Time to Restore (shorter the better) - how long after failure does service get restored?
-4. Change Fail Percent - what percentage of changes lead to degraded service or required remediation.
+3. **Mean Time to Restore** (shorter the better) - how long after failure does service get restored?
+4. **Change Fail Percent** - what percentage of changes lead to degraded service or required remediation.
