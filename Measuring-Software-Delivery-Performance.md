@@ -13,3 +13,9 @@ A software organisation can be objectively measured by the following metrics.
 # Results
 
 Extensive research shows that *there is no trade-off between productivity and stability*, higher performers do better at both.
+
+High Performers:
+* Deploy multiple times per day
+* Lead time is less than one hour to get committed code into production
+* MTTR is is less than one hour 
+* Change failure rate is 0-15%
