@@ -10,6 +10,7 @@ In high-performing teams, the developers are responsible for maintaining the acc
 
 # Archiecture
 Loose coupling is key.
+
 6. Testability - high-performing teams can do most of there testing without an integrated environment (independently)
 7. Deployability - high-performing teams can release independently of other appplications and services.
 8. Scaling - loosely couple architectures enables the high-performing teams to deploy more frequently per developer even as the number of developers increases
