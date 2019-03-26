@@ -16,6 +16,6 @@ Extensive research shows that *there is no trade-off between productivity and st
 
 High Performers:
 * Deploy multiple times per day
-* Lead time is less than one hour to get committed code into production
+* Lead time is less than one hour
 * MTTR is is less than one hour 
 * Change failure rate is 0-15%
