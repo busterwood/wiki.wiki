@@ -9,3 +9,7 @@ A software organisation can be objectively measured by the following metrics.
 ## Stability measures
 3. **Mean Time to Restore** (shorter the better) - how long after failure does service get restored?
 4. **Change Fail Percent** - what percentage of changes lead to degraded service or required remediation.
+
+# Results
+
+Extensive research shows that *there is no trade-off between productivity and stability*, higher performers do better at both.
