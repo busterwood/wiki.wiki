@@ -1,9 +1,9 @@
-The following is from [Accelerate](https://www.amazon.co.uk/Accelerate-Software-Performing-Technology-Organizations/dp/1942788339/) by Jez Humble, et al.
+The following is from [Accelerate](https://www.amazon.co.uk/Accelerate-Software-Performing-Technology-Organizations/dp/1942788339/) by Jez Humble, et al. Research was carried out by [DORA](https://devops-research.com/), now part of Google Cloud.
 
-The following can be measured by a software organisation.
+A software organisation can be objectively measured by the following metrics.
 
 ## Productivity measures
-1. **Lead time** (shorter is better) - the time from a story being ready to develop to the time it takes to reach production.
+1. **Lead time** (shorter is better) - the time it takes committed code to reach production.
 2. **Deployment Frequency** (more frequent is better) - how many releases per day/week/month/year.  Proxy for batch size, where smaller batches reduce cycle time, risk and provide shorter feedback cycles.
 
 ## Stability measures
