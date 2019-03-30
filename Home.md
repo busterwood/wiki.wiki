@@ -4,6 +4,10 @@
  * Getting and giving [[guidance]]
  * [[Performance reviews]]
 
+# Research Findings
+* [[Measuring Software Delivery Performance]]
+* [[Continuous Delivery Practices]]
+
 # Philosophy of Software
  * [[Comments]]
  * [[Comment Driven Design]]
