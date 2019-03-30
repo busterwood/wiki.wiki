@@ -1,4 +1,3 @@
-
 ## Estimating Size
 
 There are two main size estimates used, *story points* and *ideal days*.
@@ -15,6 +14,10 @@ Prefer *story points* as:
 Story points are *relative size* estimates, i.e. two stories are the same size if they have the same *story points*.  Story points are often given as a number between 1 and 9, with 1 being the smallest story and 9 being the largest.  Zero may be included for trivial stories.  
 
 Estimating in story points is self-correcting if we consider new stories relative to a number of other stories, i.e. don't just compare to the stories with points 1 and 9.
+
+Suggested point values
+* Fibonachi: 1,2,3,5,8
+* Doubling: 1,2,4,8
 
 ### Ideal days
 
@@ -49,3 +52,14 @@ Which stories to develop first?  Need to take into account a number of things:
 2. Estimated cost
 3. Knowledge gained
 4. Risk reduced
+
+# Short and long term planning
+
+Longer term planning requires less accuracy than planning the next iteration.  Originally estimate in stories and *story points* and the refine the stories into tasks as shortly before the team starts working on them. 
+
+|            | Short term | Long term    |
+|------------|------------|--------------|
+| Time       | 1-4 weeks  | 3-9 Months   |
+| Estimate   | Tasks      | Stories      |
+| Units      | Ideal hours or days | Story points |
+
