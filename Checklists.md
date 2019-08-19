@@ -20,4 +20,4 @@ Suggested use:
 * story completion
 * meetings
 * communication scheduling (talking to the right people at the right time)
-* defintion of done/ready
+* definition of done/ready
