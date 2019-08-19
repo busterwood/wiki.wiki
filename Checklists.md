@@ -2,7 +2,7 @@ Checklists are a surprisingly effective way of ensuring quality on repeated proc
 
 There are two styles of checklists:
 * **Do-Confirm**, i.e. do the all the actions first then use the checklist as a final step
-* **Read-Do**, i.e. use the list and the process, checking off each item as you go
+* **Read-Do**, i.e. use the list as the process, checking off each item as you go
 
 The Checklist Manifesto contains a number of stories of successful use of checklists, including:
 * hospital, both routine and emergency
