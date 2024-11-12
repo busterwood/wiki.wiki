@@ -16,6 +16,7 @@ The biggest feature is dealing with **transient failure**, which comes in many f
 
 Additional features include:
 * security, including permissions of who can do what
+* environment variable management via [ConfigMaps](https://kubernetes.io/docs/concepts/configuration/configmap/)
 * secret management, e.g. storing passwords or private keys
 * DNS management via Services, i.e. one DNS entry for multiple backend pods
 * [namespaces](https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/) are like schemas in a database, e.g. namespaces for environments (dev, test, prod)
