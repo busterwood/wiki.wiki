@@ -9,6 +9,7 @@
 * [[Continuous Delivery Practices]]
 
 # Philosophy of Software
+ * [[Abstraction or indirection?]]
  * [[Comments]]
  * [[Comment Driven Design]]
  * [[Consistency]]
