@@ -1,13 +1,27 @@
-kubernetes (k8s) is a distributed Operating System.
+kubernetes (k8s) is a distributed Operating System with many reliability features.
 
 # OS terms in k8s
 
 | OS | k8s |
 |----|-----|
-| You run a program on a "server" | You run container(s), known as [Pods](https://kubernetes.io/docs/concepts/workloads/pods/), on one or more [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/) |
+| You run a program on a "server" | You run container(s), known as [Pods](https://kubernetes.io/docs/concepts/workloads/pods/), on one or more [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/) of a [cluster](https://kubernetes.io/docs/concepts/architecture/) |
 | A running program is a "process" | A running program is a [workload](https://kubernetes.io/docs/concepts/workloads/) |
 | Background programs, typically started on boot, known as "daemons" | Background programs are [DaemonSets](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) and run on all (or matching) nodes |
 | You can schedule programs using "cron" | You schedule jobs using [CronJob](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/) |
+| You the OS "kernel" controls the processes running on the server | The [control plane](https://kubernetes.io/docs/concepts/architecture/) controls the workloads running on the nodes of the cluster |
+
+# Problems k8s solves
+
+Most k8s ideas came from Google's internal "Borg" platform, so it mostly solves large company size problems:
+
+* Standardised way to deploy many applications of many teams across many servers
+* Efficient usage of hardware, i.e. lightweight containers not heavyweight VMs
+* Staged-rollout of workload changes, e.g. web sites can be upgraded without loss of service
+
+The biggest feature is dealing with **transient failure**, which comes in many forms, for example:
+* new pods will be created on a different node when hardware fails
+* workloads will be restarted if they stop responding
+* batch jobs will be retried on failure
 
 # Workload types
 
@@ -15,4 +29,16 @@ kubernetes (k8s) is a distributed Operating System.
 * [StatefulSet](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) is used for workloads that need to manage files on a [volume](https://kubernetes.io/docs/concepts/storage/volumes/), e.g. a database.
 * [Jobs](https://kubernetes.io/docs/concepts/workloads/controllers/job/) are batch jobs that run once ([CronJobs](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/) run repeatedly)
 
-There is an additional type, [ReplicaSet](https://kubernetes.io/docs/concepts/workloads/controllers/replicaset/), but you usually define a [Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) an lets that manage ReplicaSets for you.
+There is an additional type, [ReplicaSet](https://kubernetes.io/docs/concepts/workloads/controllers/replicaset/), but you usually define a [Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) an let that manage ReplicaSets for you.
+
+# Creating, changing and deleting Workloads
+
+The [kubectl](https://kubectl.docs.kubernetes.io/references/kubectl/) program can be used in 3 ways:
+
+| kubectl usage | Learning curve | Typically used  for|
+|---------------|----------------|-----------------|
+| imperative commands | lowest   | development     |
+| single YAML files | medium     | production      |
+| directories of YAML files | highest | production |
+
+
