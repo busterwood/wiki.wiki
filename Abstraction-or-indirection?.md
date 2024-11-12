@@ -4,6 +4,8 @@ Good abstractions are things like the Unix file handle and methods, or SQL in da
 
 **Indirection** is what I see a lot of in code bases, and often indirection disguised as abstraction.  Indirection does not hide any (or much) complexity and indirection often makes things harder to understand for the benefit of what?  Following conventions?  Making it easier to write mocked unit tests?
 
+## Prefer integration tests
+
 If a code base has indirection to allow for unit testing **don't unit test, prefer integration tests**.  
 
 For example, often websites read and write data to a database, unit testing adds little value, but integration testing, testing the web site from the request to the database and back, is a very good test:
