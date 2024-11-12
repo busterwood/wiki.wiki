@@ -48,8 +48,8 @@ The [kubectl](https://kubectl.docs.kubernetes.io/references/kubectl/) program ca
 
 Configuration is stored in YAML files, and as we typically want different configuration in different environments I would recommend [Kustomize](https://kubectl.docs.kubernetes.io/guides/introduction/kustomize/), as the alternative is hideous (templated YAML).
 
-# Tools
+# Tools worth remembering
 
 * [Knative](https://knative.dev/docs/concepts/) is the open source platform which Google markets as [Cloud Run](https://cloud.google.com/run).
-* [Skaffold](https://skaffold.dev/) is a Google tool for automatically building and deploying, and has [IDE integration](https://skaffold.dev/docs/install/#managed-ide) for [VSCode](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.cloudcode) and JetBrains IDEs.
+* [Skaffold](https://skaffold.dev/) is a Google tool for automatically building and deploying (CI/CD), and has [IDE integration](https://skaffold.dev/docs/install/#managed-ide) for [VSCode](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.cloudcode) and JetBrains IDEs.
 
