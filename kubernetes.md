@@ -58,6 +58,11 @@ Configuration is stored in YAML files, and as we typically want different config
 
 Configuration has an element of **non-determinism** to it, you ask the [control plane](https://kubernetes.io/docs/concepts/architecture/) to deploy, then it creates pods at some point in the "near future".
 
+# Costs
+
+Although k8s is free and open source there is a cost of using it, sometimes called the "Kubernetes Tax", which is the cost of **learning, operating and maintaining** k8s.  k8s is regularly updated, who is going to upgrade your cluster?
+
+
 # Tools worth remembering
 
 * [Knative](https://knative.dev/docs/concepts/) is a "serverless" platform which Google markets as [Cloud Run](https://cloud.google.com/run).
