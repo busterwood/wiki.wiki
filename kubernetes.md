@@ -17,6 +17,7 @@ Additional features include:
 * security, including permissions of who can do what
 * secret management, e.g. storing passwords or private keys
 * DNS management via Services, i.e. one DNS entry for multiple backend pods
+* [namespaces](https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/) are like schemas in a database, e.g. `dev` for development and `prod` for production
 
 # OS terms in k8s
 
