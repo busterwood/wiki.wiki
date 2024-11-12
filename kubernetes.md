@@ -60,7 +60,9 @@ Configuration has an element of **non-determinism** to it, you ask the [control 
 
 # Costs
 
-Although k8s is free and open source there is a cost of using it, sometimes called the "Kubernetes Tax", which is the cost of **learning, operating and maintaining** k8s.  k8s is regularly updated, who is going to upgrade your cluster?
+Although k8s is free and open source there is a cost of using it, sometimes called the "Kubernetes Tax", which is the cost of **learning, operating and maintaining** k8s.  
+
+k8s is [regularly updated](https://kubernetes.io/releases/), who is going to upgrade your cluster?
 
 
 # Tools worth remembering
