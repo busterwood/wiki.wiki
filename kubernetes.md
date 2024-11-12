@@ -30,8 +30,8 @@ Additional features include:
 
 | OS | k8s |
 |----|-----|
-| You run a program on a "server" | You run container(s), known as [pods](https://kubernetes.io/docs/concepts/workloads/pods/), on one or more [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/) of a [cluster](https://kubernetes.io/docs/concepts/architecture/) |
-| A running program is a "process" | A running program is a [workload](https://kubernetes.io/docs/concepts/workloads/) |
+| You run a program on a "server" | You run a [workload](https://kubernetes.io/docs/concepts/workloads/) of container(s) on a [cluster](https://kubernetes.io/docs/concepts/architecture/) |
+| A running program is a "process" | A [workload](https://kubernetes.io/docs/concepts/workloads/) runs [pods](https://kubernetes.io/docs/concepts/workloads/pods/) on one or more [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/) of a [cluster](https://kubernetes.io/docs/concepts/architecture/) |
 | Background programs, typically started on boot, known as "daemons" | Background programs are [DaemonSets](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) and run on all (or matching) nodes |
 | You can schedule programs using "cron" | You schedule jobs using [CronJob](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/) |
 | You the OS "kernel" controls the processes running on the server | The [control plane](https://kubernetes.io/docs/concepts/architecture/) controls the workloads running on the nodes of the cluster |
