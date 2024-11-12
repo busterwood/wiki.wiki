@@ -57,4 +57,4 @@ Configuration is stored in YAML files, and as we typically want different config
 * [Argo Workflows](https://argo-workflows.readthedocs.io/en/latest/) is a workflow orchestration tools for multi-step jobs.
 * [Argo CD](https://argo-cd.readthedocs.io/en/stable/) is one of the many continuous delivery tools available
 * [Helm](https://helm.sh/) can be used for deploying standardized, pre-packaged, applications
-* [KEDA](https://keda.sh/) for scaling pods based on the number of queued events
+* [KEDA](https://keda.sh/) for auto-scaling pods, e.g. based on the number of events in queue
