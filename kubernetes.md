@@ -23,6 +23,7 @@ Additional features include:
 * extensions, see https://operatorhub.io/
 * applications are internal to the cluster and are only exposed via [services](https://kubernetes.io/docs/concepts/services-networking/service/) 
  and [ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
+* common [logging](https://kubernetes.io/docs/concepts/cluster-administration/logging/) to files, or via agents
 
 # OS terms in k8s
 
