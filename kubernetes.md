@@ -1,6 +1,6 @@
 kubernetes (k8s) is a distributed Operating System.
 
-# OS terms translated to k8s
+# OS terms in k8s
 
 | OS | k8s |
 |----|-----|
@@ -14,3 +14,5 @@ kubernetes (k8s) is a distributed Operating System.
 * [Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) is used for managing stateless workloads, e.g. a webserver that queries a database.
 * [StatefulSet](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) is used for workloads that need to manage files on a [volume](https://kubernetes.io/docs/concepts/storage/volumes/), e.g. a database.
 * [Jobs](https://kubernetes.io/docs/concepts/workloads/controllers/job/) are batch jobs that run once ([CronJobs](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/) run repeatedly)
+
+There is an additional type, [ReplicaSet](https://kubernetes.io/docs/concepts/workloads/controllers/replicaset/), but you usually define a [Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) an lets that manage ReplicaSets for you.
