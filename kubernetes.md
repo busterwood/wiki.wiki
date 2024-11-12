@@ -66,3 +66,4 @@ Configuration has an element of **non-determinism** to it, you ask the [control 
 * [Argo CD](https://argo-cd.readthedocs.io/en/stable/) is one of the many continuous delivery tools available
 * [Helm](https://helm.sh/) can be used for deploying standardized, pre-packaged, applications
 * [KEDA](https://keda.sh/) for auto-scaling pods, e.g. based on the number of events in queue
+* [Fluentd](https://www.fluentd.org/) for log collection
