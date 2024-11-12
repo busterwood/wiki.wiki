@@ -15,6 +15,8 @@ The biggest feature is dealing with **transient failure**, which comes in many f
 * batch [jobs](https://kubernetes.io/docs/concepts/workloads/controllers/job/) will be retried on failure
 
 Additional features include:
+
+* common [logging](https://kubernetes.io/docs/concepts/cluster-administration/logging/) to files, or via agents
 * security, including permissions of who can do what
 * managing environment variables, command line args, and config files via [ConfigMaps](https://kubernetes.io/docs/concepts/configuration/configmap/)
 * storing passwords or private keys via [Secrets](https://kubernetes.io/docs/concepts/configuration/secret/)
@@ -23,7 +25,6 @@ Additional features include:
 * extensions, see https://operatorhub.io/
 * applications are internal to the cluster and are only exposed via [services](https://kubernetes.io/docs/concepts/services-networking/service/) 
  and [ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
-* common [logging](https://kubernetes.io/docs/concepts/cluster-administration/logging/) to files, or via agents
 
 # OS terms in k8s
 
