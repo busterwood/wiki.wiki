@@ -52,4 +52,6 @@ Configuration is stored in YAML files, and as we typically want different config
 
 * [Knative](https://knative.dev/docs/concepts/) is a "serverless" platform which Google markets as [Cloud Run](https://cloud.google.com/run).
 * [Skaffold](https://skaffold.dev/) is a Google tool for automatically building and deploying (CI/CD), and has [IDE integration](https://skaffold.dev/docs/install/#managed-ide) for [VSCode](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.cloudcode) and JetBrains IDEs.
-
+* [Argo Workflows](https://argo-workflows.readthedocs.io/en/latest/) is a workflow orchestration tools for multi-step jobs.
+* [Argo CD](https://argo-cd.readthedocs.io/en/stable/) is one of the many continuous delivery tools available
+* [Helm](https://helm.sh/) can be used for deploying standardized, pre-packaged, applications
