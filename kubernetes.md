@@ -4,9 +4,10 @@ kubernetes (k8s) is a distributed Operating System with many reliability feature
 
 Most k8s ideas came from Google's internal "Borg" platform, so it mostly solves large company size problems:
 
-* Standardised way to deploy many applications of many teams across many servers
-* Efficient usage of hardware, i.e. lightweight containers not heavyweight VMs
-* Staged-rollout of application changes, e.g. web sites can be upgraded without loss of service
+* standardised way to deploy many applications of many teams across many servers
+* efficient usage of hardware, i.e. lightweight containers not heavyweight VMs
+* staged-rollout of application changes, e.g. web sites can be upgraded without loss of service
+* scaling applications to deal with high load (and scaling down)
 
 The biggest feature is dealing with **transient failure**, which comes in many forms, for example:
 * new [pods](https://kubernetes.io/docs/concepts/workloads/pods/) will be created on a different [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/) when hardware fails
