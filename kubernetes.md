@@ -1,15 +1,5 @@
 kubernetes (k8s) is a distributed Operating System with many reliability features.
 
-# OS terms in k8s
-
-| OS | k8s |
-|----|-----|
-| You run a program on a "server" | You run container(s), known as [Pods](https://kubernetes.io/docs/concepts/workloads/pods/), on one or more [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/) of a [cluster](https://kubernetes.io/docs/concepts/architecture/) |
-| A running program is a "process" | A running program is a [workload](https://kubernetes.io/docs/concepts/workloads/) |
-| Background programs, typically started on boot, known as "daemons" | Background programs are [DaemonSets](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) and run on all (or matching) nodes |
-| You can schedule programs using "cron" | You schedule jobs using [CronJob](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/) |
-| You the OS "kernel" controls the processes running on the server | The [control plane](https://kubernetes.io/docs/concepts/architecture/) controls the workloads running on the nodes of the cluster |
-
 # Problems k8s solves
 
 Most k8s ideas came from Google's internal "Borg" platform, so it mostly solves large company size problems:
@@ -27,6 +17,16 @@ Additional features include:
 * Security, including permissions of who can do what
 * Secret management, e.g. storing passwords or private keys
 * DNS management via Services, i.e. one DNS entry for multiple backend pods
+
+# OS terms in k8s
+
+| OS | k8s |
+|----|-----|
+| You run a program on a "server" | You run container(s), known as [Pods](https://kubernetes.io/docs/concepts/workloads/pods/), on one or more [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/) of a [cluster](https://kubernetes.io/docs/concepts/architecture/) |
+| A running program is a "process" | A running program is a [workload](https://kubernetes.io/docs/concepts/workloads/) |
+| Background programs, typically started on boot, known as "daemons" | Background programs are [DaemonSets](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) and run on all (or matching) nodes |
+| You can schedule programs using "cron" | You schedule jobs using [CronJob](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/) |
+| You the OS "kernel" controls the processes running on the server | The [control plane](https://kubernetes.io/docs/concepts/architecture/) controls the workloads running on the nodes of the cluster |
 
 # Workload types
 
