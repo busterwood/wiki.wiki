@@ -5,8 +5,7 @@ Services must:
 * be secure, i.e. handle authentication and authorisation
 * have SLAs and respect them, e.g. 150ms max per call *in total, including calls to any additional services*.
 * assume any dependent services will fail or be unavailable, i.e. keep local cache and use the circuit-breaker pattern
-* log
-
+* write to a log
 
 Be careful about allowing cascading calls as time quickly adds up when one service calls another which calls another, etc.  Have at most **one** additional service call, and consider *inverting service dependencies* to feed data to a service rather than one service calling multiple other services.
 
@@ -17,3 +16,12 @@ Keep communications simple, put smarts into the services.
 ### State machines?
 
 Some people are talking about using state machines to retry services calls, which also then allows for rolling back failed operations, i.e. a compensating transaction.
+
+# When to use
+
+Microservices are an architecture pattern to solve a big company problem:
+* you have 100s (or 1000s) of developers working on an application, how do we allow them to work "somewhat" independently?
+
+## When not to use
+
+If you have a smallish team working on an application try to create a service, it will be much easier to deploy, manage, and troubleshoot.
