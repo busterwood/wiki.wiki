@@ -6,23 +6,23 @@ Most k8s ideas came from Google's internal "Borg" platform, so it mostly solves 
 
 * Standardised way to deploy many applications of many teams across many servers
 * Efficient usage of hardware, i.e. lightweight containers not heavyweight VMs
-* Staged-rollout of workload changes, e.g. web sites can be upgraded without loss of service
+* Staged-rollout of application changes, e.g. web sites can be upgraded without loss of service
 
 The biggest feature is dealing with **transient failure**, which comes in many forms, for example:
-* new pods will be created on a different node when hardware fails
-* workloads will be restarted if they stop responding
-* batch jobs will be retried on failure
+* new [pods](https://kubernetes.io/docs/concepts/workloads/pods/) will be created on a different [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/) when hardware fails
+* [workloads](https://kubernetes.io/docs/concepts/workloads/) will be restarted if they stop responding
+* batch [jobs](https://kubernetes.io/docs/concepts/workloads/controllers/job/) will be retried on failure
 
 Additional features include:
-* Security, including permissions of who can do what
-* Secret management, e.g. storing passwords or private keys
+* security, including permissions of who can do what
+* secret management, e.g. storing passwords or private keys
 * DNS management via Services, i.e. one DNS entry for multiple backend pods
 
 # OS terms in k8s
 
 | OS | k8s |
 |----|-----|
-| You run a program on a "server" | You run container(s), known as [Pods](https://kubernetes.io/docs/concepts/workloads/pods/), on one or more [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/) of a [cluster](https://kubernetes.io/docs/concepts/architecture/) |
+| You run a program on a "server" | You run container(s), known as [pods](https://kubernetes.io/docs/concepts/workloads/pods/), on one or more [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/) of a [cluster](https://kubernetes.io/docs/concepts/architecture/) |
 | A running program is a "process" | A running program is a [workload](https://kubernetes.io/docs/concepts/workloads/) |
 | Background programs, typically started on boot, known as "daemons" | Background programs are [DaemonSets](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) and run on all (or matching) nodes |
 | You can schedule programs using "cron" | You schedule jobs using [CronJob](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/) |
