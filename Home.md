@@ -26,16 +26,6 @@
  * [[Strategic verses tactial]]
  * [[Theory Building]]
 
-# .NET
- * [[.NET Framework]]
- * [[.NET IoC Containers]]
- * [[.NET Tools]]
- * [[C Sharp]]
- * [[F Sharp]]
- * [[Code Contracts]]
- * [[Messaging patterns for MSMQ]]
- * [[MSMQ]]
-
 # General
  * [[Agile Estimates]]
  * [[Algorithms]]
@@ -54,6 +44,7 @@
  * [[Programming History]]
  * [[Ideal Operating System]]
  * [[Java]]
+ * [[Kubernetes]]
  * [[Mapping]]
  * [[Messaging]]
  * [[Messaging patterns for MSMQ]]
