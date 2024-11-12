@@ -21,7 +21,8 @@ Additional features include:
 * DNS management via Services, i.e. one DNS entry for multiple backend pods
 * [namespaces](https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/) are like schemas in a database, e.g. namespaces for environments (dev, test, prod)
 * extensions, see https://operatorhub.io/
-* [services](https://kubernetes.io/docs/concepts/services-networking/service/) are internal to the cluster and are only exposed via [ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
+* applications are internal to the cluster and are only exposed via [services](https://kubernetes.io/docs/concepts/services-networking/service/) 
+ and [ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
 
 # OS terms in k8s
 
