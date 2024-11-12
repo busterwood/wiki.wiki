@@ -48,7 +48,7 @@ The [kubectl](https://kubectl.docs.kubernetes.io/references/kubectl/) program ca
 | single YAML files | medium     | production      |
 | directories of YAML files | highest | production |
 
-Configuration is stored in YAML files, and as we typically want different configuration in different environments I would recommend [Kustomize](https://kubectl.docs.kubernetes.io/guides/introduction/kustomize/), as the alternative is hideous (templated YAML).
+Configuration is stored in YAML files, and as we typically want different configuration in different environments I would recommend [Kustomize](https://kubectl.docs.kubernetes.io/guides/introduction/kustomize/), as the alternative, templated YAML, is hideous.
 
 # Tools worth remembering
 
