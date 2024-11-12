@@ -23,6 +23,10 @@ The biggest feature is dealing with **transient failure**, which comes in many f
 * workloads will be restarted if they stop responding
 * batch jobs will be retried on failure
 
+Additional features include:
+* Secret managements, e.g. passwords or private keys
+* DNS management via Services, i.e. one DNS entry for multiple backend pods
+
 # Workload types
 
 * [Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) is used for managing stateless workloads, e.g. a webserver that queries a database.
