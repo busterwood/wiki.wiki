@@ -64,9 +64,9 @@ What is the difference between VMs, containers and k8s?
 
 | Thing | Description | Cost/Benefit |
 |-------|-------------|--------------|
-| Virtual Machine (VM) | Turns one physical server into multiple virtual servers  | Uses more memory per VM, good security, 10 per server? |
-| Docker               | Run multiple containers as separate processes on one server | Uses less memory per container, okay security, 100 per server? |
-| k8s                  | Run containers as separate processes on **a cluster of servers** | Uses less memory per container, okay security, 1000s per cluster? | 
+| Virtual Machine (VM) | Turns one physical server into multiple virtual servers  | Uses more memory per VM, good security, 1s per server? |
+| Docker               | Run multiple containers as separate processes on one server | Uses less memory per container, okay security, 10s per server? |
+| k8s                  | Run containers as separate processes on **a cluster of servers** | Uses less memory per container, okay security, 100s per cluster? | 
 
 Note: k8s security can be enhanced to VM level by configuring nodes to use [Firecracker](https://firecracker-microvm.github.io/).
 
