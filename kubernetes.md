@@ -62,13 +62,13 @@ Configuration has an element of **non-determinism** to it, you ask the [control 
 
 What is the difference between VMs, containers and k8s?
 
-| Thing | Description | Cost/Benefit |
-|-------|-------------|--------------|
-| Virtual Machine (VM) | Turns one physical server into multiple virtual servers  | Uses more memory per VM, good security, 1s per server? |
-| Docker               | Run multiple containers as separate processes on one server | Uses less memory per container, okay security, 10s per server? |
-| k8s                  | Run containers as separate processes on **a cluster of servers** | Uses less memory per container, okay security, 100s per cluster? | 
+| Thing | Description | Security | Cost/Benefit |
+|-------|-------------|----------|--------------|
+| Virtual Machine (VM) | Turns one physical server into multiple virtual servers | Hardware (best) | Uses more memory per VM, good security, 1s per server? |
+| Docker               | Run multiple containers as separate processes on one server | [Namespace](https://en.wikipedia.org/wiki/Linux_namespaces) | Uses less memory per container, okay security, 10s per server? |
+| k8s                  | Run containers as separate processes on **a cluster of servers** | [Namespace](https://en.wikipedia.org/wiki/Linux_namespaces) (see below) | Uses less memory per container, okay security, 100s per cluster? | 
 
-Note: k8s security can be enhanced to VM level by configuring nodes to use [Firecracker](https://firecracker-microvm.github.io/).
+**Note:** k8s security can be enhanced to VM level by configuring nodes to use [Firecracker](https://firecracker-microvm.github.io/).
 
 # Costs
 
