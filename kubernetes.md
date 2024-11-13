@@ -58,6 +58,15 @@ Configuration is stored in YAML files, and as we typically want different config
 
 Configuration has an element of **non-determinism** to it, you ask the [control plane](https://kubernetes.io/docs/concepts/architecture/) to deploy, then it creates pods at some point in the "near future".
 
+# K8s, VMs, containers, what?
+
+What is the difference between VMs, containers and k8s?
+
+| Thing | Description | Cost/Benefit |
+|-------|-------------|--------------|
+| Virtual Machine (VM) | Turns one physical server into multiple virtual servers  | Uses more memory per VM, good security, 10 per server? |
+| Docker containers    | Runs multiple containers as separate processes on one server | Uses less memory per container, okay security, 100 per server? |
+| k8s                  | Runs containers as separate processes on **a cluster of servers** | Uses less memory per container, okay security, 1000s per cluster? | 
 # Costs
 
 Although k8s is free and open source there is a cost of using it, sometimes called the "Kubernetes Tax", which is the cost of **learning, operating and maintaining** k8s.  
