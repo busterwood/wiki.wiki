@@ -2,14 +2,14 @@ I wrote my first commercial Java code around the same time as I started using [[
 
 Java has generics, but only the compiler knows about them.  At compile time the generic type information is erased.  If you use reflection to examine an object at run-time the generic type information has gone.
 
-## Java 8
+## Language improvements
 
 Since [Java 8](http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html), Java has made some steps to catch up with the rest of the world as it now includes:
 
 + [lambda expressions](https://en.wikipedia.org/wiki/Anonymous_function#Java). Of course, they could not copy [[C#|C Sharp]] so the syntax is just a _little_ different.
 + [higher order functions](https://en.wikipedia.org/wiki/Higher-order_function) in the standard library, i.e. [streams](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html)
 + a new DateTime package that mostly copies [Jodatime](http://www.joda.org/joda-time/)
-+ local variable inference, e.g. `var x = new Fred();` 
++ local variable inference was introduced in Java 17, e.g. `var x = new Fred();` 
 
 ## JVM
 
