@@ -26,7 +26,7 @@ What's the value of the sprint?
 
 > The Product Owner proposes how the product could increase its value and utility in the current Sprint. The whole Scrum Team then collaborates to define a Sprint Goal that communicates why the Sprint is valuable to stakeholders. The Sprint Goal must be finalized prior to the end of Sprint Planning.
 
-2.3. Daily Scrum
+## Daily Scrum
 Progress towards the sprint goal, not JIRA's moving across the board.
 
 > The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and adapt the Sprint Backlog as necessary, adjusting the upcoming planned work.
