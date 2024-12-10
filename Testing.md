@@ -4,7 +4,7 @@ Unit testing is a software development practice where individual components of a
 
 Good unit tests should focus on verifying the contract established by the [[module's|Modules]] interface rather than its internal workings. Bad unit tests are tightly coupled to the implementation details, such as internal methods or SQL, such that changes to the implementation can break the tests even if the module's behaviour remains consistent. This coupling increases maintenance effort and undermines the purpose of abstraction. To avoid this, tests should be designed to validate the module's interface and expected outcomes, ensuring that they remain robust and independent of internal design changes.
 
-I have often seen *good intentions* lead to **bad tests**, e.g. 100% unit test coverage of implementation details, including the SQL generated and the parameters passed to methods being checked.
+I have often seen *good intentions* lead to **bad tests**, e.g. 100% unit test coverage of implementation details, including the SQL generated and the parameters passed to methods being checked.  What I would consider to be "Bad tests" also occurs because of the mis-understanding of what a "unit" is, so I very often see *internal* classes or functions being unit tested.
 
 ### Include the database in the test
 
@@ -20,3 +20,7 @@ There is good advice on what makes a good or bad test from the [Concordion FAQ p
 * [SpecFlow](http://www.specflow.org/) for C#
 * [Concordian](http://concordion.org/) for C# and Java
 * A few years ago I used [Fitnesse](http://fitnesse.org/) for wiki-like tests
+
+## Mocks
+
+I see Mocks massively overused.  Mocks *can* be useful, but typically should **only be used for Mocking major external dependencies**, e.g. a payment API, or a very expensive API call. If you are not mocking something like that, then don't use a mock, test the [module|Modules] including the dependency.
