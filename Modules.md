@@ -3,7 +3,7 @@ Parnas published a paper in 1971 call [On the criteria to be used in decomposing
 Modules are code units with a *public interface* separate from a *private implementation*. 
 For example, in .NET:
  * a *class* is a module
- * a *static class* is a modules
+ * a *static class* is a module
  * an *interface* with separate implementation is also a module
  * an *assembly* is a module  
 
@@ -24,14 +24,9 @@ An abstraction is a simplified view of an entity which omits *unimportant* detai
 A good module hides a depth of complexity behind a simple interface.  
 
 ### Unix example
-A good example is the IO methods of UNIX:
- * open
- * read
- * write
- * lseek
- * close
+A good example is the IO methods of UNIX: ``open(), read(), write(), lseek() & close()``.  Those 5 methods hide all the complexity of reading and writing to hard drives, removable drives, tapes, directory structures and other hardware.
 
-Those 5 methods hide all the complexity of reading and writing to hard drives, removable drives, tapes, directory structures and other hardware.
+Another good example is SQL, which hides all the complexity of fetching, joining data, inserting and updating data, but the user does not need to know the details of *how* this is done, or *which* disk files get updated.
 
 ### Shallow modules
 
