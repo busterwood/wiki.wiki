@@ -4,7 +4,7 @@ Unit testing is a software development practice where individual components of a
 
 Good unit tests should focus on verifying the contract established by the [[module's|Modules]] interface rather than its internal workings. Bad unit tests are tightly coupled to the implementation details, such as internal methods or SQL, such that changes to the implementation can break the tests even if the module's behaviour remains consistent. This coupling increases maintenance effort and undermines the purpose of abstraction. To avoid this, tests should be designed to validate the module's interface and expected outcomes, ensuring that they remain robust and independent of internal design changes.
 
-I have often seen *good intentions* lead to **bad tests**, e.g. 100% unit test coverage of implementation details, including the SQL generated and the parameters passed to methods being checked.  What I would consider to be "Bad tests" also occurs because of the mis-understanding of what a "unit" is, so I very often see *internal* classes or functions being unit tested.
+I have often seen *good intentions* lead to **bad tests**, e.g. 100% unit test coverage of implementation details, including the SQL generated and the parameters passed to methods being checked.  What I would consider to be "Bad tests" also occurs because of the mis-understanding of what a "unit" is, so I very often see *internal* classes or functions being unit tested.  Remember, bad unit testing **costs time and money**, both in up-front time as well as on-going maintenance costs, don't do it.
 
 ### Include the database in the test
 
