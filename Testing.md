@@ -24,4 +24,4 @@ There is good advice on what makes a good or bad test from the [Concordion FAQ p
 
 ## Mocks
 
-I see Mocks massively overused.  Mocks *can* be useful, but typically should **only be used for Mocking major external dependencies**, e.g. a payment API, or a very expensive API call. If you are not mocking something like that, then don't use a mock, test the [module|Modules] including the dependency.
+I see Mocks massively overused.  Mocks *can* be useful, but typically should **only be used for Mocking major external dependencies**, e.g. a payment API, or a very expensive API call. If you are not mocking something like that, then don't use a mock, test the [[module|Modules]] including the dependency.
