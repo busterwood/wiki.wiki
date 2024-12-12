@@ -20,6 +20,7 @@ There is good advice on what makes a good or bad test from the [Concordion FAQ p
 * [SpecFlow](http://www.specflow.org/) for C#
 * [Concordian](http://concordion.org/) for C# and Java
 * A few years ago I used [Fitnesse](http://fitnesse.org/) for wiki-like tests
+* [playwright](https://playwright.dev/) for concurrent browser-based testing (NodeJS, Python, Java, .NET)
 
 ## Mocks
 
