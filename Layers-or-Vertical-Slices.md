@@ -4,7 +4,7 @@ Layering code, for example using the repository pattern, is considered "best pra
 
 But, it can be bad because:
 
-*   Simple changes can require modifying many layers, slowing development. This increases **coupling** (dependencies between parts of the code).
+*   Simple changes can require modifying many layers, slowing development. This *increases coupling* (dependencies between parts of the code) and *reduces functional cohesion*.
 
 **Vertical slicing** is an alternative:
 
@@ -12,6 +12,6 @@ But, it can be bad because:
 
 This is better because:
 
-*   Changes are usually isolated to one slice, making development faster and less risky. This reduces **coupling** between features and increases **cohesion** (how well the parts within a feature belong together).
+*   Changes are usually isolated to one slice, making development faster and less risky. This *reduces coupling* between features and *increasess cohesion* (how well the parts within a feature belong together).
 
 Essentially, layering is good for organization, but vertical slicing is often better for agility and faster development by reducing coupling and increasing cohesion.
