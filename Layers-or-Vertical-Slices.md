@@ -12,6 +12,6 @@ But, it can be bad because:
 
 This is better because:
 
-*   Changes are usually isolated to one slice, making development faster and less risky. This *reduces coupling* between features and *increasess cohesion* (how well the parts within a feature belong together).
+*   Changes are usually isolated to one slice, making development faster and less risky. This *reduces coupling* between features and *increases cohesion* (how well the parts within a feature belong together).
 
 Essentially, layering is familiar, but vertical slicing is often better for agility and faster development by reducing coupling and increasing cohesion, and by providing a clearer folder structure based on features.
