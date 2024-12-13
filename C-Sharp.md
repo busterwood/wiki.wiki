@@ -1,4 +1,4 @@
-Since .NET 1.0 CTP 2 I have developed software in C#.  Why?  I was working a in Microsoft-oriented job developing user interfaces in VB6 so the [[.NET framework]] was the natural way to go.
+Since .NET 1.0 CTP 2 I have developed software in C#.  Why?  I was working a in Microsoft-oriented job developing user interfaces in VB6 so the [[DotNET framework]] was the natural way to go.
 
 I embraced generics with .NET 2.0 but didn't fully appreciate the [reification](http://en.wikipedia.org/wiki/Reification_(computer_science)) implementation until I starting using Java again which has implemented generics by [type erasure](http://en.wikipedia.org/wiki/Type_erasure).
 
@@ -7,7 +7,7 @@ I have written more lines of C# than any other language.  My favourite features 
 + [LINQ](https://msdn.microsoft.com/en-us/library/bb397676.aspx) brings higher order functions to the party, although I tend to use the LINQ extension methods rather than the query syntax.
 + `struct`s are not widely used or appreciated feature.  Want a non-nullable type? Use a `struct`.  Want to return multiple values from a function?  Use a `struct`.
 
-Although its more of a [[.NET framework]] feature, [expression trees](https://msdn.microsoft.com/en-us/library/bb397951.aspx) are interesting for a generating dynamic methods at runtime.  I have used them to generate methods for an Excel-like language.
+Although its more of a [[DotNET framework]] feature, [expression trees](https://msdn.microsoft.com/en-us/library/bb397951.aspx) are interesting for a generating dynamic methods at runtime.  I have used them to generate methods for an Excel-like language.
 
 ## Extension methods
 
