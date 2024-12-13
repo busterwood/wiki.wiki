@@ -11,7 +11,7 @@ The JVM is well optimised for ArrayLists as it JITs them into direct array acces
 
 A Slice is a low-level wrapper over an array that was [introduced in Go](http://blog.golang.org/go-slices-usage-and-internals).  Slices are a great way of arrays and sub arrays of data.
 
-Joe Duffy, author of [Concurrent Programming on Windows](http://www.amazon.co.uk/Concurrent-Programming-Windows-Architecture-Development/dp/032143482X), has created a [Slice.NET](https://github.com/joeduffy/slice.net) for the .NET Framework.
+Slices are now integrated into [[DotNet Framework]] as `Span<T>`.
 
 ## AA-Trees
 
