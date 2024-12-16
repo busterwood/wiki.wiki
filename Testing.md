@@ -8,7 +8,7 @@ I have often seen *good intentions* lead to **bad tests**, e.g. 100% unit test c
 
 ### Include the database in the test
 
-Back when unit testing became popular databases were much slower due to being "spinning disks of rust", so the advice was to "mock" the database otherwise the unit tests run to slowly to be useful.  This is no longer true, you get a fresh copy of a Postgres database in a little as 50 ms by using [database templates](https://www.postgresql.org/docs/current/sql-createdatabase.html), setting the [Write Ahead Log](https://www.postgresql.org/docs/17/runtime-config-wal.html) to `minimal` and turning off [fsync](https://www.postgresql.org/docs/17/runtime-config-wal.html#GUC-FSYNC).
+Back when unit testing became popular databases were much slower due to being "spinning disks of rust", so the advice was to "mock" the database otherwise the unit tests run to slowly to be useful.  This is no longer true, you get a fresh copy of a Postgres database in a little as 150 ms by using [database templates](https://www.postgresql.org/docs/current/sql-createdatabase.html), setting the [Write Ahead Log](https://www.postgresql.org/docs/17/runtime-config-wal.html) to `minimal` and turning off [fsync](https://www.postgresql.org/docs/17/runtime-config-wal.html#GUC-FSYNC).
 
 ##  End to end tests
 
