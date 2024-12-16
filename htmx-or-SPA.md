@@ -1,10 +1,10 @@
-# HTMX vs. SPAs
+# htmx vs. SPAs
 
-Choosing the right approach for building a web application is crucial. Two popular approaches are using HTMX, which enhances HTML with dynamic behaviour, and building a Single Page Application (SPA) using a JavaScript framework. This article compares these two approaches, covering their general pros and cons, as well as their impact on project structure, build processes, and testing.
+Choosing the right approach for building a web application is crucial. Two popular approaches are using [htmx](https://htmx.org), which enhances HTML with dynamic behaviour, and building a Single Page Application (SPA) using a JavaScript framework. This article compares these two approaches, covering their general pros and cons, as well as their impact on project structure, build processes, and testing.
 
 ## General Pros and Cons
 
-### htmx
+### [htmx](https://htmx.org)
 
 Pros:
 *   Simplicity and Ease of Use: Extends HTML with attributes for AJAX, CSS Transitions, WebSockets, and Server Sent Events, minimizing the need for custom JavaScript.
@@ -37,7 +37,7 @@ Cons:
 
 ## Project Structure and Build Artifacts
 
-### htmx
+### [htmx](https://htmx.org)
 *   Favors a traditional, server-centric architecture.
 *   Relies heavily on HTML with added attributes.
 *   Simpler build process with fewer JavaScript files.
@@ -53,10 +53,10 @@ Cons:
 
 ## Testing
 
-### htmx
+### [htmx](https://htmx.org)
 *   Simpler testing, as much logic resides on the server.
 *   Traditional server-side testing methods are applicable.
-*   Frontend testing focuses on HTML structure and HTMX attributes.
+*   Frontend testing focuses on HTML structure and [htmx](https://htmx.org) attributes.
 *   Tools like Selenium or Cypress for end-to-end testing.
 
 ### SPAs
@@ -66,7 +66,7 @@ Cons:
 
 **Key Differences Summarized:**
 
-| Feature           | HTMX                                     | SPA                                           |
+| Feature           | [htmx](https://htmx.org)                                     | SPA                                           |
 |-------------------|------------------------------------------|-----------------------------------------------|
 | Architecture      | Server-centric                           | Client-centric                                |
 | Build Process     | Simpler                                  | More complex                                  |
@@ -77,4 +77,4 @@ Cons:
 
 **Conclusion**
 
-HTMX is a good choice for projects prioritizing simplicity, server-side rendering, and adding interactivity without the complexity of a full JavaScript framework. SPAs are more suitable for highly interactive applications with complex client-side logic and state management. The best choice depends on the specific needs and complexity of your project.
+[htmx](https://htmx.org) is a good choice for projects prioritizing simplicity, server-side rendering, and adding interactivity without the complexity of a full JavaScript framework. SPAs are more suitable for highly interactive applications with complex client-side logic and state management. The best choice depends on the specific needs and complexity of your project.
