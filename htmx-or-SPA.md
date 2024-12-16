@@ -4,7 +4,7 @@ Choosing the right approach for building a web application is crucial. Two popul
 
 ## General Pros and Cons
 
-### HTMX
+### htmx
 
 Pros:
 *   Simplicity and Ease of Use: Extends HTML with attributes for AJAX, CSS Transitions, WebSockets, and Server Sent Events, minimizing the need for custom JavaScript.
