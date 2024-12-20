@@ -1,6 +1,6 @@
 ## Dave Thomas
 
-[Agile is Dead](https://www.youtube.com/watch?v=a-BOSpxYJ9M) from one of the original creators of the Agile Manifesto.  TL;DR:  not 100% testing, not SAFE, just rapid feedback loops.
+* [Agile is Dead](https://www.youtube.com/watch?v=a-BOSpxYJ9M) from one of the original creators of the Agile Manifesto.  TL;DR:  not 100% testing, not SAFE, just rapid feedback loops.
 
 ## Rich Hickey
 * [Simple made easy](https://www.infoq.com/presentations/Simple-Made-Easy) about how simple (the opposite of complex) is measurable, but easy (opposite of hard) is subjective.  Summarised in [[Simple is not easy]].
