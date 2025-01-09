@@ -1,11 +1,19 @@
 # Mocking as "Best Practice": Testing Implementation Details vs. End-to-End Results
+
 Mocking is often touted as a best practice in software testing, but it frequently leads to testing implementation details rather than the end-to-end behavior of a system. By focusing on the specific interactions between components, mocking can make tests brittle and overly dependent on internal code structure. This approach risks overlooking the overall result and user-facing functionality, which are often more critical to the success of a system. Additionally, excessive reliance on mocking can reduce the effectiveness of tests in identifying integration issues or unforeseen edge cases.
 
 # The Myth of "Free" Abstraction: Balancing Simplicity and Complexity
+
 Abstraction is often seen as inherently beneficial, with the mantra that "more abstraction is better." However, overusing abstraction can introduce unnecessary complexity into a codebase. Excessive indirection creates layers that require developers to navigate multiple files and contexts just to understand basic functionality. This not only slows down comprehension but can also obscure the underlying logic and intent of the system. Striking the right balance between abstraction and simplicity is crucial to maintain readability and ease of maintenance.
 
 # Microservices Aren’t "Free": Managing Overhead and Complexity
+
 While microservices architecture promises scalability and modularity, the assumption that "more services are better" can lead to significant challenges. Each additional service introduces overhead in terms of configuration, deployment, and maintenance. Moreover, managing service-to-service communication involves complex authorization and authentication mechanisms, increasing both the operational and cognitive load. Without careful planning, a microservices architecture can devolve into a fragmented system that is harder to manage and debug than a well-structured monolith.
 
 # The "Right" Way to Organize Code: Rethinking Layered Architecture
+
 Separating code into layers is often considered the ideal way to structure a system, but this approach can hinder rather than help in certain contexts. Layered architecture prioritizes abstract separation, often at the cost of localizing related behaviors. This can make the flow of logic harder to trace and increase the reliance on mocked implementations in testing. Such tests, focused on specific layers, may fail to reflect the overall behavior of the system, reducing their utility. A more pragmatic approach to organizing code involves grouping related functionality to improve clarity and maintainability.  Consider [Hexagonal architecture](https://en.wikipedia.org/wiki/Hexagonal_architecture_(software)).
+
+# Relational Databases are "Slow": not any more
+
+The perception that relational databases are "slow" has led some to advocate for replacing them with application code or NoSQL solutions. However, this notion overlooks the advances in modern hardware and database optimization techniques. With the advent of servers equipped with SSDs or NVM drives, the performance of relational databases has significantly improved. Simple queries, when properly designed and indexed, often execute in just a few milliseconds. Relational databases also offer robust features like transactions, consistency, and schema enforcement, which can simplify application logic and reduce bugs. Rather than dismissing relational databases as slow, it's essential to evaluate the specific requirements of a system and leverage the strengths of relational databases where they align with those needs.
