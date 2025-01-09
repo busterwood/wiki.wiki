@@ -6,6 +6,11 @@ In code, **preconditions** and **postconditions** act as guardrails for function
 
 Constraints are properties of the interface to a [[module|Modules]], i.e. they are not specific to an implementation.
 
+## Web Pages and Services  
+
+Web pages and web services also benefit significantly from constraints. For example, **input validation constraints** on forms ensure users provide valid data before submission, while rate-limiting and authentication constraints in web services prevent misuse or unauthorized access. Without these constraints, systems are vulnerable to issues such as security breaches, malformed data, or degraded performance under heavy load. Constraints in web services also help standardize communication between systems, ensuring that data exchanged adheres to expected formats and protocols, which minimizes integration issues.  Consider [OpenAPI](https://swagger.io/specification/) for web services.
+
+
 ### Databases
 
 In relational databases, constraints such as **primary keys**, **foreign keys**, and **check constraints** enforce rules on the stored data. They ensure data consistency and integrity by preventing invalid or contradictory records. For example, foreign key constraints maintain relationships between tables, ensuring that a record references valid data in another table. Without database constraints, developers must enforce data integrity through application code, which is error-prone and harder to maintain. Inconsistent or invalid data can accumulate over time, leading to corrupted datasets and difficult-to-diagnose problems.
