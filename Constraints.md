@@ -17,4 +17,4 @@ In relational databases, constraints such as **primary keys**, **foreign keys**,
 
 ## No constraints? Problems!
 
-The absence of constraints, whether in code or databases, often results in systems that are fragile, harder to debug, and less predictable. Constraints serve as an implicit form of documentation, making the system's behavior and data rules more transparent. They reduce the likelihood of errors by catching problems early, either during development or at runtime, fostering more robust and maintainable software systems.
+The absence of constraints often results in systems that are fragile, harder to debug, and less predictable. Constraints serve as an implicit form of documentation, making the system's behavior and data rules more transparent. They reduce the likelihood of errors by catching problems early, either during development or at runtime, fostering more robust and maintainable software systems.
