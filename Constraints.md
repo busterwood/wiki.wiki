@@ -4,7 +4,7 @@ Constraints play a vital role in ensuring the correctness, reliability, and main
 
 In code, **preconditions** and **postconditions** act as guardrails for function execution. Preconditions specify the required state or input before a function runs, ensuring it operates within valid boundaries. Postconditions define the expected state or output after the function completes, verifying that the function's behavior aligns with its intended purpose. Without these constraints, code becomes prone to subtle bugs, unexpected behaviors, and harder-to-debug issues because invalid inputs or outputs may go unchecked, propagating errors throughout the system.
 
-Constraints are properties of the interface to a [[module|Modules]], i.e. they are not specific to an implementation.
+Constraints are properties of the interface to a [[module|Modules]], i.e. they are not specific to an implementation, so consider using a [[contract class wrapper to an interface|Code Contracts]].
 
 ## Web Pages and Services  
 
