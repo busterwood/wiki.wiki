@@ -24,5 +24,6 @@
  * [[Problem solving]]
  * [[Simple is not easy]]
  * [[Software Developer Rules]]
- * [[Strategic verses tactial]]
+ * [[Software Myths and Legends]]
+ * [[Strategic verses tactical]]
  * [[Theory Building]]
