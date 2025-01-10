@@ -16,3 +16,9 @@
 * [lit-html](https://marketplace.visualstudio.com/items?itemName=bierner.lit-html) adds syntax highlighting and IntelliSense for html inside of JavaScript and TypeScript tagged template strings
 * [Playwright Test for VSCode](https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright) Run Playwright Test tests in Visual Studio Code.
 * [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv) adds column colour highlights to CSV and TSV files
+
+# Databases
+
+* [PostgreSQL](https://www.postgresql.org/) 30 years old, most popular database ATM, lots of extensions
+* [CederDB](https://cedardb.com/) keep an eye on this, a new database based on 10 years of research, Postgres compatible wire protocol
+
