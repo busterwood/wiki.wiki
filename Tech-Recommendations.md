@@ -1,7 +1,7 @@
 ## General Software
 
 * [Brave Browser](https://brave.com/) which blocks ads, even in YouTube, which I use on Desktop and Mobile.  The Mobile version (Android only) allows you to listen to YouTube with the screen locked!
-
+* [Kagi search](https://kagi.com/) like google search but without all the "Sponsored" ads
 ## Software Development
 
 * [VSCode](https://code.visualstudio.com/) for general software development, so many extension make this my first choice IDE
