@@ -24,7 +24,7 @@
 
 # Cloud
 
-If I had to build a global system now I would strongly consider the unique offering from Cloudflare, including:
+If I had to build a global system now I would strongly consider the unique offering from [Cloudflare](https://www.cloudflare.com/en-gb/), including:
 * [Workers](https://developers.cloudflare.com/workers/) serverless functions deployed to 100s of locations globally
 * [R2](https://developers.cloudflare.com/r2/) for global file storage without the excessive egress costs of the other clouds
 
