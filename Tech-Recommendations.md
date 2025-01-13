@@ -20,7 +20,7 @@
 # Databases
 
 * [PostgreSQL](https://www.postgresql.org/) 30 years old, most popular database ATM, lots of extensions
-* [CederDB](https://cedardb.com/) keep an eye on this, a new database based on 10 years of research, Postgres compatible wire protocol
+* [CedarDB](https://cedardb.com/) keep an eye on this, a new database based on 10 years of research, Postgres compatible wire protocol
 
 # Cloud
 
